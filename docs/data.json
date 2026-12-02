@@ -1113254,8 +1113254,8 @@
           "name": "计算机",
           "flow": 5277662976,
           "change_pct": 4.12,
-          "board_quote_as_of": "2026-12-02T15:34:57+08:00",
-          "flow_retrieved_at": "2026-12-02T15:35:24.374992+08:00",
+          "board_quote_as_of": "2026-12-02T15:39:57+08:00",
+          "flow_retrieved_at": "2026-12-02T15:50:25.742512+08:00",
           "fund_date_evidence": "same_day_board_quote",
           "flow_str": "52.78亿",
           "component_coverage": 1.0,
@@ -1113272,8 +1113272,8 @@
           "name": "电子",
           "flow": 3536302080,
           "change_pct": 2.61,
-          "board_quote_as_of": "2026-12-02T15:34:57+08:00",
-          "flow_retrieved_at": "2026-12-02T15:35:24.374992+08:00",
+          "board_quote_as_of": "2026-12-02T15:39:57+08:00",
+          "flow_retrieved_at": "2026-12-02T15:50:25.742512+08:00",
           "fund_date_evidence": "same_day_board_quote",
           "flow_str": "35.36亿",
           "component_coverage": 1.0,
@@ -1113290,8 +1113290,8 @@
           "name": "机械设备",
           "flow": 3159343360,
           "change_pct": 1.6,
-          "board_quote_as_of": "2026-12-02T15:34:57+08:00",
-          "flow_retrieved_at": "2026-12-02T15:35:24.374992+08:00",
+          "board_quote_as_of": "2026-12-02T15:39:57+08:00",
+          "flow_retrieved_at": "2026-12-02T15:50:25.742512+08:00",
           "fund_date_evidence": "same_day_board_quote",
           "flow_str": "31.59亿",
           "component_coverage": 0.0,
@@ -1113302,8 +1113302,8 @@
           "name": "自动化设备",
           "flow": 1740147200,
           "change_pct": 2.03,
-          "board_quote_as_of": "2026-12-02T15:34:57+08:00",
-          "flow_retrieved_at": "2026-12-02T15:35:24.374992+08:00",
+          "board_quote_as_of": "2026-12-02T15:39:57+08:00",
+          "flow_retrieved_at": "2026-12-02T15:50:25.742512+08:00",
           "fund_date_evidence": "same_day_board_quote",
           "flow_str": "17.40亿",
           "component_coverage": 1.0,
@@ -1113314,8 +1113314,8 @@
           "name": "通信",
           "flow": 1481770496,
           "change_pct": 3.62,
-          "board_quote_as_of": "2026-12-02T15:34:57+08:00",
-          "flow_retrieved_at": "2026-12-02T15:35:24.374992+08:00",
+          "board_quote_as_of": "2026-12-02T15:39:57+08:00",
+          "flow_retrieved_at": "2026-12-02T15:50:25.742512+08:00",
           "fund_date_evidence": "same_day_board_quote",
           "flow_str": "14.82亿",
           "component_coverage": 1.0,
@@ -1113329,8 +1113329,8 @@
           "name": "食品饮料",
           "flow": 1293725792,
           "change_pct": 1.6,
-          "board_quote_as_of": "2026-12-02T15:34:57+08:00",
-          "flow_retrieved_at": "2026-12-02T15:35:24.374992+08:00",
+          "board_quote_as_of": "2026-12-02T15:39:57+08:00",
+          "flow_retrieved_at": "2026-12-02T15:50:25.742512+08:00",
           "fund_date_evidence": "same_day_board_quote",
           "flow_str": "12.94亿",
           "component_coverage": 1.0,
@@ -1113341,8 +1113341,8 @@
           "name": "家用电器",
           "flow": 1142918064,
           "change_pct": 1.75,
-          "board_quote_as_of": "2026-12-02T15:34:57+08:00",
-          "flow_retrieved_at": "2026-12-02T15:35:24.374992+08:00",
+          "board_quote_as_of": "2026-12-02T15:39:57+08:00",
+          "flow_retrieved_at": "2026-12-02T15:50:25.742512+08:00",
           "fund_date_evidence": "same_day_board_quote",
           "flow_str": "11.43亿",
           "component_coverage": 1.0,
@@ -1113353,8 +1113353,8 @@
           "name": "国防军工",
           "flow": 1096642560,
           "change_pct": 2.3,
-          "board_quote_as_of": "2026-12-02T15:34:57+08:00",
-          "flow_retrieved_at": "2026-12-02T15:35:24.374992+08:00",
+          "board_quote_as_of": "2026-12-02T15:39:57+08:00",
+          "flow_retrieved_at": "2026-12-02T15:50:25.742512+08:00",
           "fund_date_evidence": "same_day_board_quote",
           "flow_str": "10.97亿",
           "component_coverage": 1.0,
@@ -1113365,8 +1113365,8 @@
           "name": "小金属",
           "flow": 1011126016,
           "change_pct": -0.16,
-          "board_quote_as_of": "2026-12-02T15:34:57+08:00",
-          "flow_retrieved_at": "2026-12-02T15:35:24.374992+08:00",
+          "board_quote_as_of": "2026-12-02T15:39:57+08:00",
+          "flow_retrieved_at": "2026-12-02T15:50:25.742512+08:00",
           "fund_date_evidence": "same_day_board_quote",
           "flow_str": "10.11亿",
           "component_coverage": 1.0,
@@ -1113377,8 +1113377,8 @@
           "name": "通用设备",
           "flow": 927116544,
           "change_pct": 1.93,
-          "board_quote_as_of": "2026-12-02T15:34:57+08:00",
-          "flow_retrieved_at": "2026-12-02T15:35:24.374992+08:00",
+          "board_quote_as_of": "2026-12-02T15:39:57+08:00",
+          "flow_retrieved_at": "2026-12-02T15:50:25.742512+08:00",
           "fund_date_evidence": "same_day_board_quote",
           "flow_str": "9.27亿",
           "component_coverage": 1.0,
@@ -1113389,8 +1113389,8 @@
           "name": "其他农产品加工",
           "flow": 923978102,
           "change_pct": 1.51,
-          "board_quote_as_of": "2026-12-02T15:34:57+08:00",
-          "flow_retrieved_at": "2026-12-02T15:35:24.374992+08:00",
+          "board_quote_as_of": "2026-12-02T15:39:57+08:00",
+          "flow_retrieved_at": "2026-12-02T15:50:25.742512+08:00",
           "fund_date_evidence": "same_day_board_quote",
           "flow_str": "9.24亿",
           "component_coverage": 1.0,
@@ -1113400,7 +1113400,7 @@
       "sector_heat": {
         "schema_version": 1,
         "date": "2026-12-02",
-        "as_of": "2026-12-02T15:35:16+08:00",
+        "as_of": "2026-12-02T15:50:16+08:00",
         "source": "eastmoney+verified_daily_close+eastmoney_limit_pools",
         "status": "verified_partial",
         "items": [
@@ -1113775,7 +1113775,7 @@
             "limit_up_count": 22,
             "net_flow": 5277662976.0,
             "net_flow_text": "52.78亿",
-            "as_of": "2026-12-02T15:35:16+08:00",
+            "as_of": "2026-12-02T15:50:16+08:00",
             "source": "eastmoney+verified_daily_close+eastmoney_limit_pools",
             "status": "verified_partial"
           },
@@ -1113921,7 +1113921,7 @@
             "limit_up_count": 7,
             "net_flow": 1481770496.0,
             "net_flow_text": "14.82亿",
-            "as_of": "2026-12-02T15:35:16+08:00",
+            "as_of": "2026-12-02T15:50:16+08:00",
             "source": "eastmoney+verified_daily_close+eastmoney_limit_pools",
             "status": "verified_partial"
           },
@@ -1114457,7 +1114457,7 @@
             "limit_up_count": 11,
             "net_flow": 3536302080.0,
             "net_flow_text": "35.36亿",
-            "as_of": "2026-12-02T15:35:16+08:00",
+            "as_of": "2026-12-02T15:50:16+08:00",
             "source": "eastmoney+verified_daily_close+eastmoney_limit_pools",
             "status": "verified_partial"
           },
@@ -1114614,7 +1114614,7 @@
             "limit_up_count": 1,
             "net_flow": 1096642560.0,
             "net_flow_text": "10.97亿",
-            "as_of": "2026-12-02T15:35:16+08:00",
+            "as_of": "2026-12-02T15:50:16+08:00",
             "source": "eastmoney+verified_daily_close+eastmoney_limit_pools",
             "status": "verified_partial"
           },
@@ -1114728,7 +1114728,7 @@
             "limit_up_count": 2,
             "net_flow": 1740147200.0,
             "net_flow_text": "17.40亿",
-            "as_of": "2026-12-02T15:35:16+08:00",
+            "as_of": "2026-12-02T15:50:16+08:00",
             "source": "eastmoney+verified_daily_close+eastmoney_limit_pools",
             "status": "verified_partial"
           },
@@ -1115001,7 +1115001,7 @@
             "limit_up_count": 4,
             "net_flow": 927116544.0,
             "net_flow_text": "9.27亿",
-            "as_of": "2026-12-02T15:35:16+08:00",
+            "as_of": "2026-12-02T15:50:16+08:00",
             "source": "eastmoney+verified_daily_close+eastmoney_limit_pools",
             "status": "verified_partial"
           },
@@ -1115120,7 +1115120,7 @@
             "limit_up_count": 4,
             "net_flow": 1142918064.0,
             "net_flow_text": "11.43亿",
-            "as_of": "2026-12-02T15:35:16+08:00",
+            "as_of": "2026-12-02T15:50:16+08:00",
             "source": "eastmoney+verified_daily_close+eastmoney_limit_pools",
             "status": "verified_partial"
           },
@@ -1115266,7 +1115266,7 @@
             "limit_up_count": 3,
             "net_flow": 1293725792.0,
             "net_flow_text": "12.94亿",
-            "as_of": "2026-12-02T15:35:16+08:00",
+            "as_of": "2026-12-02T15:50:16+08:00",
             "source": "eastmoney+verified_daily_close+eastmoney_limit_pools",
             "status": "verified_partial"
           },
@@ -1115281,7 +1115281,7 @@
             "limit_up_count": null,
             "net_flow": 3159343360.0,
             "net_flow_text": "31.59亿",
-            "as_of": "2026-12-02T15:35:16+08:00",
+            "as_of": "2026-12-02T15:50:16+08:00",
             "source": "eastmoney+verified_daily_close+eastmoney_limit_pools",
             "status": "verified_partial"
           },
@@ -1115310,7 +1115310,7 @@
             "limit_up_count": 1,
             "net_flow": 923978102.0,
             "net_flow_text": "9.24亿",
-            "as_of": "2026-12-02T15:35:16+08:00",
+            "as_of": "2026-12-02T15:50:16+08:00",
             "source": "eastmoney+verified_daily_close+eastmoney_limit_pools",
             "status": "verified_partial"
           },
@@ -1115353,7 +1115353,7 @@
             "limit_up_count": 0,
             "net_flow": 1011126016.0,
             "net_flow_text": "10.11亿",
-            "as_of": "2026-12-02T15:35:16+08:00",
+            "as_of": "2026-12-02T15:50:16+08:00",
             "source": "eastmoney+verified_daily_close+eastmoney_limit_pools",
             "status": "verified_partial"
           }
@@ -1115367,8 +1115367,8 @@
           "name": "电池",
           "flow": -2250055424,
           "change_pct": 0.67,
-          "board_quote_as_of": "2026-12-02T15:34:57+08:00",
-          "flow_retrieved_at": "2026-12-02T15:35:24.374992+08:00",
+          "board_quote_as_of": "2026-12-02T15:39:57+08:00",
+          "flow_retrieved_at": "2026-12-02T15:50:25.742512+08:00",
           "fund_date_evidence": "same_day_board_quote",
           "flow_str": "-22.50亿",
           "component_coverage": 1.0,
@@ -1115383,8 +1115383,8 @@
           "name": "汽车",
           "flow": -2194341120,
           "change_pct": 0.52,
-          "board_quote_as_of": "2026-12-02T15:34:57+08:00",
-          "flow_retrieved_at": "2026-12-02T15:35:24.374992+08:00",
+          "board_quote_as_of": "2026-12-02T15:39:57+08:00",
+          "flow_retrieved_at": "2026-12-02T15:50:25.742512+08:00",
           "fund_date_evidence": "same_day_board_quote",
           "flow_str": "-21.94亿",
           "component_coverage": 1.0,
@@ -1115395,8 +1115395,8 @@
           "name": "医药生物",
           "flow": -1453905408,
           "change_pct": 0.31,
-          "board_quote_as_of": "2026-12-02T15:34:57+08:00",
-          "flow_retrieved_at": "2026-12-02T15:35:24.374992+08:00",
+          "board_quote_as_of": "2026-12-02T15:39:57+08:00",
+          "flow_retrieved_at": "2026-12-02T15:50:25.742512+08:00",
           "fund_date_evidence": "same_day_board_quote",
           "flow_str": "-14.54亿",
           "component_coverage": 1.0,
@@ -1116342,8 +1116342,8 @@
       ],
       "limit_up_snapshot": {
         "date": "2026-12-02",
-        "as_of": "2026-12-02T15:36:47+08:00",
-        "generated_at": "2026-12-02T15:37:09+08:00",
+        "as_of": "2026-12-02T15:51:52+08:00",
+        "generated_at": "2026-12-02T15:52:15+08:00",
         "source": "eastmoney_limit_pools",
         "status": "verified_complete",
         "raw_total": 85,
@@ -1117693,15 +1117693,15 @@
         "data_date": "2026-12-02",
         "report_date": "2026-12-02",
         "coverage": "returned_sample",
-        "fetched_at": "2026-12-02T15:37:35.897729+08:00"
+        "fetched_at": "2026-12-02T15:52:43.747832+08:00"
       },
       "personal_watchlist": {
         "schema_version": "1",
         "config_revision": "watchlist-20260820-01",
         "analysis_revision": "watchlist-20260820-01:2026-12-02:a3747da98244",
         "date": "2026-12-02",
-        "as_of": "2026-12-02T15:35:16+08:00",
-        "generated_at": "2026-12-02T15:35:16+08:00",
+        "as_of": "2026-12-02T15:50:16+08:00",
+        "generated_at": "2026-12-02T15:50:16+08:00",
         "status": "ok",
         "fresh_count": 5,
         "stale_count": 0,
@@ -1117894,7 +1117894,7 @@
         "model": "",
         "prompt_version": "decision-brief-v4",
         "schema_version": "1",
-        "generated_at": "2026-12-02T15:35:16+08:00",
+        "generated_at": "2026-12-02T15:50:16+08:00",
         "evidence_registry": [
           {
             "evidence_ref": "sector:2026-12-02:d7ca77db6694",
@@ -1118528,7 +1118528,7 @@
         "schema_version": 1,
         "rule_version": "extreme-icepoint-v1",
         "date": "2026-12-02",
-        "as_of": "2026-12-02T15:37:36+08:00",
+        "as_of": "2026-12-02T15:52:43+08:00",
         "phase": "closed",
         "affects_production": false,
         "status": "insufficient",
@@ -1118550,7 +1118550,7 @@
               "database": "market_history",
               "amount_by_date": {}
             },
-            "as_of": "2026-12-02T15:37:36+08:00",
+            "as_of": "2026-12-02T15:52:43+08:00",
             "scope": "all_a_cny",
             "reason": "comparable_full_market_amount_or_indices_missing"
           },
@@ -1118576,12 +1118576,12 @@
               "中证500": "tencent_plain"
             },
             "as_of": {
-              "上证指数": "2026-12-02T15:36:47+08:00",
-              "深证成指": "2026-12-02T15:36:47+08:00",
-              "创业板指": "2026-12-02T15:36:47+08:00",
-              "科创50": "2026-12-02T15:36:47+08:00",
-              "沪深300": "2026-12-02T15:36:47+08:00",
-              "中证500": "2026-12-02T15:36:47+08:00"
+              "上证指数": "2026-12-02T15:51:51+08:00",
+              "深证成指": "2026-12-02T15:51:51+08:00",
+              "创业板指": "2026-12-02T15:51:51+08:00",
+              "科创50": "2026-12-02T15:51:51+08:00",
+              "沪深300": "2026-12-02T15:51:51+08:00",
+              "中证500": "2026-12-02T15:51:51+08:00"
             },
             "scope": "six_fixed_indices",
             "reason": ""
@@ -1118597,7 +1118597,7 @@
             },
             "threshold": "下跌>0且下跌家数≥上涨家数×9",
             "source": "market_history",
-            "as_of": "2026-12-02T15:37:36+08:00",
+            "as_of": "2026-12-02T15:52:43+08:00",
             "scope": "all_a",
             "reason": "all_a_breadth_or_coverage_missing"
           },
@@ -1120209,19 +1120209,19 @@
       },
       "events": [],
       "forecast": {
-        "core_judgment": "结构未确认，指数普涨但科技成长明显强于权重，属结构性偏强",
-        "volume_note": "较近5日均量少13%，量能平稳，突破持续性待验证",
+        "core_judgment": "指数普涨但权重偏弱，科技成长领涨，量能不足，缠论方向待确认",
+        "volume_note": "较近5日均量低13%，上涨缺乏量能强化",
         "short_term": [
-          "计算机、电子、通信若继续领涨且资金保持流入，成长风格或延续",
-          "科创50涨1.90%、中证500涨1.18%，若强于沪深300，市场分化或继续",
-          "若指数上涨而量能仍低于均量，需警惕冲高后动能不足",
-          "暂无热点事件数据，短线主要观察资金流向与板块扩散情况"
+          "计算机、电子、通信若延续领涨，成长风格仍可能占优",
+          "科创50涨1.90%、中证500涨1.18%，强于沪深300跌0.15%，分化或延续",
+          "若后续放量并维持多数板块正流入，反弹质量改善；否则需防冲高回落",
+          "上证日线中枢和关键价位未识别，暂不推断缠论买卖点"
         ],
-        "mid_term": "日线中枢尚未识别，关键结构价位待核验，暂不能确认趋势或买卖点。若科技、机械等主线持续获资金支持并伴随量能放大，市场可能延续结构性偏强；若资金流入收缩且成长指数转弱，则可能转为震荡分化。",
+        "mid_term": "若科技板块资金持续流入且市场量能回升，指数可能维持结构性偏强；若量能继续低于近5日均量、资金集中度下降，则可能转为震荡分化。日线中枢及关键结构价位待核验。",
         "risks": [
-          "量能较近5日均量低13%，上涨持续性不足，存在冲高回落风险",
-          "沪深300下跌0.15%，与成长及中小盘指数分化，权重拖累可能扩大",
-          "计算机、电子等高涨幅板块若资金流入衰减，结构性行情可能快速降温"
+          "量能低于近5日均量13%，上涨持续性不足，存在无量冲高回落风险",
+          "计算机、电子等少数科技方向集中领涨，热点退潮可能放大板块波动",
+          "沪深300下跌而成长指数上涨，权重未形成共振，市场结构稳定性不足"
         ]
       },
       "sell_signals": [
@@ -1120946,7 +1120946,7 @@
           "schema_version": "1",
           "recommendation_id": "rec:b61ded15956ebc4c",
           "report_date": "2026-12-02",
-          "generated_at": "2026-12-02T15:35:16+08:00",
+          "generated_at": "2026-12-02T15:50:16+08:00",
           "code": "000547",
           "name": "航天发展",
           "reference_close": 11.085517241379312,
@@ -1121024,7 +1121024,7 @@
           "schema_version": "1",
           "recommendation_id": "rec:1fea39870e076191",
           "report_date": "2026-12-02",
-          "generated_at": "2026-12-02T15:35:16+08:00",
+          "generated_at": "2026-12-02T15:50:16+08:00",
           "code": "000555",
           "name": "神州信息",
           "reference_close": 9.75,
@@ -1121102,7 +1121102,7 @@
           "schema_version": "1",
           "recommendation_id": "rec:56c2c6891d1cb8e3",
           "report_date": "2026-12-02",
-          "generated_at": "2026-12-02T15:35:16+08:00",
+          "generated_at": "2026-12-02T15:50:16+08:00",
           "code": "000657",
           "name": "中钨高新",
           "reference_close": 39.23,
@@ -1121179,7 +1121179,7 @@
           "schema_version": "1",
           "recommendation_id": "rec:427e0c8ce6ba9fec",
           "report_date": "2026-12-02",
-          "generated_at": "2026-12-02T15:35:16+08:00",
+          "generated_at": "2026-12-02T15:50:16+08:00",
           "code": "000938",
           "name": "紫光股份",
           "reference_close": 25.967047970479705,
@@ -1121257,7 +1121257,7 @@
           "schema_version": "1",
           "recommendation_id": "rec:ce448afc7a1f0ab4",
           "report_date": "2026-12-02",
-          "generated_at": "2026-12-02T15:35:16+08:00",
+          "generated_at": "2026-12-02T15:50:16+08:00",
           "code": "002065",
           "name": "东华软件",
           "reference_close": 6.827087248322147,
@@ -1121335,7 +1121335,7 @@
           "schema_version": "1",
           "recommendation_id": "rec:11bb223c08173029",
           "report_date": "2026-12-02",
-          "generated_at": "2026-12-02T15:35:16+08:00",
+          "generated_at": "2026-12-02T15:50:16+08:00",
           "code": "002183",
           "name": "怡 亚 通",
           "reference_close": 3.9397654584221744,
@@ -1121413,7 +1121413,7 @@
           "schema_version": "1",
           "recommendation_id": "rec:aaa9f9623277234c",
           "report_date": "2026-12-02",
-          "generated_at": "2026-12-02T15:35:16+08:00",
+          "generated_at": "2026-12-02T15:50:16+08:00",
           "code": "002212",
           "name": "天融信",
           "reference_close": 5.662866847826086,
@@ -1121491,7 +1121491,7 @@
           "schema_version": "1",
           "recommendation_id": "rec:bb01471bfbf5757d",
           "report_date": "2026-12-02",
-          "generated_at": "2026-12-02T15:35:16+08:00",
+          "generated_at": "2026-12-02T15:50:16+08:00",
           "code": "002369",
           "name": "卓翼科技",
           "reference_close": 5.0,
@@ -1121973,7 +1121973,7 @@
           "schema_version": "1",
           "recommendation_id": "rec:4ed7bfdf85181843",
           "report_date": "2026-12-02",
-          "generated_at": "2026-12-02T15:35:16+08:00",
+          "generated_at": "2026-12-02T15:50:16+08:00",
           "code": "002378",
           "name": "章源钨业",
           "reference_close": 16.43,
@@ -1122050,7 +1122050,7 @@
           "schema_version": "1",
           "recommendation_id": "rec:afbe3146744faffb",
           "report_date": "2026-12-02",
-          "generated_at": "2026-12-02T15:35:16+08:00",
+          "generated_at": "2026-12-02T15:50:16+08:00",
           "code": "002436",
           "name": "兴森科技",
           "reference_close": 33.58,
@@ -1122128,7 +1122128,7 @@
           "schema_version": "1",
           "recommendation_id": "rec:6dd4b0bfea26c184",
           "report_date": "2026-12-02",
-          "generated_at": "2026-12-02T15:35:16+08:00",
+          "generated_at": "2026-12-02T15:50:16+08:00",
           "code": "002649",
           "name": "博彦科技",
           "reference_close": 9.25,
@@ -1122206,7 +1122206,7 @@
           "schema_version": "1",
           "recommendation_id": "rec:43fa57f6e5720fe9",
           "report_date": "2026-12-02",
-          "generated_at": "2026-12-02T15:35:16+08:00",
+          "generated_at": "2026-12-02T15:50:16+08:00",
           "code": "002670",
           "name": "国盛证券",
           "reference_close": 10.519329214474846,
@@ -1122284,7 +1122284,7 @@
           "schema_version": "1",
           "recommendation_id": "rec:15d15132c172f4bc",
           "report_date": "2026-12-02",
-          "generated_at": "2026-12-02T15:35:16+08:00",
+          "generated_at": "2026-12-02T15:50:16+08:00",
           "code": "002767",
           "name": "先锋电子",
           "reference_close": 14.93,
@@ -1122362,7 +1122362,7 @@
           "schema_version": "1",
           "recommendation_id": "rec:5e575ce052841d5e",
           "report_date": "2026-12-02",
-          "generated_at": "2026-12-02T15:35:16+08:00",
+          "generated_at": "2026-12-02T15:50:16+08:00",
           "code": "002819",
           "name": "东方中科",
           "reference_close": 18.93,
@@ -1122440,7 +1122440,7 @@
           "schema_version": "1",
           "recommendation_id": "rec:91c45f86592bee6d",
           "report_date": "2026-12-02",
-          "generated_at": "2026-12-02T15:35:16+08:00",
+          "generated_at": "2026-12-02T15:50:16+08:00",
           "code": "002930",
           "name": "宏川智慧",
           "reference_close": 7.598237885462552,
@@ -1122518,7 +1122518,7 @@
           "schema_version": "1",
           "recommendation_id": "rec:555403420c423c1e",
           "report_date": "2026-12-02",
-          "generated_at": "2026-12-02T15:35:16+08:00",
+          "generated_at": "2026-12-02T15:50:16+08:00",
           "code": "002947",
           "name": "恒铭达",
           "reference_close": 53.08,
@@ -1122596,7 +1122596,7 @@
           "schema_version": "1",
           "recommendation_id": "rec:ac512ea3f2bd63f0",
           "report_date": "2026-12-02",
-          "generated_at": "2026-12-02T15:35:16+08:00",
+          "generated_at": "2026-12-02T15:50:16+08:00",
           "code": "002990",
           "name": "盛视科技",
           "reference_close": 36.15134091832588,
@@ -1122674,7 +1122674,7 @@
           "schema_version": "1",
           "recommendation_id": "rec:c4f39a74b5ece251",
           "report_date": "2026-12-02",
-          "generated_at": "2026-12-02T15:35:16+08:00",
+          "generated_at": "2026-12-02T15:50:16+08:00",
           "code": "300231",
           "name": "银信科技",
           "reference_close": 8.122320819112629,
@@ -1122752,7 +1122752,7 @@
           "schema_version": "1",
           "recommendation_id": "rec:0700be2b32637012",
           "report_date": "2026-12-02",
-          "generated_at": "2026-12-02T15:35:16+08:00",
+          "generated_at": "2026-12-02T15:50:16+08:00",
           "code": "300270",
           "name": "中威电子",
           "reference_close": 9.569444444444445,
@@ -1122830,7 +1122830,7 @@
           "schema_version": "1",
           "recommendation_id": "rec:525d8f36bca59d57",
           "report_date": "2026-12-02",
-          "generated_at": "2026-12-02T15:35:16+08:00",
+          "generated_at": "2026-12-02T15:50:16+08:00",
           "code": "300342",
           "name": "天银机电",
           "reference_close": 24.051094276094275,
@@ -1122908,7 +1122908,7 @@
           "schema_version": "1",
           "recommendation_id": "rec:2cec1b4ff0939ee2",
           "report_date": "2026-12-02",
-          "generated_at": "2026-12-02T15:35:16+08:00",
+          "generated_at": "2026-12-02T15:50:16+08:00",
           "code": "300369",
           "name": "绿盟科技",
           "reference_close": 13.271385542168671,
@@ -1122986,7 +1122986,7 @@
           "schema_version": "1",
           "recommendation_id": "rec:86ed1a50303ba0b6",
           "report_date": "2026-12-02",
-          "generated_at": "2026-12-02T15:35:16+08:00",
+          "generated_at": "2026-12-02T15:50:16+08:00",
           "code": "300442",
           "name": "润泽科技",
           "reference_close": 54.62591254269998,
@@ -1123064,7 +1123064,7 @@
           "schema_version": "1",
           "recommendation_id": "rec:d36fee39a578a79f",
           "report_date": "2026-12-02",
-          "generated_at": "2026-12-02T15:35:16+08:00",
+          "generated_at": "2026-12-02T15:50:16+08:00",
           "code": "300454",
           "name": "深信服",
           "reference_close": 137.18107769224665,
@@ -1123142,7 +1123142,7 @@
           "schema_version": "1",
           "recommendation_id": "rec:e630ecf00f9980b2",
           "report_date": "2026-12-02",
-          "generated_at": "2026-12-02T15:35:16+08:00",
+          "generated_at": "2026-12-02T15:50:16+08:00",
           "code": "300560",
           "name": "中富通",
           "reference_close": 11.452462311557783,
@@ -1123220,7 +1123220,7 @@
           "schema_version": "1",
           "recommendation_id": "rec:05635d2e1a416768",
           "report_date": "2026-12-02",
-          "generated_at": "2026-12-02T15:35:16+08:00",
+          "generated_at": "2026-12-02T15:50:16+08:00",
           "code": "300567",
           "name": "精测电子",
           "reference_close": 128.5,
@@ -1123298,7 +1123298,7 @@
           "schema_version": "1",
           "recommendation_id": "rec:20a9c02077137389",
           "report_date": "2026-12-02",
-          "generated_at": "2026-12-02T15:35:16+08:00",
+          "generated_at": "2026-12-02T15:50:16+08:00",
           "code": "300604",
           "name": "长川科技",
           "reference_close": 241.5016847666569,
@@ -1123376,7 +1123376,7 @@
           "schema_version": "1",
           "recommendation_id": "rec:4cdbcde629a92f21",
           "report_date": "2026-12-02",
-          "generated_at": "2026-12-02T15:35:16+08:00",
+          "generated_at": "2026-12-02T15:50:16+08:00",
           "code": "300613",
           "name": "富瀚微",
           "reference_close": 92.0,
@@ -1123454,7 +1123454,7 @@
           "schema_version": "1",
           "recommendation_id": "rec:f4590098842518d0",
           "report_date": "2026-12-02",
-          "generated_at": "2026-12-02T15:35:16+08:00",
+          "generated_at": "2026-12-02T15:50:16+08:00",
           "code": "300666",
           "name": "江丰电子",
           "reference_close": 228.55,
@@ -1123532,7 +1123532,7 @@
           "schema_version": "1",
           "recommendation_id": "rec:775bfdced6458550",
           "report_date": "2026-12-02",
-          "generated_at": "2026-12-02T15:35:16+08:00",
+          "generated_at": "2026-12-02T15:50:16+08:00",
           "code": "301095",
           "name": "广立微",
           "reference_close": 68.15444397934981,
@@ -1123610,7 +1123610,7 @@
           "schema_version": "1",
           "recommendation_id": "rec:4e43276d227e8b79",
           "report_date": "2026-12-02",
-          "generated_at": "2026-12-02T15:35:16+08:00",
+          "generated_at": "2026-12-02T15:50:16+08:00",
           "code": "301269",
           "name": "华大九天",
           "reference_close": 104.65296610169493,
@@ -1123688,7 +1123688,7 @@
           "schema_version": "1",
           "recommendation_id": "rec:adc03588e3680c9f",
           "report_date": "2026-12-02",
-          "generated_at": "2026-12-02T15:35:16+08:00",
+          "generated_at": "2026-12-02T15:50:16+08:00",
           "code": "301311",
           "name": "昆船智能",
           "reference_close": 15.4,
@@ -1123766,7 +1123766,7 @@
           "schema_version": "1",
           "recommendation_id": "rec:e9f716323b1ec513",
           "report_date": "2026-12-02",
-          "generated_at": "2026-12-02T15:35:16+08:00",
+          "generated_at": "2026-12-02T15:50:16+08:00",
           "code": "301312",
           "name": "智立方",
           "reference_close": 51.03,
@@ -1123844,7 +1123844,7 @@
           "schema_version": "1",
           "recommendation_id": "rec:559bdfa5350a36e3",
           "report_date": "2026-12-02",
-          "generated_at": "2026-12-02T15:35:16+08:00",
+          "generated_at": "2026-12-02T15:50:16+08:00",
           "code": "301380",
           "name": "挖金客",
           "reference_close": 28.320895522388064,
@@ -1123922,7 +1123922,7 @@
           "schema_version": "1",
           "recommendation_id": "rec:fae1505f37403e64",
           "report_date": "2026-12-02",
-          "generated_at": "2026-12-02T15:35:16+08:00",
+          "generated_at": "2026-12-02T15:50:16+08:00",
           "code": "600010",
           "name": "包钢股份",
           "reference_close": 1.96,
@@ -1123999,7 +1123999,7 @@
           "schema_version": "1",
           "recommendation_id": "rec:d54b9e2b8b1de791",
           "report_date": "2026-12-02",
-          "generated_at": "2026-12-02T15:35:16+08:00",
+          "generated_at": "2026-12-02T15:50:16+08:00",
           "code": "600130",
           "name": "波导股份",
           "reference_close": 4.36,
@@ -1124077,7 +1124077,7 @@
           "schema_version": "1",
           "recommendation_id": "rec:fc39957397c4d597",
           "report_date": "2026-12-02",
-          "generated_at": "2026-12-02T15:35:16+08:00",
+          "generated_at": "2026-12-02T15:50:16+08:00",
           "code": "600505",
           "name": "西昌电力",
           "reference_close": 10.535596816976124,
@@ -1124155,7 +1124155,7 @@
           "schema_version": "1",
           "recommendation_id": "rec:f8b3433e82619fd7",
           "report_date": "2026-12-02",
-          "generated_at": "2026-12-02T15:35:16+08:00",
+          "generated_at": "2026-12-02T15:50:16+08:00",
           "code": "600584",
           "name": "长电科技",
           "reference_close": 62.36341646927685,
@@ -1124233,7 +1124233,7 @@
           "schema_version": "1",
           "recommendation_id": "rec:c4c6954ceb1dd708",
           "report_date": "2026-12-02",
-          "generated_at": "2026-12-02T15:35:16+08:00",
+          "generated_at": "2026-12-02T15:50:16+08:00",
           "code": "600601",
           "name": "方正科技",
           "reference_close": 9.85,
@@ -1124311,7 +1124311,7 @@
           "schema_version": "1",
           "recommendation_id": "rec:a580442a34d86445",
           "report_date": "2026-12-02",
-          "generated_at": "2026-12-02T15:35:16+08:00",
+          "generated_at": "2026-12-02T15:50:16+08:00",
           "code": "600611",
           "name": "大众交通",
           "reference_close": 4.03781186094069,
@@ -1124389,7 +1124389,7 @@
           "schema_version": "1",
           "recommendation_id": "rec:ffce61f70cad230f",
           "report_date": "2026-12-02",
-          "generated_at": "2026-12-02T15:35:16+08:00",
+          "generated_at": "2026-12-02T15:50:16+08:00",
           "code": "600641",
           "name": "先导基电",
           "reference_close": 35.42,
@@ -1124467,7 +1124467,7 @@
           "schema_version": "1",
           "recommendation_id": "rec:c68c663869735daf",
           "report_date": "2026-12-02",
-          "generated_at": "2026-12-02T15:35:16+08:00",
+          "generated_at": "2026-12-02T15:50:16+08:00",
           "code": "600850",
           "name": "电科数字",
           "reference_close": 14.082681528662425,
@@ -1124545,7 +1124545,7 @@
           "schema_version": "1",
           "recommendation_id": "rec:f8b1841d7adb6585",
           "report_date": "2026-12-02",
-          "generated_at": "2026-12-02T15:35:16+08:00",
+          "generated_at": "2026-12-02T15:50:16+08:00",
           "code": "601919",
           "name": "中远海控",
           "reference_close": 18.5253424381481,
@@ -1124623,7 +1124623,7 @@
           "schema_version": "1",
           "recommendation_id": "rec:05d94962f2b5a55c",
           "report_date": "2026-12-02",
-          "generated_at": "2026-12-02T15:35:16+08:00",
+          "generated_at": "2026-12-02T15:50:16+08:00",
           "code": "603097",
           "name": "江苏华辰",
           "reference_close": 22.516928571428583,
@@ -1124701,7 +1124701,7 @@
           "schema_version": "1",
           "recommendation_id": "rec:7087a4850fe94430",
           "report_date": "2026-12-02",
-          "generated_at": "2026-12-02T15:35:16+08:00",
+          "generated_at": "2026-12-02T15:50:16+08:00",
           "code": "603322",
           "name": "超讯科技",
           "reference_close": 21.116786237188883,
@@ -1124779,7 +1124779,7 @@
           "schema_version": "1",
           "recommendation_id": "rec:79a387d6c2752ab3",
           "report_date": "2026-12-02",
-          "generated_at": "2026-12-02T15:35:16+08:00",
+          "generated_at": "2026-12-02T15:50:16+08:00",
           "code": "603386",
           "name": "骏亚科技",
           "reference_close": 18.91,
@@ -1124857,7 +1124857,7 @@
           "schema_version": "1",
           "recommendation_id": "rec:ae67a205bc603873",
           "report_date": "2026-12-02",
-          "generated_at": "2026-12-02T15:35:16+08:00",
+          "generated_at": "2026-12-02T15:50:16+08:00",
           "code": "603496",
           "name": "恒为科技",
           "reference_close": 22.46,
@@ -1124935,7 +1124935,7 @@
           "schema_version": "1",
           "recommendation_id": "rec:8435b75777f4468b",
           "report_date": "2026-12-02",
-          "generated_at": "2026-12-02T15:35:16+08:00",
+          "generated_at": "2026-12-02T15:50:16+08:00",
           "code": "603678",
           "name": "火炬电子",
           "reference_close": 32.14020458068451,
@@ -1125013,7 +1125013,7 @@
           "schema_version": "1",
           "recommendation_id": "rec:0f424f944377de7c",
           "report_date": "2026-12-02",
-          "generated_at": "2026-12-02T15:35:16+08:00",
+          "generated_at": "2026-12-02T15:50:16+08:00",
           "code": "603687",
           "name": "大胜达",
           "reference_close": 15.359626038781165,
@@ -1125091,7 +1125091,7 @@
           "schema_version": "1",
           "recommendation_id": "rec:b0d8c2a498649826",
           "report_date": "2026-12-02",
-          "generated_at": "2026-12-02T15:35:16+08:00",
+          "generated_at": "2026-12-02T15:50:16+08:00",
           "code": "603893",
           "name": "瑞芯微",
           "reference_close": 234.34981172154102,
@@ -1125169,7 +1125169,7 @@
           "schema_version": "1",
           "recommendation_id": "rec:93572636ef39711e",
           "report_date": "2026-12-02",
-          "generated_at": "2026-12-02T15:35:16+08:00",
+          "generated_at": "2026-12-02T15:50:16+08:00",
           "code": "688020",
           "name": "方邦股份",
           "reference_close": 85.34,
@@ -1125247,7 +1125247,7 @@
           "schema_version": "1",
           "recommendation_id": "rec:aef641a4cda131d2",
           "report_date": "2026-12-02",
-          "generated_at": "2026-12-02T15:35:16+08:00",
+          "generated_at": "2026-12-02T15:50:16+08:00",
           "code": "688037",
           "name": "芯源微",
           "reference_close": 303.9791133416981,
@@ -1125325,7 +1125325,7 @@
           "schema_version": "1",
           "recommendation_id": "rec:13f3d49a4a182adb",
           "report_date": "2026-12-02",
-          "generated_at": "2026-12-02T15:35:16+08:00",
+          "generated_at": "2026-12-02T15:50:16+08:00",
           "code": "688048",
           "name": "长光华芯",
           "reference_close": 153.4,
@@ -1125403,7 +1125403,7 @@
           "schema_version": "1",
           "recommendation_id": "rec:ef339148bde1942b",
           "report_date": "2026-12-02",
-          "generated_at": "2026-12-02T15:35:16+08:00",
+          "generated_at": "2026-12-02T15:50:16+08:00",
           "code": "688082",
           "name": "盛美上海",
           "reference_close": 259.2,
@@ -1125481,7 +1125481,7 @@
           "schema_version": "1",
           "recommendation_id": "rec:eae2facc6e4621fb",
           "report_date": "2026-12-02",
-          "generated_at": "2026-12-02T15:35:16+08:00",
+          "generated_at": "2026-12-02T15:50:16+08:00",
           "code": "688126",
           "name": "沪硅产业",
           "reference_close": 23.02,
@@ -1125559,7 +1125559,7 @@
           "schema_version": "1",
           "recommendation_id": "rec:8d3d5b2aed34b91d",
           "report_date": "2026-12-02",
-          "generated_at": "2026-12-02T15:35:16+08:00",
+          "generated_at": "2026-12-02T15:50:16+08:00",
           "code": "688172",
           "name": "燕东微",
           "reference_close": 44.08,
@@ -1125636,7 +1125636,7 @@
           "schema_version": "1",
           "recommendation_id": "rec:daaecb90e5d8665b",
           "report_date": "2026-12-02",
-          "generated_at": "2026-12-02T15:35:16+08:00",
+          "generated_at": "2026-12-02T15:50:16+08:00",
           "code": "688200",
           "name": "华峰测控",
           "reference_close": 271.0,
@@ -1125714,7 +1125714,7 @@
           "schema_version": "1",
           "recommendation_id": "rec:b4075c9c5160144c",
           "report_date": "2026-12-02",
-          "generated_at": "2026-12-02T15:35:16+08:00",
+          "generated_at": "2026-12-02T15:50:16+08:00",
           "code": "688256",
           "name": "寒武纪",
           "reference_close": 1090.0,
@@ -1125792,7 +1125792,7 @@
           "schema_version": "1",
           "recommendation_id": "rec:d95c5859dd258700",
           "report_date": "2026-12-02",
-          "generated_at": "2026-12-02T15:35:16+08:00",
+          "generated_at": "2026-12-02T15:50:16+08:00",
           "code": "688361",
           "name": "中科飞测",
           "reference_close": 293.36,
@@ -1125870,7 +1125870,7 @@
           "schema_version": "1",
           "recommendation_id": "rec:01499ff9ebe67999",
           "report_date": "2026-12-02",
-          "generated_at": "2026-12-02T15:35:16+08:00",
+          "generated_at": "2026-12-02T15:50:16+08:00",
           "code": "688372",
           "name": "伟测科技",
           "reference_close": 110.9,
@@ -1125948,7 +1125948,7 @@
           "schema_version": "1",
           "recommendation_id": "rec:93f527b36085f860",
           "report_date": "2026-12-02",
-          "generated_at": "2026-12-02T15:35:16+08:00",
+          "generated_at": "2026-12-02T15:50:16+08:00",
           "code": "688432",
           "name": "有研硅",
           "reference_close": 35.58,
@@ -1126026,7 +1126026,7 @@
           "schema_version": "1",
           "recommendation_id": "rec:96ecba635b5aaaba",
           "report_date": "2026-12-02",
-          "generated_at": "2026-12-02T15:35:16+08:00",
+          "generated_at": "2026-12-02T15:50:16+08:00",
           "code": "688498",
           "name": "源杰科技",
           "reference_close": 810.0769084995213,
@@ -1126103,7 +1126103,7 @@
           "schema_version": "1",
           "recommendation_id": "rec:398eb40f61dcf87c",
           "report_date": "2026-12-02",
-          "generated_at": "2026-12-02T15:35:16+08:00",
+          "generated_at": "2026-12-02T15:50:16+08:00",
           "code": "688525",
           "name": "佰维存储",
           "reference_close": 148.11809574110524,
@@ -1126181,7 +1126181,7 @@
           "schema_version": "1",
           "recommendation_id": "rec:a074f16871ac566b",
           "report_date": "2026-12-02",
-          "generated_at": "2026-12-02T15:35:16+08:00",
+          "generated_at": "2026-12-02T15:50:16+08:00",
           "code": "688609",
           "name": "九联科技",
           "reference_close": 8.234957627118646,
@@ -1126259,7 +1126259,7 @@
           "schema_version": "1",
           "recommendation_id": "rec:e6bfbb7e45aae689",
           "report_date": "2026-12-02",
-          "generated_at": "2026-12-02T15:35:16+08:00",
+          "generated_at": "2026-12-02T15:50:16+08:00",
           "code": "688627",
           "name": "精智达",
           "reference_close": 267.02,
@@ -1126337,7 +1126337,7 @@
           "schema_version": "1",
           "recommendation_id": "rec:8a5d46dcbb071a2a",
           "report_date": "2026-12-02",
-          "generated_at": "2026-12-02T15:35:16+08:00",
+          "generated_at": "2026-12-02T15:50:16+08:00",
           "code": "688630",
           "name": "芯碁微装",
           "reference_close": 320.0,
@@ -1126415,7 +1126415,7 @@
           "schema_version": "1",
           "recommendation_id": "rec:4948114f8094c7a7",
           "report_date": "2026-12-02",
-          "generated_at": "2026-12-02T15:35:16+08:00",
+          "generated_at": "2026-12-02T15:50:16+08:00",
           "code": "688636",
           "name": "智明达",
           "reference_close": 26.67706708268331,
@@ -1126493,7 +1126493,7 @@
           "schema_version": "1",
           "recommendation_id": "rec:465a789bb3d7457b",
           "report_date": "2026-12-02",
-          "generated_at": "2026-12-02T15:35:16+08:00",
+          "generated_at": "2026-12-02T15:50:16+08:00",
           "code": "688651",
           "name": "盛邦安全",
           "reference_close": 19.915392362568195,
@@ -1126571,7 +1126571,7 @@
           "schema_version": "1",
           "recommendation_id": "rec:5a242ac44aaeb74a",
           "report_date": "2026-12-02",
-          "generated_at": "2026-12-02T15:35:16+08:00",
+          "generated_at": "2026-12-02T15:50:16+08:00",
           "code": "688795",
           "name": "摩尔线程",
           "reference_close": 322.99,
@@ -1126649,7 +1126649,7 @@
           "schema_version": "1",
           "recommendation_id": "rec:c45f11ae10642a59",
           "report_date": "2026-12-02",
-          "generated_at": "2026-12-02T15:35:16+08:00",
+          "generated_at": "2026-12-02T15:50:16+08:00",
           "code": "688802",
           "name": "沐曦股份",
           "reference_close": 443.8,
@@ -1135060,7 +1135060,7 @@
               "stock|SZ|302132"
             ],
             "cached_snapshot_unverified_count": 0,
-            "acquired_at": "2026-12-02T15:35:16.173910+08:00",
+            "acquired_at": "2026-12-02T15:50:16.171934+08:00",
             "quote_fetch": {
               "complete": true,
               "requested": 5581,
@@ -1135080,9 +1135080,9 @@
               "quote_sources": {
                 "sina": 5574
               },
-              "started_at": "2026-12-02T15:35:14.836331+08:00",
-              "as_of": "2026-12-02T15:35:15+08:00",
-              "fetched_at": "2026-12-02T15:35:15+08:00",
+              "started_at": "2026-12-02T15:50:14.788823+08:00",
+              "as_of": "2026-12-02T15:50:15+08:00",
+              "fetched_at": "2026-12-02T15:50:15+08:00",
               "attempts": [
                 {
                   "source": "sina",
@@ -1140854,7 +1140854,7 @@
               "stock|SZ|302132"
             ],
             "cached_snapshot_unverified_count": 0,
-            "acquired_at": "2026-12-02T15:35:16.173910+08:00",
+            "acquired_at": "2026-12-02T15:50:16.171934+08:00",
             "quote_fetch": {
               "complete": true,
               "requested": 5581,
@@ -1140874,9 +1140874,9 @@
               "quote_sources": {
                 "sina": 5574
               },
-              "started_at": "2026-12-02T15:35:14.836331+08:00",
-              "as_of": "2026-12-02T15:35:15+08:00",
-              "fetched_at": "2026-12-02T15:35:15+08:00",
+              "started_at": "2026-12-02T15:50:14.788823+08:00",
+              "as_of": "2026-12-02T15:50:15+08:00",
+              "fetched_at": "2026-12-02T15:50:15+08:00",
               "attempts": [
                 {
                   "source": "sina",
@@ -1146639,7 +1146639,7 @@
               "stock|SZ|302132"
             ],
             "cached_snapshot_unverified_count": 0,
-            "acquired_at": "2026-12-02T15:35:16.173910+08:00",
+            "acquired_at": "2026-12-02T15:50:16.171934+08:00",
             "quote_fetch": {
               "complete": true,
               "requested": 5581,
@@ -1146659,9 +1146659,9 @@
               "quote_sources": {
                 "sina": 5574
               },
-              "started_at": "2026-12-02T15:35:14.836331+08:00",
-              "as_of": "2026-12-02T15:35:15+08:00",
-              "fetched_at": "2026-12-02T15:35:15+08:00",
+              "started_at": "2026-12-02T15:50:14.788823+08:00",
+              "as_of": "2026-12-02T15:50:15+08:00",
+              "fetched_at": "2026-12-02T15:50:15+08:00",
               "attempts": [
                 {
                   "source": "sina",
@@ -1152424,7 +1152424,7 @@
               "stock|SZ|302132"
             ],
             "cached_snapshot_unverified_count": 0,
-            "acquired_at": "2026-12-02T15:35:16.173910+08:00",
+            "acquired_at": "2026-12-02T15:50:16.171934+08:00",
             "quote_fetch": {
               "complete": true,
               "requested": 5581,
@@ -1152444,9 +1152444,9 @@
               "quote_sources": {
                 "sina": 5574
               },
-              "started_at": "2026-12-02T15:35:14.836331+08:00",
-              "as_of": "2026-12-02T15:35:15+08:00",
-              "fetched_at": "2026-12-02T15:35:15+08:00",
+              "started_at": "2026-12-02T15:50:14.788823+08:00",
+              "as_of": "2026-12-02T15:50:15+08:00",
+              "fetched_at": "2026-12-02T15:50:15+08:00",
               "attempts": [
                 {
                   "source": "sina",
@@ -1158210,7 +1158210,7 @@
               "stock|SZ|302132"
             ],
             "cached_snapshot_unverified_count": 0,
-            "acquired_at": "2026-12-02T15:35:16.173910+08:00",
+            "acquired_at": "2026-12-02T15:50:16.171934+08:00",
             "quote_fetch": {
               "complete": true,
               "requested": 5581,
@@ -1158230,9 +1158230,9 @@
               "quote_sources": {
                 "sina": 5574
               },
-              "started_at": "2026-12-02T15:35:14.836331+08:00",
-              "as_of": "2026-12-02T15:35:15+08:00",
-              "fetched_at": "2026-12-02T15:35:15+08:00",
+              "started_at": "2026-12-02T15:50:14.788823+08:00",
+              "as_of": "2026-12-02T15:50:15+08:00",
+              "fetched_at": "2026-12-02T15:50:15+08:00",
               "attempts": [
                 {
                   "source": "sina",
@@ -1164006,7 +1164006,7 @@
               "stock|SZ|302132"
             ],
             "cached_snapshot_unverified_count": 0,
-            "acquired_at": "2026-12-02T15:35:16.173910+08:00",
+            "acquired_at": "2026-12-02T15:50:16.171934+08:00",
             "quote_fetch": {
               "complete": true,
               "requested": 5581,
@@ -1164026,9 +1164026,9 @@
               "quote_sources": {
                 "sina": 5574
               },
-              "started_at": "2026-12-02T15:35:14.836331+08:00",
-              "as_of": "2026-12-02T15:35:15+08:00",
-              "fetched_at": "2026-12-02T15:35:15+08:00",
+              "started_at": "2026-12-02T15:50:14.788823+08:00",
+              "as_of": "2026-12-02T15:50:15+08:00",
+              "fetched_at": "2026-12-02T15:50:15+08:00",
               "attempts": [
                 {
                   "source": "sina",
@@ -1171581,8 +1171581,8 @@
         },
         "data_quality": {
           "report_date": "2026-12-02",
-          "generated_at": "2026-12-02T15:35:16+08:00",
-          "as_of": "2026-12-02T15:35:16+08:00",
+          "generated_at": "2026-12-02T15:50:16+08:00",
+          "as_of": "2026-12-02T15:50:16+08:00",
           "bar_state": "closed",
           "is_trading_day": true,
           "is_official": true,
@@ -1176348,9 +1176348,11 @@
                   "2026-08-06"
                 ],
                 "reasons": [
+                  "repair_cooldown",
                   "eastmoney:repair_source_unavailable",
                   "tencent:repair_source_unavailable"
-                ]
+                ],
+                "next_attempt_at": 1796218532.4990132
               },
               {
                 "code": "300891",
@@ -1176359,9 +1176361,11 @@
                   "2026-08-06"
                 ],
                 "reasons": [
+                  "repair_cooldown",
                   "eastmoney:repair_source_unavailable",
                   "tencent:repair_source_unavailable"
-                ]
+                ],
+                "next_attempt_at": 1796218532.698038
               },
               {
                 "code": "300905",
@@ -1176380,9 +1176384,11 @@
                   "2026-08-06"
                 ],
                 "reasons": [
+                  "repair_cooldown",
                   "eastmoney:repair_source_unavailable",
                   "tencent:repair_source_unavailable"
-                ]
+                ],
+                "next_attempt_at": 1796218532.90889
               },
               {
                 "code": "300920",
@@ -1176391,9 +1176397,11 @@
                   "2026-08-06"
                 ],
                 "reasons": [
+                  "repair_cooldown",
                   "eastmoney:repair_source_unavailable",
                   "tencent:repair_source_unavailable"
-                ]
+                ],
+                "next_attempt_at": 1796218533.108945
               },
               {
                 "code": "300921",
@@ -1176402,9 +1176410,11 @@
                   "2026-08-06"
                 ],
                 "reasons": [
+                  "repair_cooldown",
                   "eastmoney:repair_source_unavailable",
                   "tencent:repair_source_unavailable"
-                ]
+                ],
+                "next_attempt_at": 1796218533.3131251
               },
               {
                 "code": "300927",
@@ -1176413,9 +1176423,11 @@
                   "2026-08-06"
                 ],
                 "reasons": [
+                  "repair_cooldown",
                   "eastmoney:repair_source_unavailable",
                   "tencent:repair_source_unavailable"
-                ]
+                ],
+                "next_attempt_at": 1796218533.5089889
               },
               {
                 "code": "300959",
@@ -1176424,9 +1176436,11 @@
                   "2026-08-06"
                 ],
                 "reasons": [
+                  "repair_cooldown",
                   "eastmoney:repair_source_unavailable",
                   "tencent:repair_source_unavailable"
-                ]
+                ],
+                "next_attempt_at": 1796218533.7239401
               },
               {
                 "code": "300980",
@@ -1176445,9 +1176459,11 @@
                   "2026-08-06"
                 ],
                 "reasons": [
+                  "repair_cooldown",
                   "eastmoney:repair_source_unavailable",
                   "tencent:repair_source_unavailable"
-                ]
+                ],
+                "next_attempt_at": 1796218533.911296
               },
               {
                 "code": "301003",
@@ -1176456,7 +1176472,8 @@
                   "2026-08-06"
                 ],
                 "reasons": [
-                  "repair_budget_exhausted"
+                  "eastmoney:repair_source_unavailable",
+                  "tencent:repair_source_unavailable"
                 ]
               },
               {
@@ -1176466,7 +1176483,8 @@
                   "2026-08-06"
                 ],
                 "reasons": [
-                  "repair_budget_exhausted"
+                  "eastmoney:repair_source_unavailable",
+                  "tencent:repair_source_unavailable"
                 ]
               },
               {
@@ -1176476,7 +1176494,8 @@
                   "2026-08-06"
                 ],
                 "reasons": [
-                  "repair_budget_exhausted"
+                  "eastmoney:repair_source_unavailable",
+                  "tencent:repair_source_unavailable"
                 ]
               },
               {
@@ -1176486,7 +1176505,8 @@
                   "2026-08-06"
                 ],
                 "reasons": [
-                  "repair_budget_exhausted"
+                  "eastmoney:repair_source_unavailable",
+                  "tencent:repair_source_unavailable"
                 ]
               },
               {
@@ -1176496,7 +1176516,8 @@
                   "2026-08-06"
                 ],
                 "reasons": [
-                  "repair_budget_exhausted"
+                  "eastmoney:repair_source_unavailable",
+                  "tencent:repair_source_unavailable"
                 ]
               },
               {
@@ -1176506,7 +1176527,8 @@
                   "2026-08-06"
                 ],
                 "reasons": [
-                  "repair_budget_exhausted"
+                  "eastmoney:repair_source_unavailable",
+                  "tencent:repair_source_unavailable"
                 ]
               },
               {
@@ -1176516,7 +1176538,8 @@
                   "2026-08-06"
                 ],
                 "reasons": [
-                  "repair_budget_exhausted"
+                  "eastmoney:repair_source_unavailable",
+                  "tencent:repair_source_unavailable"
                 ]
               },
               {
@@ -1176526,7 +1176549,8 @@
                   "2026-08-06"
                 ],
                 "reasons": [
-                  "repair_budget_exhausted"
+                  "eastmoney:repair_source_unavailable",
+                  "tencent:repair_source_unavailable"
                 ]
               },
               {
@@ -1177432,19 +1177456,19 @@
             ],
             "known_pending_count": 558,
             "queue_error": "",
-            "cooldown_count": 16,
+            "cooldown_count": 24,
             "unknown_attempt_count": 0,
             "stock_attempts": 8,
             "http_requests": 16,
             "phase_seconds": {
-              "discovery": 3.4802844169999982,
-              "queue": 0.35807646000001014,
-              "read": 0.06306937599999785,
-              "request": 1.2772268770000004,
-              "validation": 0.00035333299999962264,
-              "recheck": 0.006471667000003123
+              "discovery": 5.185257750000002,
+              "queue": 0.3049653750000054,
+              "read": 0.06847499900000642,
+              "request": 1.2090433730000036,
+              "validation": 0.00023683399999541166,
+              "recheck": 0.01012449999999987
             },
-            "elapsed_seconds": 5.206751209
+            "elapsed_seconds": 6.798450750000001
           },
           "missing_30min_count": 0,
           "stock_pool_incomplete": true,
@@ -1185604,7 +1185628,7 @@
             "板块成分身份已取齐，2只A股同日报价不可用；板块叠加检索关闭",
             "行业元数据覆盖不完整（缺失17只）"
           ],
-          "run_started_at": "2026-12-02T15:35:13+08:00",
+          "run_started_at": "2026-12-02T15:50:13+08:00",
           "personal_watchlist_config": {
             "status": "remote_live",
             "source": "worker",
@@ -1191339,7 +1191363,7 @@
               "stock|SZ|302132"
             ],
             "cached_snapshot_unverified_count": 0,
-            "acquired_at": "2026-12-02T15:35:16.173910+08:00",
+            "acquired_at": "2026-12-02T15:50:16.171934+08:00",
             "quote_fetch": {
               "complete": true,
               "requested": 5581,
@@ -1191359,9 +1191383,9 @@
               "quote_sources": {
                 "sina": 5574
               },
-              "started_at": "2026-12-02T15:35:14.836331+08:00",
-              "as_of": "2026-12-02T15:35:15+08:00",
-              "fetched_at": "2026-12-02T15:35:15+08:00",
+              "started_at": "2026-12-02T15:50:14.788823+08:00",
+              "as_of": "2026-12-02T15:50:15+08:00",
+              "fetched_at": "2026-12-02T15:50:15+08:00",
               "attempts": [
                 {
                   "source": "sina",
@@ -1197269,7 +1197293,7 @@
                 "stock|SZ|302132"
               ],
               "cached_snapshot_unverified_count": 0,
-              "acquired_at": "2026-12-02T15:35:16.173910+08:00",
+              "acquired_at": "2026-12-02T15:50:16.171934+08:00",
               "quote_fetch": {
                 "complete": true,
                 "requested": 5581,
@@ -1197289,9 +1197313,9 @@
                 "quote_sources": {
                   "sina": 5574
                 },
-                "started_at": "2026-12-02T15:35:14.836331+08:00",
-                "as_of": "2026-12-02T15:35:15+08:00",
-                "fetched_at": "2026-12-02T15:35:15+08:00",
+                "started_at": "2026-12-02T15:50:14.788823+08:00",
+                "as_of": "2026-12-02T15:50:15+08:00",
+                "fetched_at": "2026-12-02T15:50:15+08:00",
                 "attempts": [
                   {
                     "source": "sina",
@@ -1204048,7 +1204072,7 @@
                   "stock|SZ|302132"
                 ],
                 "cached_snapshot_unverified_count": 0,
-                "acquired_at": "2026-12-02T15:35:16.173910+08:00",
+                "acquired_at": "2026-12-02T15:50:16.171934+08:00",
                 "quote_fetch": {
                   "complete": true,
                   "requested": 5581,
@@ -1204068,9 +1204092,9 @@
                   "quote_sources": {
                     "sina": 5574
                   },
-                  "started_at": "2026-12-02T15:35:14.836331+08:00",
-                  "as_of": "2026-12-02T15:35:15+08:00",
-                  "fetched_at": "2026-12-02T15:35:15+08:00",
+                  "started_at": "2026-12-02T15:50:14.788823+08:00",
+                  "as_of": "2026-12-02T15:50:15+08:00",
+                  "fetched_at": "2026-12-02T15:50:15+08:00",
                   "attempts": [
                     {
                       "source": "sina",
@@ -1210826,7 +1210850,7 @@
                   "stock|SZ|302132"
                 ],
                 "cached_snapshot_unverified_count": 0,
-                "acquired_at": "2026-12-02T15:35:16.173910+08:00",
+                "acquired_at": "2026-12-02T15:50:16.171934+08:00",
                 "quote_fetch": {
                   "complete": true,
                   "requested": 5581,
@@ -1210846,9 +1210870,9 @@
                   "quote_sources": {
                     "sina": 5574
                   },
-                  "started_at": "2026-12-02T15:35:14.836331+08:00",
-                  "as_of": "2026-12-02T15:35:15+08:00",
-                  "fetched_at": "2026-12-02T15:35:15+08:00",
+                  "started_at": "2026-12-02T15:50:14.788823+08:00",
+                  "as_of": "2026-12-02T15:50:15+08:00",
+                  "fetched_at": "2026-12-02T15:50:15+08:00",
                   "attempts": [
                     {
                       "source": "sina",
@@ -1211715,104 +1211739,6 @@
                 "603516"
               ],
               "failure_evidence": {
-                "603080": {
-                  "interval": "30m",
-                  "status": "price_basis_unverified",
-                  "latest_date": "2026-12-02",
-                  "latest_ts": "2026-12-02 15:00:00",
-                  "source": "sina",
-                  "bars": 80,
-                  "stale": false,
-                  "is_final": true,
-                  "adjustment": "unverified",
-                  "minute_to_daily": {
-                    "schema_version": 1,
-                    "status": "pending",
-                    "reason": "minute_window_unverified",
-                    "identity_key": "stock|SH|603080",
-                    "interval": "30m",
-                    "as_of": "2026-12-02T15:35:16+08:00"
-                  },
-                  "price_basis_failure": "indeterminate_flat_day:2026-11-30",
-                  "attempt_evidence": [
-                    {
-                      "trade_date": "2026-12-02",
-                      "identity": "stock|SH|603080",
-                      "interval": "30m",
-                      "provider": "sina",
-                      "attempt": 1,
-                      "result": "rejected",
-                      "reason": "indeterminate_flat_day:2026-11-30",
-                      "http_status": 200,
-                      "content_type": "application/javascript; charset=gbk",
-                      "response_summary": "json_array length=240",
-                      "exception_category": "validation",
-                      "exception_type": "FinalValidationError"
-                    },
-                    {
-                      "trade_date": "2026-12-02",
-                      "identity": "stock|SH|603080",
-                      "interval": "30m",
-                      "provider": "tencent",
-                      "attempt": 2,
-                      "result": "rejected",
-                      "reason": "raw_daily_conflict:2026-11-23",
-                      "http_status": 200,
-                      "content_type": "text/html; charset=UTF-8",
-                      "response_summary": "json_object",
-                      "exception_category": "validation",
-                      "exception_type": "FinalValidationError"
-                    },
-                    {
-                      "trade_date": "2026-12-02",
-                      "identity": "stock|SH|603080",
-                      "interval": "30m",
-                      "provider": "eastmoney",
-                      "attempt": 3,
-                      "result": "failed",
-                      "reason": "connection_error",
-                      "exception_category": "connection",
-                      "exception_type": "ConnectionError"
-                    },
-                    {
-                      "trade_date": "2026-12-02",
-                      "identity": "stock|SH|603080",
-                      "interval": "30m",
-                      "provider": "sina",
-                      "attempt": 4,
-                      "result": "rejected",
-                      "reason": "indeterminate_flat_day:2026-11-30",
-                      "http_status": 200,
-                      "content_type": "application/javascript; charset=gbk",
-                      "response_summary": "json_array length=240",
-                      "exception_category": "validation",
-                      "exception_type": "FinalValidationError"
-                    }
-                  ],
-                  "rejected": [
-                    {
-                      "provider": "sina",
-                      "reason": "indeterminate_flat_day:2026-11-30"
-                    },
-                    {
-                      "provider": "tencent",
-                      "reason": "raw_daily_conflict:2026-11-23"
-                    },
-                    {
-                      "provider": "eastmoney",
-                      "reason": "connection_error"
-                    },
-                    {
-                      "provider": "sina",
-                      "reason": "indeterminate_flat_day:2026-11-30"
-                    }
-                  ],
-                  "latest_cache_date": "2026-12-02",
-                  "cache_stale": false,
-                  "cache_bars": 80,
-                  "final_adopted": false,
-                  "rejection_reason": "indeterminate_flat_day:2026-11-30"
-                },
                 "603516": {
                   "interval": "30m",
                   "status": "price_basis_unverified",
@@ -1211829,7 +1211755,7 @@
                     "reason": "minute_window_unverified",
                     "identity_key": "stock|SH|603516",
                     "interval": "30m",
-                    "as_of": "2026-12-02T15:35:16+08:00"
+                    "as_of": "2026-12-02T15:50:16+08:00"
                   },
                   "price_basis_failure": "indeterminate_flat_day:2026-11-24",
                   "attempt_evidence": [
@@ -1211910,6 +1211836,104 @@
                   "cache_bars": 80,
                   "final_adopted": false,
                   "rejection_reason": "indeterminate_flat_day:2026-11-24"
+                },
+                "603080": {
+                  "interval": "30m",
+                  "status": "price_basis_unverified",
+                  "latest_date": "2026-12-02",
+                  "latest_ts": "2026-12-02 15:00:00",
+                  "source": "sina",
+                  "bars": 80,
+                  "stale": false,
+                  "is_final": true,
+                  "adjustment": "unverified",
+                  "minute_to_daily": {
+                    "schema_version": 1,
+                    "status": "pending",
+                    "reason": "minute_window_unverified",
+                    "identity_key": "stock|SH|603080",
+                    "interval": "30m",
+                    "as_of": "2026-12-02T15:50:16+08:00"
+                  },
+                  "price_basis_failure": "indeterminate_flat_day:2026-11-30",
+                  "attempt_evidence": [
+                    {
+                      "trade_date": "2026-12-02",
+                      "identity": "stock|SH|603080",
+                      "interval": "30m",
+                      "provider": "sina",
+                      "attempt": 1,
+                      "result": "rejected",
+                      "reason": "indeterminate_flat_day:2026-11-30",
+                      "http_status": 200,
+                      "content_type": "application/javascript; charset=gbk",
+                      "response_summary": "json_array length=240",
+                      "exception_category": "validation",
+                      "exception_type": "FinalValidationError"
+                    },
+                    {
+                      "trade_date": "2026-12-02",
+                      "identity": "stock|SH|603080",
+                      "interval": "30m",
+                      "provider": "tencent",
+                      "attempt": 2,
+                      "result": "rejected",
+                      "reason": "raw_daily_conflict:2026-11-23",
+                      "http_status": 200,
+                      "content_type": "text/html; charset=UTF-8",
+                      "response_summary": "json_object",
+                      "exception_category": "validation",
+                      "exception_type": "FinalValidationError"
+                    },
+                    {
+                      "trade_date": "2026-12-02",
+                      "identity": "stock|SH|603080",
+                      "interval": "30m",
+                      "provider": "eastmoney",
+                      "attempt": 3,
+                      "result": "failed",
+                      "reason": "connection_error",
+                      "exception_category": "connection",
+                      "exception_type": "ConnectionError"
+                    },
+                    {
+                      "trade_date": "2026-12-02",
+                      "identity": "stock|SH|603080",
+                      "interval": "30m",
+                      "provider": "sina",
+                      "attempt": 4,
+                      "result": "rejected",
+                      "reason": "indeterminate_flat_day:2026-11-30",
+                      "http_status": 200,
+                      "content_type": "application/javascript; charset=gbk",
+                      "response_summary": "json_array length=240",
+                      "exception_category": "validation",
+                      "exception_type": "FinalValidationError"
+                    }
+                  ],
+                  "rejected": [
+                    {
+                      "provider": "sina",
+                      "reason": "indeterminate_flat_day:2026-11-30"
+                    },
+                    {
+                      "provider": "tencent",
+                      "reason": "raw_daily_conflict:2026-11-23"
+                    },
+                    {
+                      "provider": "eastmoney",
+                      "reason": "connection_error"
+                    },
+                    {
+                      "provider": "sina",
+                      "reason": "indeterminate_flat_day:2026-11-30"
+                    }
+                  ],
+                  "latest_cache_date": "2026-12-02",
+                  "cache_stale": false,
+                  "cache_bars": 80,
+                  "final_adopted": false,
+                  "rejection_reason": "indeterminate_flat_day:2026-11-30"
                 }
               },
               "blocks_strategy_output": false
@@ -1217640,7 +1217664,7 @@
               "stock|SZ|302132"
             ],
             "cached_snapshot_unverified_count": 0,
-            "acquired_at": "2026-12-02T15:35:16.173910+08:00",
+            "acquired_at": "2026-12-02T15:50:16.171934+08:00",
             "quote_fetch": {
               "complete": true,
               "requested": 5581,
@@ -1217660,9 +1217684,9 @@
               "quote_sources": {
                 "sina": 5574
               },
-              "started_at": "2026-12-02T15:35:14.836331+08:00",
-              "as_of": "2026-12-02T15:35:15+08:00",
-              "fetched_at": "2026-12-02T15:35:15+08:00",
+              "started_at": "2026-12-02T15:50:14.788823+08:00",
+              "as_of": "2026-12-02T15:50:15+08:00",
+              "fetched_at": "2026-12-02T15:50:15+08:00",
               "attempts": [
                 {
                   "source": "sina",
@@ -1221231,7 +1221255,7 @@
           "startup_watchlist": 17
         },
         "candidate_funnel": {
-          "run_id": "20261202-43b1139ebf10",
+          "run_id": "20261202-60f80e3fd45e",
           "report_date": "2026-12-02",
           "as_of": "2026-12-02",
           "candidate_count": 5935,
@@ -1222179,8 +1222203,8 @@
       },
       "data_quality": {
         "report_date": "2026-12-02",
-        "generated_at": "2026-12-02T15:35:16+08:00",
-        "as_of": "2026-12-02T15:35:16+08:00",
+        "generated_at": "2026-12-02T15:50:16+08:00",
+        "as_of": "2026-12-02T15:50:16+08:00",
         "bar_state": "closed",
         "is_trading_day": true,
         "is_official": true,
@@ -1226946,9 +1226970,11 @@
                 "2026-08-06"
               ],
               "reasons": [
+                "repair_cooldown",
                 "eastmoney:repair_source_unavailable",
                 "tencent:repair_source_unavailable"
-              ]
+              ],
+              "next_attempt_at": 1796218532.4990132
             },
             {
               "code": "300891",
@@ -1226957,9 +1226983,11 @@
                 "2026-08-06"
               ],
               "reasons": [
+                "repair_cooldown",
                 "eastmoney:repair_source_unavailable",
                 "tencent:repair_source_unavailable"
-              ]
+              ],
+              "next_attempt_at": 1796218532.698038
             },
             {
               "code": "300905",
@@ -1226978,9 +1227006,11 @@
                 "2026-08-06"
               ],
               "reasons": [
+                "repair_cooldown",
                 "eastmoney:repair_source_unavailable",
                 "tencent:repair_source_unavailable"
-              ]
+              ],
+              "next_attempt_at": 1796218532.90889
             },
             {
               "code": "300920",
@@ -1226989,9 +1227019,11 @@
                 "2026-08-06"
               ],
               "reasons": [
+                "repair_cooldown",
                 "eastmoney:repair_source_unavailable",
                 "tencent:repair_source_unavailable"
-              ]
+              ],
+              "next_attempt_at": 1796218533.108945
             },
             {
               "code": "300921",
@@ -1227000,9 +1227032,11 @@
                 "2026-08-06"
               ],
               "reasons": [
+                "repair_cooldown",
                 "eastmoney:repair_source_unavailable",
                 "tencent:repair_source_unavailable"
-              ]
+              ],
+              "next_attempt_at": 1796218533.3131251
             },
             {
               "code": "300927",
@@ -1227011,9 +1227045,11 @@
                 "2026-08-06"
               ],
               "reasons": [
+                "repair_cooldown",
                 "eastmoney:repair_source_unavailable",
                 "tencent:repair_source_unavailable"
-              ]
+              ],
+              "next_attempt_at": 1796218533.5089889
             },
             {
               "code": "300959",
@@ -1227022,9 +1227058,11 @@
                 "2026-08-06"
               ],
               "reasons": [
+                "repair_cooldown",
                 "eastmoney:repair_source_unavailable",
                 "tencent:repair_source_unavailable"
-              ]
+              ],
+              "next_attempt_at": 1796218533.7239401
             },
             {
               "code": "300980",
@@ -1227043,9 +1227081,11 @@
                 "2026-08-06"
               ],
               "reasons": [
+                "repair_cooldown",
                 "eastmoney:repair_source_unavailable",
                 "tencent:repair_source_unavailable"
-              ]
+              ],
+              "next_attempt_at": 1796218533.911296
             },
             {
               "code": "301003",
@@ -1227054,7 +1227094,8 @@
                 "2026-08-06"
               ],
               "reasons": [
-                "repair_budget_exhausted"
+                "eastmoney:repair_source_unavailable",
+                "tencent:repair_source_unavailable"
               ]
             },
             {
@@ -1227064,7 +1227105,8 @@
                 "2026-08-06"
               ],
               "reasons": [
-                "repair_budget_exhausted"
+                "eastmoney:repair_source_unavailable",
+                "tencent:repair_source_unavailable"
               ]
             },
             {
@@ -1227074,7 +1227116,8 @@
                 "2026-08-06"
               ],
               "reasons": [
-                "repair_budget_exhausted"
+                "eastmoney:repair_source_unavailable",
+                "tencent:repair_source_unavailable"
               ]
             },
             {
@@ -1227084,7 +1227127,8 @@
                 "2026-08-06"
               ],
               "reasons": [
-                "repair_budget_exhausted"
+                "eastmoney:repair_source_unavailable",
+                "tencent:repair_source_unavailable"
               ]
             },
             {
@@ -1227094,7 +1227138,8 @@
                 "2026-08-06"
               ],
               "reasons": [
-                "repair_budget_exhausted"
+                "eastmoney:repair_source_unavailable",
+                "tencent:repair_source_unavailable"
               ]
             },
             {
@@ -1227104,7 +1227149,8 @@
                 "2026-08-06"
               ],
               "reasons": [
-                "repair_budget_exhausted"
+                "eastmoney:repair_source_unavailable",
+                "tencent:repair_source_unavailable"
               ]
             },
             {
@@ -1227114,7 +1227160,8 @@
                 "2026-08-06"
               ],
               "reasons": [
-                "repair_budget_exhausted"
+                "eastmoney:repair_source_unavailable",
+                "tencent:repair_source_unavailable"
               ]
             },
             {
@@ -1227124,7 +1227171,8 @@
                 "2026-08-06"
               ],
               "reasons": [
-                "repair_budget_exhausted"
+                "eastmoney:repair_source_unavailable",
+                "tencent:repair_source_unavailable"
               ]
             },
             {
@@ -1228030,19 +1228078,19 @@
           ],
           "known_pending_count": 558,
           "queue_error": "",
-          "cooldown_count": 16,
+          "cooldown_count": 24,
           "unknown_attempt_count": 0,
           "stock_attempts": 8,
           "http_requests": 16,
           "phase_seconds": {
-            "discovery": 3.4802844169999982,
-            "queue": 0.35807646000001014,
-            "read": 0.06306937599999785,
-            "request": 1.2772268770000004,
-            "validation": 0.00035333299999962264,
-            "recheck": 0.006471667000003123
+            "discovery": 5.185257750000002,
+            "queue": 0.3049653750000054,
+            "read": 0.06847499900000642,
+            "request": 1.2090433730000036,
+            "validation": 0.00023683399999541166,
+            "recheck": 0.01012449999999987
           },
-          "elapsed_seconds": 5.206751209
+          "elapsed_seconds": 6.798450750000001
         },
         "missing_30min_count": 0,
         "stock_pool_incomplete": true,
@@ -1236202,7 +1236250,7 @@
           "板块成分身份已取齐，2只A股同日报价不可用；板块叠加检索关闭",
           "行业元数据覆盖不完整（缺失17只）"
         ],
-        "run_started_at": "2026-12-02T15:35:13+08:00",
+        "run_started_at": "2026-12-02T15:50:13+08:00",
         "personal_watchlist_config": {
           "status": "remote_live",
           "source": "worker",
@@ -1241937,7 +1241985,7 @@
             "stock|SZ|302132"
           ],
           "cached_snapshot_unverified_count": 0,
-          "acquired_at": "2026-12-02T15:35:16.173910+08:00",
+          "acquired_at": "2026-12-02T15:50:16.171934+08:00",
           "quote_fetch": {
             "complete": true,
             "requested": 5581,
@@ -1241957,9 +1242005,9 @@
             "quote_sources": {
               "sina": 5574
             },
-            "started_at": "2026-12-02T15:35:14.836331+08:00",
-            "as_of": "2026-12-02T15:35:15+08:00",
-            "fetched_at": "2026-12-02T15:35:15+08:00",
+            "started_at": "2026-12-02T15:50:14.788823+08:00",
+            "as_of": "2026-12-02T15:50:15+08:00",
+            "fetched_at": "2026-12-02T15:50:15+08:00",
             "attempts": [
               {
                 "source": "sina",
@@ -1247867,7 +1247915,7 @@
               "stock|SZ|302132"
             ],
             "cached_snapshot_unverified_count": 0,
-            "acquired_at": "2026-12-02T15:35:16.173910+08:00",
+            "acquired_at": "2026-12-02T15:50:16.171934+08:00",
             "quote_fetch": {
               "complete": true,
               "requested": 5581,
@@ -1247887,9 +1247935,9 @@
               "quote_sources": {
                 "sina": 5574
               },
-              "started_at": "2026-12-02T15:35:14.836331+08:00",
-              "as_of": "2026-12-02T15:35:15+08:00",
-              "fetched_at": "2026-12-02T15:35:15+08:00",
+              "started_at": "2026-12-02T15:50:14.788823+08:00",
+              "as_of": "2026-12-02T15:50:15+08:00",
+              "fetched_at": "2026-12-02T15:50:15+08:00",
               "attempts": [
                 {
                   "source": "sina",
@@ -1254646,7 +1254694,7 @@
                 "stock|SZ|302132"
               ],
               "cached_snapshot_unverified_count": 0,
-              "acquired_at": "2026-12-02T15:35:16.173910+08:00",
+              "acquired_at": "2026-12-02T15:50:16.171934+08:00",
               "quote_fetch": {
                 "complete": true,
                 "requested": 5581,
@@ -1254666,9 +1254714,9 @@
                 "quote_sources": {
                   "sina": 5574
                 },
-                "started_at": "2026-12-02T15:35:14.836331+08:00",
-                "as_of": "2026-12-02T15:35:15+08:00",
-                "fetched_at": "2026-12-02T15:35:15+08:00",
+                "started_at": "2026-12-02T15:50:14.788823+08:00",
+                "as_of": "2026-12-02T15:50:15+08:00",
+                "fetched_at": "2026-12-02T15:50:15+08:00",
                 "attempts": [
                   {
                     "source": "sina",
@@ -1261424,7 +1261472,7 @@
                 "stock|SZ|302132"
               ],
               "cached_snapshot_unverified_count": 0,
-              "acquired_at": "2026-12-02T15:35:16.173910+08:00",
+              "acquired_at": "2026-12-02T15:50:16.171934+08:00",
               "quote_fetch": {
                 "complete": true,
                 "requested": 5581,
@@ -1261444,9 +1261492,9 @@
                 "quote_sources": {
                   "sina": 5574
                 },
-                "started_at": "2026-12-02T15:35:14.836331+08:00",
-                "as_of": "2026-12-02T15:35:15+08:00",
-                "fetched_at": "2026-12-02T15:35:15+08:00",
+                "started_at": "2026-12-02T15:50:14.788823+08:00",
+                "as_of": "2026-12-02T15:50:15+08:00",
+                "fetched_at": "2026-12-02T15:50:15+08:00",
                 "attempts": [
                   {
                     "source": "sina",
@@ -1262313,104 +1262361,6 @@
               "603516"
             ],
             "failure_evidence": {
-              "603080": {
-                "interval": "30m",
-                "status": "price_basis_unverified",
-                "latest_date": "2026-12-02",
-                "latest_ts": "2026-12-02 15:00:00",
-                "source": "sina",
-                "bars": 80,
-                "stale": false,
-                "is_final": true,
-                "adjustment": "unverified",
-                "minute_to_daily": {
-                  "schema_version": 1,
-                  "status": "pending",
-                  "reason": "minute_window_unverified",
-                  "identity_key": "stock|SH|603080",
-                  "interval": "30m",
-                  "as_of": "2026-12-02T15:35:16+08:00"
-                },
-                "price_basis_failure": "indeterminate_flat_day:2026-11-30",
-                "attempt_evidence": [
-                  {
-                    "trade_date": "2026-12-02",
-                    "identity": "stock|SH|603080",
-                    "interval": "30m",
-                    "provider": "sina",
-                    "attempt": 1,
-                    "result": "rejected",
-                    "reason": "indeterminate_flat_day:2026-11-30",
-                    "http_status": 200,
-                    "content_type": "application/javascript; charset=gbk",
-                    "response_summary": "json_array length=240",
-                    "exception_category": "validation",
-                    "exception_type": "FinalValidationError"
-                  },
-                  {
-                    "trade_date": "2026-12-02",
-                    "identity": "stock|SH|603080",
-                    "interval": "30m",
-                    "provider": "tencent",
-                    "attempt": 2,
-                    "result": "rejected",
-                    "reason": "raw_daily_conflict:2026-11-23",
-                    "http_status": 200,
-                    "content_type": "text/html; charset=UTF-8",
-                    "response_summary": "json_object",
-                    "exception_category": "validation",
-                    "exception_type": "FinalValidationError"
-                  },
-                  {
-                    "trade_date": "2026-12-02",
-                    "identity": "stock|SH|603080",
-                    "interval": "30m",
-                    "provider": "eastmoney",
-                    "attempt": 3,
-                    "result": "failed",
-                    "reason": "connection_error",
-                    "exception_category": "connection",
-                    "exception_type": "ConnectionError"
-                  },
-                  {
-                    "trade_date": "2026-12-02",
-                    "identity": "stock|SH|603080",
-                    "interval": "30m",
-                    "provider": "sina",
-                    "attempt": 4,
-                    "result": "rejected",
-                    "reason": "indeterminate_flat_day:2026-11-30",
-                    "http_status": 200,
-                    "content_type": "application/javascript; charset=gbk",
-                    "response_summary": "json_array length=240",
-                    "exception_category": "validation",
-                    "exception_type": "FinalValidationError"
-                  }
-                ],
-                "rejected": [
-                  {
-                    "provider": "sina",
-                    "reason": "indeterminate_flat_day:2026-11-30"
-                  },
-                  {
-                    "provider": "tencent",
-                    "reason": "raw_daily_conflict:2026-11-23"
-                  },
-                  {
-                    "provider": "eastmoney",
-                    "reason": "connection_error"
-                  },
-                  {
-                    "provider": "sina",
-                    "reason": "indeterminate_flat_day:2026-11-30"
-                  }
-                ],
-                "latest_cache_date": "2026-12-02",
-                "cache_stale": false,
-                "cache_bars": 80,
-                "final_adopted": false,
-                "rejection_reason": "indeterminate_flat_day:2026-11-30"
-              },
               "603516": {
                 "interval": "30m",
                 "status": "price_basis_unverified",
@@ -1262427,7 +1262377,7 @@
                   "reason": "minute_window_unverified",
                   "identity_key": "stock|SH|603516",
                   "interval": "30m",
-                  "as_of": "2026-12-02T15:35:16+08:00"
+                  "as_of": "2026-12-02T15:50:16+08:00"
                 },
                 "price_basis_failure": "indeterminate_flat_day:2026-11-24",
                 "attempt_evidence": [
@@ -1262508,6 +1262458,104 @@
                 "cache_bars": 80,
                 "final_adopted": false,
                 "rejection_reason": "indeterminate_flat_day:2026-11-24"
+              },
+              "603080": {
+                "interval": "30m",
+                "status": "price_basis_unverified",
+                "latest_date": "2026-12-02",
+                "latest_ts": "2026-12-02 15:00:00",
+                "source": "sina",
+                "bars": 80,
+                "stale": false,
+                "is_final": true,
+                "adjustment": "unverified",
+                "minute_to_daily": {
+                  "schema_version": 1,
+                  "status": "pending",
+                  "reason": "minute_window_unverified",
+                  "identity_key": "stock|SH|603080",
+                  "interval": "30m",
+                  "as_of": "2026-12-02T15:50:16+08:00"
+                },
+                "price_basis_failure": "indeterminate_flat_day:2026-11-30",
+                "attempt_evidence": [
+                  {
+                    "trade_date": "2026-12-02",
+                    "identity": "stock|SH|603080",
+                    "interval": "30m",
+                    "provider": "sina",
+                    "attempt": 1,
+                    "result": "rejected",
+                    "reason": "indeterminate_flat_day:2026-11-30",
+                    "http_status": 200,
+                    "content_type": "application/javascript; charset=gbk",
+                    "response_summary": "json_array length=240",
+                    "exception_category": "validation",
+                    "exception_type": "FinalValidationError"
+                  },
+                  {
+                    "trade_date": "2026-12-02",
+                    "identity": "stock|SH|603080",
+                    "interval": "30m",
+                    "provider": "tencent",
+                    "attempt": 2,
+                    "result": "rejected",
+                    "reason": "raw_daily_conflict:2026-11-23",
+                    "http_status": 200,
+                    "content_type": "text/html; charset=UTF-8",
+                    "response_summary": "json_object",
+                    "exception_category": "validation",
+                    "exception_type": "FinalValidationError"
+                  },
+                  {
+                    "trade_date": "2026-12-02",
+                    "identity": "stock|SH|603080",
+                    "interval": "30m",
+                    "provider": "eastmoney",
+                    "attempt": 3,
+                    "result": "failed",
+                    "reason": "connection_error",
+                    "exception_category": "connection",
+                    "exception_type": "ConnectionError"
+                  },
+                  {
+                    "trade_date": "2026-12-02",
+                    "identity": "stock|SH|603080",
+                    "interval": "30m",
+                    "provider": "sina",
+                    "attempt": 4,
+                    "result": "rejected",
+                    "reason": "indeterminate_flat_day:2026-11-30",
+                    "http_status": 200,
+                    "content_type": "application/javascript; charset=gbk",
+                    "response_summary": "json_array length=240",
+                    "exception_category": "validation",
+                    "exception_type": "FinalValidationError"
+                  }
+                ],
+                "rejected": [
+                  {
+                    "provider": "sina",
+                    "reason": "indeterminate_flat_day:2026-11-30"
+                  },
+                  {
+                    "provider": "tencent",
+                    "reason": "raw_daily_conflict:2026-11-23"
+                  },
+                  {
+                    "provider": "eastmoney",
+                    "reason": "connection_error"
+                  },
+                  {
+                    "provider": "sina",
+                    "reason": "indeterminate_flat_day:2026-11-30"
+                  }
+                ],
+                "latest_cache_date": "2026-12-02",
+                "cache_stale": false,
+                "cache_bars": 80,
+                "final_adopted": false,
+                "rejection_reason": "indeterminate_flat_day:2026-11-30"
               }
             },
             "blocks_strategy_output": false
@@ -1268238,7 +1268286,7 @@
             "stock|SZ|302132"
           ],
           "cached_snapshot_unverified_count": 0,
-          "acquired_at": "2026-12-02T15:35:16.173910+08:00",
+          "acquired_at": "2026-12-02T15:50:16.171934+08:00",
           "quote_fetch": {
             "complete": true,
             "requested": 5581,
@@ -1268258,9 +1268306,9 @@
             "quote_sources": {
               "sina": 5574
             },
-            "started_at": "2026-12-02T15:35:14.836331+08:00",
-            "as_of": "2026-12-02T15:35:15+08:00",
-            "fetched_at": "2026-12-02T15:35:15+08:00",
+            "started_at": "2026-12-02T15:50:14.788823+08:00",
+            "as_of": "2026-12-02T15:50:15+08:00",
+            "fetched_at": "2026-12-02T15:50:15+08:00",
             "attempts": [
               {
                 "source": "sina",
@@ -1270248,7 +1270296,7 @@
                 "status": "verified",
                 "identity_key": "stock|SZ|301380",
                 "interval": "15m",
-                "as_of": "2026-12-02T15:35:16+08:00",
+                "as_of": "2026-12-02T15:50:16+08:00",
                 "window_start": "2026-11-13 10:45:00",
                 "window_end": "2026-12-02 15:00:00",
                 "input_adjustment": "unverified",
@@ -1270665,7 +1270713,7 @@
                     "receipt_as_of": "2026-12-02T15:05:41+08:00"
                   }
                 },
-                "sha256": "c908051a18e6bab0fb147870c2f199d9f62330767f05353c75d449e1f865c5d9"
+                "sha256": "45bc33b3cd0d58ba2599683289e4b90a995229a4cf6f272c8ffae661be8aaa34"
               },
               "latest_cache_date": "2026-12-02",
               "cache_stale": false,
@@ -1272268,7 +1272316,7 @@
                 "status": "verified",
                 "identity_key": "stock|SH|601919",
                 "interval": "15m",
-                "as_of": "2026-12-02T15:35:16+08:00",
+                "as_of": "2026-12-02T15:50:16+08:00",
                 "window_start": "2026-11-13 10:45:00",
                 "window_end": "2026-12-02 15:00:00",
                 "input_adjustment": "unverified",
@@ -1272685,7 +1272733,7 @@
                     "receipt_as_of": "2026-12-02T15:05:41+08:00"
                   }
                 },
-                "sha256": "144815b474ac05b38bac168bce9562f688bf1b23c3021150fc8e1739c5902f9d"
+                "sha256": "639c44ba704cf6bc4aef87fc15036544d535200f1da2daf72147fbcc66527bc2"
               },
               "latest_cache_date": "2026-12-02",
               "cache_stale": false,
@@ -1274284,7 +1274332,7 @@
                 "status": "verified",
                 "identity_key": "stock|SZ|300369",
                 "interval": "15m",
-                "as_of": "2026-12-02T15:35:16+08:00",
+                "as_of": "2026-12-02T15:50:16+08:00",
                 "window_start": "2026-11-13 10:45:00",
                 "window_end": "2026-12-02 15:00:00",
                 "input_adjustment": "unverified",
@@ -1274701,7 +1274749,7 @@
                     "receipt_as_of": "2026-12-02T15:05:41+08:00"
                   }
                 },
-                "sha256": "0cf052cfa0712af22eb3614d7db784aeed3be4cc478cc4191ee459a86aaf5780"
+                "sha256": "c9e57631f2194ae0bf4aab7f21e7ceacb371daeba31fdd91801cf27bb67570a4"
               },
               "latest_cache_date": "2026-12-02",
               "cache_stale": false,
@@ -1276307,7 +1276355,7 @@
                 "status": "verified",
                 "identity_key": "stock|SZ|300454",
                 "interval": "15m",
-                "as_of": "2026-12-02T15:35:16+08:00",
+                "as_of": "2026-12-02T15:50:16+08:00",
                 "window_start": "2026-11-13 10:45:00",
                 "window_end": "2026-12-02 15:00:00",
                 "input_adjustment": "unverified",
@@ -1276724,7 +1276772,7 @@
                     "receipt_as_of": "2026-12-02T15:05:41+08:00"
                   }
                 },
-                "sha256": "2bf90e30c959ff360eecd874980d0ad315dbdbada6fec4815406d1a0f8f9b935"
+                "sha256": "f41a5b14e7a7d800e40bad203d2394a5a31880e09dcb669bce857301a24ccd45"
               },
               "latest_cache_date": "2026-12-02",
               "cache_stale": false,
@@ -1278329,7 +1278377,7 @@
                 "status": "verified",
                 "identity_key": "stock|SH|688048",
                 "interval": "15m",
-                "as_of": "2026-12-02T15:35:16+08:00",
+                "as_of": "2026-12-02T15:50:16+08:00",
                 "window_start": "2026-11-13 10:45:00",
                 "window_end": "2026-12-02 15:00:00",
                 "input_adjustment": "unverified",
@@ -1278746,7 +1278794,7 @@
                     "receipt_as_of": "2026-12-02T15:05:41+08:00"
                   }
                 },
-                "sha256": "0b2467c9b72b008e6d72e83487cbaaaf64c6b8b239327e807cc35d6c6703d5d8"
+                "sha256": "e254cfc40c685ccb10de9df546af21a3187047b19295f6ae5660adc86b5de4c2"
               },
               "latest_cache_date": "2026-12-02",
               "cache_stale": false,
@@ -1280351,7 +1280399,7 @@
                 "status": "verified",
                 "identity_key": "stock|SH|688795",
                 "interval": "15m",
-                "as_of": "2026-12-02T15:35:16+08:00",
+                "as_of": "2026-12-02T15:50:16+08:00",
                 "window_start": "2026-11-13 10:45:00",
                 "window_end": "2026-12-02 15:00:00",
                 "input_adjustment": "unverified",
@@ -1280768,7 +1280816,7 @@
                     "receipt_as_of": "2026-12-02T15:05:41+08:00"
                   }
                 },
-                "sha256": "2ac188c48174ac339563b87f4d4f3c609b3da097385d243cc339f7cbe6c31db5"
+                "sha256": "6f4b450317280bcabae353bd7445a4ea25235812dd3dc1d36928f12d8631d590"
               },
               "latest_cache_date": "2026-12-02",
               "cache_stale": false,
@@ -1282373,7 +1282421,7 @@
                 "status": "verified",
                 "identity_key": "stock|SZ|300604",
                 "interval": "15m",
-                "as_of": "2026-12-02T15:35:16+08:00",
+                "as_of": "2026-12-02T15:50:16+08:00",
                 "window_start": "2026-11-13 10:45:00",
                 "window_end": "2026-12-02 15:00:00",
                 "input_adjustment": "unverified",
@@ -1282790,7 +1282838,7 @@
                     "receipt_as_of": "2026-12-02T15:05:41+08:00"
                   }
                 },
-                "sha256": "4642dcc51820df339d92941b2e77272137d13e83fac65cafe0ece1cdf0a61aa1"
+                "sha256": "20b340fa7b49f3ac181c38920700b0ce5a1fabc9fa123a13f0466f6a801931c8"
               },
               "latest_cache_date": "2026-12-02",
               "cache_stale": false,
@@ -1284395,7 +1284443,7 @@
                 "status": "verified",
                 "identity_key": "stock|SH|600641",
                 "interval": "15m",
-                "as_of": "2026-12-02T15:35:16+08:00",
+                "as_of": "2026-12-02T15:50:16+08:00",
                 "window_start": "2026-11-13 10:45:00",
                 "window_end": "2026-12-02 15:00:00",
                 "input_adjustment": "unverified",
@@ -1284812,7 +1284860,7 @@
                     "receipt_as_of": "2026-12-02T15:05:41+08:00"
                   }
                 },
-                "sha256": "3d79515f965a17e02f475e1b6d00c1d057e9a9e92d9661f58182975fd24895d3"
+                "sha256": "3c0b2200a9dbc01a6f99c433423a0cfed35895a44d76e65e87cdd82eb46b23dd"
               },
               "latest_cache_date": "2026-12-02",
               "cache_stale": false,
@@ -1286413,7 +1286461,7 @@
                 "status": "verified",
                 "identity_key": "stock|SH|600584",
                 "interval": "15m",
-                "as_of": "2026-12-02T15:35:16+08:00",
+                "as_of": "2026-12-02T15:50:16+08:00",
                 "window_start": "2026-11-13 10:45:00",
                 "window_end": "2026-12-02 15:00:00",
                 "input_adjustment": "unverified",
@@ -1286830,7 +1286878,7 @@
                     "receipt_as_of": "2026-12-02T15:05:41+08:00"
                   }
                 },
-                "sha256": "481ef555573bbe293ba6f69ada0b6c2bfdd20f3d476b3d4a46771e039f07d86c"
+                "sha256": "af2458553631db3cdf064a3565de19e3ab2af7a14addded8019dc90251b2cb49"
               },
               "latest_cache_date": "2026-12-02",
               "cache_stale": false,
@@ -1288431,7 +1288479,7 @@
                 "status": "verified",
                 "identity_key": "stock|SH|688361",
                 "interval": "15m",
-                "as_of": "2026-12-02T15:35:16+08:00",
+                "as_of": "2026-12-02T15:50:16+08:00",
                 "window_start": "2026-11-13 10:45:00",
                 "window_end": "2026-12-02 15:00:00",
                 "input_adjustment": "unverified",
@@ -1288848,7 +1288896,7 @@
                     "receipt_as_of": "2026-12-02T15:05:41+08:00"
                   }
                 },
-                "sha256": "92a9cc8e534935ec4bb4ff6ad34df3d6f850a0776a5caa812deb54d4ee6e1d03"
+                "sha256": "219871efff66a44327986a71853bbedfd4b71d2cf452b12b3ff9ea94d1b00c11"
               },
               "latest_cache_date": "2026-12-02",
               "cache_stale": false,
@@ -1290453,7 +1290501,7 @@
                 "status": "verified",
                 "identity_key": "stock|SZ|300613",
                 "interval": "15m",
-                "as_of": "2026-12-02T15:35:16+08:00",
+                "as_of": "2026-12-02T15:50:16+08:00",
                 "window_start": "2026-11-13 10:45:00",
                 "window_end": "2026-12-02 15:00:00",
                 "input_adjustment": "unverified",
@@ -1290870,7 +1290918,7 @@
                     "receipt_as_of": "2026-12-02T15:05:41+08:00"
                   }
                 },
-                "sha256": "10688a9f8bb68f75dd2beed19b6275b6d751e54af212f8556b35e40f3085c4b9"
+                "sha256": "cba938166f8483544cd8521aaa7296c3c354a2dde9890b20713619f6461e0408"
               },
               "latest_cache_date": "2026-12-02",
               "cache_stale": false,
@@ -1292476,7 +1292524,7 @@
                 "status": "verified",
                 "identity_key": "stock|SH|603322",
                 "interval": "15m",
-                "as_of": "2026-12-02T15:35:16+08:00",
+                "as_of": "2026-12-02T15:50:16+08:00",
                 "window_start": "2026-11-13 10:45:00",
                 "window_end": "2026-12-02 15:00:00",
                 "input_adjustment": "unverified",
@@ -1292893,7 +1292941,7 @@
                     "receipt_as_of": "2026-12-02T15:05:41+08:00"
                   }
                 },
-                "sha256": "8bce9eedfe42f2b644d953a96ba179a1274ba62138f1ec837e2ed6b400e27891"
+                "sha256": "432f1fc8fdb1ffe1f5f61014a2886c845ff01d2f4aca6d8c937151ad4be36ad5"
               },
               "latest_cache_date": "2026-12-02",
               "cache_stale": false,
@@ -1294494,7 +1294542,7 @@
                 "status": "verified",
                 "identity_key": "stock|SH|688200",
                 "interval": "15m",
-                "as_of": "2026-12-02T15:35:16+08:00",
+                "as_of": "2026-12-02T15:50:16+08:00",
                 "window_start": "2026-11-13 10:45:00",
                 "window_end": "2026-12-02 15:00:00",
                 "input_adjustment": "unverified",
@@ -1294911,7 +1294959,7 @@
                     "receipt_as_of": "2026-12-02T15:05:41+08:00"
                   }
                 },
-                "sha256": "712083bf862f31320616cc89b9bce4eef4dbea1b9f251991f6d91ac9d19a5814"
+                "sha256": "7574efc61d57eecd2f4bc4a98e2efbd3e2ded11905a874ea8872391fa69f2872"
               },
               "latest_cache_date": "2026-12-02",
               "cache_stale": false,
@@ -1296517,7 +1296565,7 @@
                 "status": "verified",
                 "identity_key": "stock|SZ|301269",
                 "interval": "15m",
-                "as_of": "2026-12-02T15:35:16+08:00",
+                "as_of": "2026-12-02T15:50:16+08:00",
                 "window_start": "2026-11-13 10:45:00",
                 "window_end": "2026-12-02 15:00:00",
                 "input_adjustment": "unverified",
@@ -1296934,7 +1296982,7 @@
                     "receipt_as_of": "2026-12-02T15:05:41+08:00"
                   }
                 },
-                "sha256": "a9df813ea914376689222972abf415b43b03d04ac354f558cb75f8386f8dc08e"
+                "sha256": "764052612cb5aabc4dae76496029afd8157818576cbd2fa28d3ace5fb86b16cf"
               },
               "latest_cache_date": "2026-12-02",
               "cache_stale": false,
@@ -1298539,7 +1298587,7 @@
                 "status": "verified",
                 "identity_key": "stock|SH|688372",
                 "interval": "15m",
-                "as_of": "2026-12-02T15:35:16+08:00",
+                "as_of": "2026-12-02T15:50:16+08:00",
                 "window_start": "2026-11-13 10:45:00",
                 "window_end": "2026-12-02 15:00:00",
                 "input_adjustment": "unverified",
@@ -1298956,7 +1299004,7 @@
                     "receipt_as_of": "2026-12-02T15:05:41+08:00"
                   }
                 },
-                "sha256": "0f3138333d5538a7a2e1d3bb90ab7b7126430df1961eb22015a4a0242068f54c"
+                "sha256": "4168580fc00079c7f943ef39b66edd045410b955a009e51beadbc580b5c3d644"
               },
               "latest_cache_date": "2026-12-02",
               "cache_stale": false,
@@ -1300562,7 +1300610,7 @@
                 "status": "verified",
                 "identity_key": "stock|SZ|300442",
                 "interval": "15m",
-                "as_of": "2026-12-02T15:35:16+08:00",
+                "as_of": "2026-12-02T15:50:16+08:00",
                 "window_start": "2026-11-13 10:45:00",
                 "window_end": "2026-12-02 15:00:00",
                 "input_adjustment": "unverified",
@@ -1300979,7 +1301027,7 @@
                     "receipt_as_of": "2026-12-02T15:05:41+08:00"
                   }
                 },
-                "sha256": "38821772853768b5f4f44c6ffdf0cf4a1f52dbb6ee9643b3b2f6c0e2d6f17d7a"
+                "sha256": "34118bcac1cbd70ab45d75cd4d5a00a3afc13f334d7aa57e6ed3b3298bf7914b"
               },
               "latest_cache_date": "2026-12-02",
               "cache_stale": false,
@@ -1302585,7 +1302633,7 @@
                 "status": "verified",
                 "identity_key": "stock|SZ|300560",
                 "interval": "15m",
-                "as_of": "2026-12-02T15:35:16+08:00",
+                "as_of": "2026-12-02T15:50:16+08:00",
                 "window_start": "2026-11-13 10:45:00",
                 "window_end": "2026-12-02 15:00:00",
                 "input_adjustment": "unverified",
@@ -1303002,7 +1303050,7 @@
                     "receipt_as_of": "2026-12-02T15:05:41+08:00"
                   }
                 },
-                "sha256": "1532d54644b81c06e20aa534d01c8fb99b8d26667a457bb8d05c1ddcdcf7fe1e"
+                "sha256": "3d9193e6ae587c8ac9092315a5bcf70ab1f97360b80f54da0300c99471701fd1"
               },
               "latest_cache_date": "2026-12-02",
               "cache_stale": false,
@@ -1304608,7 +1304656,7 @@
                 "status": "verified",
                 "identity_key": "stock|SH|688651",
                 "interval": "15m",
-                "as_of": "2026-12-02T15:35:16+08:00",
+                "as_of": "2026-12-02T15:50:16+08:00",
                 "window_start": "2026-11-13 10:45:00",
                 "window_end": "2026-12-02 15:00:00",
                 "input_adjustment": "unverified",
@@ -1305025,7 +1305073,7 @@
                     "receipt_as_of": "2026-12-02T15:05:41+08:00"
                   }
                 },
-                "sha256": "5d9e44751f7f45dc37940d087958ab87b3b7b3fd1240d7d2e08e8bf7cd25d034"
+                "sha256": "cb99cf2ea6d3538e58583dde1b1d1f5126dd24cbe0760b4f9e8b8a40c31e37c9"
               },
               "latest_cache_date": "2026-12-02",
               "cache_stale": false,
@@ -1306631,7 +1306679,7 @@
                 "status": "verified",
                 "identity_key": "stock|SZ|300666",
                 "interval": "15m",
-                "as_of": "2026-12-02T15:35:16+08:00",
+                "as_of": "2026-12-02T15:50:16+08:00",
                 "window_start": "2026-11-13 10:45:00",
                 "window_end": "2026-12-02 15:00:00",
                 "input_adjustment": "unverified",
@@ -1307048,7 +1307096,7 @@
                     "receipt_as_of": "2026-12-02T15:05:41+08:00"
                   }
                 },
-                "sha256": "184efc42cab35c8f343c8e2fb2d8d4c98ddd540fcb4905d634bebcedc7aa23ea"
+                "sha256": "46d07eb8350d54e1560d694d308116669a7adc5ed1fa2f68b89e482ae893b4c3"
               },
               "latest_cache_date": "2026-12-02",
               "cache_stale": false,
@@ -1308653,7 +1308701,7 @@
                 "status": "verified",
                 "identity_key": "stock|SZ|301095",
                 "interval": "15m",
-                "as_of": "2026-12-02T15:35:16+08:00",
+                "as_of": "2026-12-02T15:50:16+08:00",
                 "window_start": "2026-11-13 10:45:00",
                 "window_end": "2026-12-02 15:00:00",
                 "input_adjustment": "unverified",
@@ -1309070,7 +1309118,7 @@
                     "receipt_as_of": "2026-12-02T15:05:41+08:00"
                   }
                 },
-                "sha256": "59339ded3bb8fe6433e826b861a6a0f10f9032695bf4f05ef8b8d7f8651bcdde"
+                "sha256": "9fe6b5591020335b2aaa9c4f59c2051a7f0083e77ad6b8ab99edc7a983324b18"
               },
               "latest_cache_date": "2026-12-02",
               "cache_stale": false,
@@ -1310675,7 +1310723,7 @@
                 "status": "verified",
                 "identity_key": "stock|SH|688037",
                 "interval": "15m",
-                "as_of": "2026-12-02T15:35:16+08:00",
+                "as_of": "2026-12-02T15:50:16+08:00",
                 "window_start": "2026-11-13 10:45:00",
                 "window_end": "2026-12-02 15:00:00",
                 "input_adjustment": "unverified",
@@ -1311092,7 +1311140,7 @@
                     "receipt_as_of": "2026-12-02T15:05:41+08:00"
                   }
                 },
-                "sha256": "b2a34039f76549641b88f0a1c4649caadb810653b8079f19b4e775fc23b99967"
+                "sha256": "e0b51898585f16c71d02c6759e73aa3012207390994e2ebe9d50431c8c3ee646"
               },
               "latest_cache_date": "2026-12-02",
               "cache_stale": false,
@@ -1312697,7 +1312745,7 @@
                 "status": "verified",
                 "identity_key": "stock|SH|688256",
                 "interval": "15m",
-                "as_of": "2026-12-02T15:35:16+08:00",
+                "as_of": "2026-12-02T15:50:16+08:00",
                 "window_start": "2026-11-13 10:45:00",
                 "window_end": "2026-12-02 15:00:00",
                 "input_adjustment": "unverified",
@@ -1313114,7 +1313162,7 @@
                     "receipt_as_of": "2026-12-02T15:05:41+08:00"
                   }
                 },
-                "sha256": "2e212ca93d14f2baa7967be6444125b5a8f0b16b6611e69db0be743e211a4f5b"
+                "sha256": "f2692eb4df71de286261ba6af6f05000f85b267d6534b29cb9a5ce8578274ff4"
               },
               "latest_cache_date": "2026-12-02",
               "cache_stale": false,
@@ -1314719,7 +1314767,7 @@
                 "status": "verified",
                 "identity_key": "stock|SH|688525",
                 "interval": "15m",
-                "as_of": "2026-12-02T15:35:16+08:00",
+                "as_of": "2026-12-02T15:50:16+08:00",
                 "window_start": "2026-11-13 10:45:00",
                 "window_end": "2026-12-02 15:00:00",
                 "input_adjustment": "unverified",
@@ -1315136,7 +1315184,7 @@
                     "receipt_as_of": "2026-12-02T15:05:41+08:00"
                   }
                 },
-                "sha256": "9e5fe5a9a8a8feb1aa7a48329b6218262473ca39a97d5db272ec0b94fe5c01cd"
+                "sha256": "1540dfc78919c03cab159b7b223a2a9aaa5a0be22fd88ae0ecb61f081151ee10"
               },
               "latest_cache_date": "2026-12-02",
               "cache_stale": false,
@@ -1316741,7 +1316789,7 @@
                 "status": "verified",
                 "identity_key": "stock|SH|688802",
                 "interval": "15m",
-                "as_of": "2026-12-02T15:35:16+08:00",
+                "as_of": "2026-12-02T15:50:16+08:00",
                 "window_start": "2026-11-13 10:45:00",
                 "window_end": "2026-12-02 15:00:00",
                 "input_adjustment": "unverified",
@@ -1317158,7 +1317206,7 @@
                     "receipt_as_of": "2026-12-02T15:05:41+08:00"
                   }
                 },
-                "sha256": "e75342033bee5631b71e43bb14078d42ea211c16dc6f2b942ec7152ea864ac2a"
+                "sha256": "4234c260bb185132c17ecae3740347ea0c7e80ba6288c67cfac544c255573004"
               },
               "latest_cache_date": "2026-12-02",
               "cache_stale": false,
@@ -1318764,7 +1318812,7 @@
                 "status": "verified",
                 "identity_key": "stock|SH|688082",
                 "interval": "15m",
-                "as_of": "2026-12-02T15:35:16+08:00",
+                "as_of": "2026-12-02T15:50:16+08:00",
                 "window_start": "2026-11-13 10:45:00",
                 "window_end": "2026-12-02 15:00:00",
                 "input_adjustment": "unverified",
@@ -1319181,7 +1319229,7 @@
                     "receipt_as_of": "2026-12-02T15:05:41+08:00"
                   }
                 },
-                "sha256": "4c508c799d38029b82417ceb77fdf8d590674142452e754618ca5600a9f0fcff"
+                "sha256": "961520470c3a0fd3f77cfb8c2bbb7eda2d8c5ae625b9f2dbac1b386df6812cc9"
               },
               "latest_cache_date": "2026-12-02",
               "cache_stale": false,
@@ -1320786,7 +1320834,7 @@
                 "status": "verified",
                 "identity_key": "stock|SH|603893",
                 "interval": "15m",
-                "as_of": "2026-12-02T15:35:16+08:00",
+                "as_of": "2026-12-02T15:50:16+08:00",
                 "window_start": "2026-11-13 10:45:00",
                 "window_end": "2026-12-02 15:00:00",
                 "input_adjustment": "unverified",
@@ -1321203,7 +1321251,7 @@
                     "receipt_as_of": "2026-12-02T15:05:41+08:00"
                   }
                 },
-                "sha256": "7a1e1e547613e69138ddd67762f0fe757116145f99753a6ebc9cb5314b227102"
+                "sha256": "9a9a39be4d0c678a85995a648ce5b2425f043ed60d6af92553ed2778e9937419"
               },
               "latest_cache_date": "2026-12-02",
               "cache_stale": false,
@@ -1322804,7 +1322852,7 @@
                 "status": "verified",
                 "identity_key": "stock|SH|688126",
                 "interval": "15m",
-                "as_of": "2026-12-02T15:35:16+08:00",
+                "as_of": "2026-12-02T15:50:16+08:00",
                 "window_start": "2026-11-13 10:45:00",
                 "window_end": "2026-12-02 15:00:00",
                 "input_adjustment": "unverified",
@@ -1323221,7 +1323269,7 @@
                     "receipt_as_of": "2026-12-02T15:05:41+08:00"
                   }
                 },
-                "sha256": "4411f9bb03b7b3ec819101aa7026a817abc35a0df26034dde13bb2a6054b8891"
+                "sha256": "ca83e2e23256899a062bc730507fbcb248cdda2bd99b5373d557e1bcd2efd97e"
               },
               "latest_cache_date": "2026-12-02",
               "cache_stale": false,
@@ -1324826,7 +1324874,7 @@
                 "status": "verified",
                 "identity_key": "stock|SH|688432",
                 "interval": "15m",
-                "as_of": "2026-12-02T15:35:16+08:00",
+                "as_of": "2026-12-02T15:50:16+08:00",
                 "window_start": "2026-11-13 10:45:00",
                 "window_end": "2026-12-02 15:00:00",
                 "input_adjustment": "unverified",
@@ -1325243,7 +1325291,7 @@
                     "receipt_as_of": "2026-12-02T15:05:41+08:00"
                   }
                 },
-                "sha256": "9f6a5c419c3f2eb8d509d1ccd5a275be6ca9ec4796655201bab9eff711073c75"
+                "sha256": "719e54dd5490e50aa90c5b07fc1ec5e78d681e33e4e4253319657fbcfca4ea4e"
               },
               "latest_cache_date": "2026-12-02",
               "cache_stale": false,
@@ -1326847,7 +1326895,7 @@
                 "status": "verified",
                 "identity_key": "stock|SH|688172",
                 "interval": "15m",
-                "as_of": "2026-12-02T15:35:16+08:00",
+                "as_of": "2026-12-02T15:50:16+08:00",
                 "window_start": "2026-11-13 10:45:00",
                 "window_end": "2026-12-02 15:00:00",
                 "input_adjustment": "unverified",
@@ -1327264,7 +1327312,7 @@
                     "receipt_as_of": "2026-12-02T15:05:41+08:00"
                   }
                 },
-                "sha256": "93862c37c57dd6fecb9676c268a14c2a7f3c84c31fac7a89bde8865955376cd0"
+                "sha256": "ab7e439b95a7d5d56810dc7a9b50d43cf235993bbb94938477ae775dd2a463e4"
               },
               "latest_cache_date": "2026-12-02",
               "cache_stale": false,
@@ -1328868,7 +1328916,7 @@
                 "status": "verified",
                 "identity_key": "stock|SH|688498",
                 "interval": "15m",
-                "as_of": "2026-12-02T15:35:16+08:00",
+                "as_of": "2026-12-02T15:50:16+08:00",
                 "window_start": "2026-11-13 10:45:00",
                 "window_end": "2026-12-02 15:00:00",
                 "input_adjustment": "unverified",
@@ -1329285,7 +1329333,7 @@
                     "receipt_as_of": "2026-12-02T15:05:41+08:00"
                   }
                 },
-                "sha256": "eb98c06b77ecde0623be303622b274e406e0facc5236ec9ff429879b75c5cd86"
+                "sha256": "cf8cb95fefa280e36c959a0b23d6e0279155c72f99743c553056e3a0255a25d0"
               },
               "latest_cache_date": "2026-12-02",
               "cache_stale": false,
@@ -1330020,8 +1330068,8 @@
         },
         "production_guard": {
           "unchanged": true,
-          "before_sha256": "7952f9a65b94f280d5a61657964197b615f6987005662cb5a545165e7239f868",
-          "after_sha256": "7952f9a65b94f280d5a61657964197b615f6987005662cb5a545165e7239f868"
+          "before_sha256": "c402e4f9de69e5648e29b65f5ef1e2415002fe0fc1a5f1f6e6b1c39279d780d2",
+          "after_sha256": "c402e4f9de69e5648e29b65f5ef1e2415002fe0fc1a5f1f6e6b1c39279d780d2"
         },
         "production_reference": {
           "pool": "picks_fusion",
