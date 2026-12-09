@@ -21198,8 +21198,8 @@
       "name": "其他计算机设备",
       "flow": 1908013632,
       "change_pct": 0.82,
-      "board_quote_as_of": "2026-12-09T15:34:58+08:00",
-      "flow_retrieved_at": "2026-12-09T15:35:26.296368+08:00",
+      "board_quote_as_of": "2026-12-09T15:39:58+08:00",
+      "flow_retrieved_at": "2026-12-09T15:50:23.079742+08:00",
       "fund_date_evidence": "same_day_board_quote",
       "flow_str": "19.08亿",
       "component_coverage": 1.0,
@@ -21213,8 +21213,8 @@
       "name": "数字芯片设计",
       "flow": 913641984,
       "change_pct": -0.15,
-      "board_quote_as_of": "2026-12-09T15:34:58+08:00",
-      "flow_retrieved_at": "2026-12-09T15:35:26.296368+08:00",
+      "board_quote_as_of": "2026-12-09T15:39:58+08:00",
+      "flow_retrieved_at": "2026-12-09T15:50:23.079742+08:00",
       "fund_date_evidence": "same_day_board_quote",
       "flow_str": "9.14亿",
       "component_coverage": 1.0,
@@ -21225,8 +21225,8 @@
       "name": "光学元件",
       "flow": 624968960,
       "change_pct": 0.79,
-      "board_quote_as_of": "2026-12-09T15:34:58+08:00",
-      "flow_retrieved_at": "2026-12-09T15:35:26.296368+08:00",
+      "board_quote_as_of": "2026-12-09T15:39:58+08:00",
+      "flow_retrieved_at": "2026-12-09T15:50:23.079742+08:00",
       "fund_date_evidence": "same_day_board_quote",
       "flow_str": "6.25亿",
       "component_coverage": 1.0,
@@ -21237,8 +21237,8 @@
       "name": "林业Ⅱ",
       "flow": 539929570,
       "change_pct": 2.1,
-      "board_quote_as_of": "2026-12-09T15:34:58+08:00",
-      "flow_retrieved_at": "2026-12-09T15:35:26.296368+08:00",
+      "board_quote_as_of": "2026-12-09T15:39:58+08:00",
+      "flow_retrieved_at": "2026-12-09T15:50:23.079742+08:00",
       "fund_date_evidence": "same_day_board_quote",
       "flow_str": "5.40亿",
       "component_coverage": 1.0,
@@ -21252,8 +21252,8 @@
       "name": "照明设备Ⅱ",
       "flow": 502336229,
       "change_pct": -0.15,
-      "board_quote_as_of": "2026-12-09T15:34:58+08:00",
-      "flow_retrieved_at": "2026-12-09T15:35:26.296368+08:00",
+      "board_quote_as_of": "2026-12-09T15:39:58+08:00",
+      "flow_retrieved_at": "2026-12-09T15:50:23.079742+08:00",
       "fund_date_evidence": "same_day_board_quote",
       "flow_str": "5.02亿",
       "component_coverage": 1.0,
@@ -21267,8 +21267,8 @@
       "name": "横向通用软件",
       "flow": 456353184,
       "change_pct": 1.12,
-      "board_quote_as_of": "2026-12-09T15:34:58+08:00",
-      "flow_retrieved_at": "2026-12-09T15:35:26.296368+08:00",
+      "board_quote_as_of": "2026-12-09T15:39:58+08:00",
+      "flow_retrieved_at": "2026-12-09T15:50:23.079742+08:00",
       "fund_date_evidence": "same_day_board_quote",
       "flow_str": "4.56亿",
       "component_coverage": 1.0,
@@ -21279,8 +21279,8 @@
       "name": "集成电路制造",
       "flow": 443289248,
       "change_pct": 0.78,
-      "board_quote_as_of": "2026-12-09T15:34:58+08:00",
-      "flow_retrieved_at": "2026-12-09T15:35:26.296368+08:00",
+      "board_quote_as_of": "2026-12-09T15:39:58+08:00",
+      "flow_retrieved_at": "2026-12-09T15:50:23.079742+08:00",
       "fund_date_evidence": "same_day_board_quote",
       "flow_str": "4.43亿",
       "component_coverage": 1.0,
@@ -21291,8 +21291,8 @@
       "name": "产业地产",
       "flow": 353060992,
       "change_pct": 0.14,
-      "board_quote_as_of": "2026-12-09T15:34:58+08:00",
-      "flow_retrieved_at": "2026-12-09T15:35:26.296368+08:00",
+      "board_quote_as_of": "2026-12-09T15:39:58+08:00",
+      "flow_retrieved_at": "2026-12-09T15:50:23.079742+08:00",
       "fund_date_evidence": "same_day_board_quote",
       "flow_str": "3.53亿",
       "component_coverage": 1.0,
@@ -21303,8 +21303,8 @@
       "name": "通信终端及配件",
       "flow": 301582128,
       "change_pct": -0.01,
-      "board_quote_as_of": "2026-12-09T15:34:58+08:00",
-      "flow_retrieved_at": "2026-12-09T15:35:26.296368+08:00",
+      "board_quote_as_of": "2026-12-09T15:39:58+08:00",
+      "flow_retrieved_at": "2026-12-09T15:50:23.079742+08:00",
       "fund_date_evidence": "same_day_board_quote",
       "flow_str": "3.02亿",
       "component_coverage": 1.0,
@@ -21315,8 +21315,8 @@
       "name": "端到端供应链服务",
       "flow": 269703100,
       "change_pct": -0.18,
-      "board_quote_as_of": "2026-12-09T15:34:58+08:00",
-      "flow_retrieved_at": "2026-12-09T15:35:26.296368+08:00",
+      "board_quote_as_of": "2026-12-09T15:39:58+08:00",
+      "flow_retrieved_at": "2026-12-09T15:50:23.079742+08:00",
       "fund_date_evidence": "same_day_board_quote",
       "flow_str": "2.70亿",
       "component_coverage": 1.0,
@@ -21327,8 +21327,8 @@
       "name": "工控设备",
       "flow": 255850512,
       "change_pct": 0.8,
-      "board_quote_as_of": "2026-12-09T15:34:58+08:00",
-      "flow_retrieved_at": "2026-12-09T15:35:26.296368+08:00",
+      "board_quote_as_of": "2026-12-09T15:39:58+08:00",
+      "flow_retrieved_at": "2026-12-09T15:50:23.079742+08:00",
       "fund_date_evidence": "same_day_board_quote",
       "flow_str": "2.56亿",
       "component_coverage": 1.0,
@@ -21339,8 +21339,8 @@
       "name": "电机Ⅱ",
       "flow": 238531819,
       "change_pct": 1.53,
-      "board_quote_as_of": "2026-12-09T15:34:58+08:00",
-      "flow_retrieved_at": "2026-12-09T15:35:26.296368+08:00",
+      "board_quote_as_of": "2026-12-09T15:39:58+08:00",
+      "flow_retrieved_at": "2026-12-09T15:50:23.079742+08:00",
       "fund_date_evidence": "same_day_board_quote",
       "flow_str": "2.39亿",
       "component_coverage": 1.0,
@@ -21354,8 +21354,8 @@
       "name": "家电零部件Ⅱ",
       "flow": 234939216,
       "change_pct": 0.16,
-      "board_quote_as_of": "2026-12-09T15:34:58+08:00",
-      "flow_retrieved_at": "2026-12-09T15:35:26.296368+08:00",
+      "board_quote_as_of": "2026-12-09T15:39:58+08:00",
+      "flow_retrieved_at": "2026-12-09T15:50:23.079742+08:00",
       "fund_date_evidence": "same_day_board_quote",
       "flow_str": "2.35亿",
       "component_coverage": 1.0,
@@ -21369,8 +21369,8 @@
       "name": "机床工具",
       "flow": 234822297,
       "change_pct": 0.5,
-      "board_quote_as_of": "2026-12-09T15:34:58+08:00",
-      "flow_retrieved_at": "2026-12-09T15:35:26.296368+08:00",
+      "board_quote_as_of": "2026-12-09T15:39:58+08:00",
+      "flow_retrieved_at": "2026-12-09T15:50:23.079742+08:00",
       "fund_date_evidence": "same_day_board_quote",
       "flow_str": "2.35亿",
       "component_coverage": 1.0,
@@ -21381,8 +21381,8 @@
       "name": "其他自动化设备",
       "flow": 233835328,
       "change_pct": 0.39,
-      "board_quote_as_of": "2026-12-09T15:34:58+08:00",
-      "flow_retrieved_at": "2026-12-09T15:35:26.296368+08:00",
+      "board_quote_as_of": "2026-12-09T15:39:58+08:00",
+      "flow_retrieved_at": "2026-12-09T15:50:23.079742+08:00",
       "fund_date_evidence": "same_day_board_quote",
       "flow_str": "2.34亿",
       "component_coverage": 1.0,
@@ -21392,7 +21392,7 @@
   "sector_heat": {
     "schema_version": 1,
     "date": "2026-12-09",
-    "as_of": "2026-12-09T15:35:18+08:00",
+    "as_of": "2026-12-09T15:50:15+08:00",
     "source": "eastmoney+verified_daily_close+eastmoney_limit_pools",
     "status": "verified_partial",
     "items": [
@@ -21412,7 +21412,7 @@
         "limit_up_count": 1,
         "net_flow": 539929570.0,
         "net_flow_text": "5.40亿",
-        "as_of": "2026-12-09T15:35:18+08:00",
+        "as_of": "2026-12-09T15:50:15+08:00",
         "source": "eastmoney+verified_daily_close+eastmoney_limit_pools",
         "status": "verified_partial"
       },
@@ -21455,7 +21455,7 @@
         "limit_up_count": 2,
         "net_flow": 238531819.0,
         "net_flow_text": "2.39亿",
-        "as_of": "2026-12-09T15:35:18+08:00",
+        "as_of": "2026-12-09T15:50:15+08:00",
         "source": "eastmoney+verified_daily_close+eastmoney_limit_pools",
         "status": "verified_partial"
       },
@@ -21505,7 +21505,7 @@
         "limit_up_count": 0,
         "net_flow": 456353184.0,
         "net_flow_text": "4.56亿",
-        "as_of": "2026-12-09T15:35:18+08:00",
+        "as_of": "2026-12-09T15:50:15+08:00",
         "source": "eastmoney+verified_daily_close+eastmoney_limit_pools",
         "status": "verified_partial"
       },
@@ -21584,7 +21584,7 @@
         "limit_up_count": 3,
         "net_flow": 1908013632.0,
         "net_flow_text": "19.08亿",
-        "as_of": "2026-12-09T15:35:18+08:00",
+        "as_of": "2026-12-09T15:50:15+08:00",
         "source": "eastmoney+verified_daily_close+eastmoney_limit_pools",
         "status": "verified_partial"
       },
@@ -21633,7 +21633,7 @@
         "limit_up_count": 3,
         "net_flow": 255850512.0,
         "net_flow_text": "2.56亿",
-        "as_of": "2026-12-09T15:35:18+08:00",
+        "as_of": "2026-12-09T15:50:15+08:00",
         "source": "eastmoney+verified_daily_close+eastmoney_limit_pools",
         "status": "verified_partial"
       },
@@ -21676,7 +21676,7 @@
         "limit_up_count": 1,
         "net_flow": 624968960.0,
         "net_flow_text": "6.25亿",
-        "as_of": "2026-12-09T15:35:18+08:00",
+        "as_of": "2026-12-09T15:50:15+08:00",
         "source": "eastmoney+verified_daily_close+eastmoney_limit_pools",
         "status": "verified_partial"
       },
@@ -21700,7 +21700,7 @@
         "limit_up_count": 0,
         "net_flow": 443289248.0,
         "net_flow_text": "4.43亿",
-        "as_of": "2026-12-09T15:35:18+08:00",
+        "as_of": "2026-12-09T15:50:15+08:00",
         "source": "eastmoney+verified_daily_close+eastmoney_limit_pools",
         "status": "verified_partial"
       },
@@ -21736,7 +21736,7 @@
         "limit_up_count": 0,
         "net_flow": 234822297.0,
         "net_flow_text": "2.35亿",
-        "as_of": "2026-12-09T15:35:18+08:00",
+        "as_of": "2026-12-09T15:50:15+08:00",
         "source": "eastmoney+verified_daily_close+eastmoney_limit_pools",
         "status": "verified_partial"
       },
@@ -21783,7 +21783,7 @@
         "limit_up_count": 0,
         "net_flow": 233835328.0,
         "net_flow_text": "2.34亿",
-        "as_of": "2026-12-09T15:35:18+08:00",
+        "as_of": "2026-12-09T15:50:15+08:00",
         "source": "eastmoney+verified_daily_close+eastmoney_limit_pools",
         "status": "verified_partial"
       },
@@ -21834,7 +21834,7 @@
         "limit_up_count": 1,
         "net_flow": 234939216.0,
         "net_flow_text": "2.35亿",
-        "as_of": "2026-12-09T15:35:18+08:00",
+        "as_of": "2026-12-09T15:50:15+08:00",
         "source": "eastmoney+verified_daily_close+eastmoney_limit_pools",
         "status": "verified_partial"
       },
@@ -21860,7 +21860,7 @@
         "limit_up_count": 0,
         "net_flow": 353060992.0,
         "net_flow_text": "3.53亿",
-        "as_of": "2026-12-09T15:35:18+08:00",
+        "as_of": "2026-12-09T15:50:15+08:00",
         "source": "eastmoney+verified_daily_close+eastmoney_limit_pools",
         "status": "verified_partial"
       },
@@ -21904,7 +21904,7 @@
         "limit_up_count": 2,
         "net_flow": 301582128.0,
         "net_flow_text": "3.02亿",
-        "as_of": "2026-12-09T15:35:18+08:00",
+        "as_of": "2026-12-09T15:50:15+08:00",
         "source": "eastmoney+verified_daily_close+eastmoney_limit_pools",
         "status": "verified_partial"
       },
@@ -21934,7 +21934,7 @@
         "limit_up_count": 2,
         "net_flow": 502336229.0,
         "net_flow_text": "5.02亿",
-        "as_of": "2026-12-09T15:35:18+08:00",
+        "as_of": "2026-12-09T15:50:15+08:00",
         "source": "eastmoney+verified_daily_close+eastmoney_limit_pools",
         "status": "verified_partial"
       },
@@ -22007,7 +22007,7 @@
         "limit_up_count": 1,
         "net_flow": 913641984.0,
         "net_flow_text": "9.14亿",
-        "as_of": "2026-12-09T15:35:18+08:00",
+        "as_of": "2026-12-09T15:50:15+08:00",
         "source": "eastmoney+verified_daily_close+eastmoney_limit_pools",
         "status": "verified_partial"
       },
@@ -22030,7 +22030,7 @@
         "limit_up_count": 1,
         "net_flow": 269703100.0,
         "net_flow_text": "2.70亿",
-        "as_of": "2026-12-09T15:35:18+08:00",
+        "as_of": "2026-12-09T15:50:15+08:00",
         "source": "eastmoney+verified_daily_close+eastmoney_limit_pools",
         "status": "verified_partial"
       }
@@ -22044,8 +22044,8 @@
       "name": "电子",
       "flow": -5833571072,
       "change_pct": -1.1,
-      "board_quote_as_of": "2026-12-09T15:34:58+08:00",
-      "flow_retrieved_at": "2026-12-09T15:35:26.296368+08:00",
+      "board_quote_as_of": "2026-12-09T15:39:58+08:00",
+      "flow_retrieved_at": "2026-12-09T15:50:23.079742+08:00",
       "fund_date_evidence": "same_day_board_quote",
       "flow_str": "-58.34亿",
       "component_coverage": 1.0,
@@ -22060,8 +22060,8 @@
       "name": "医药生物",
       "flow": -2773101008,
       "change_pct": -1.58,
-      "board_quote_as_of": "2026-12-09T15:34:58+08:00",
-      "flow_retrieved_at": "2026-12-09T15:35:26.296368+08:00",
+      "board_quote_as_of": "2026-12-09T15:39:58+08:00",
+      "flow_retrieved_at": "2026-12-09T15:50:23.079742+08:00",
       "fund_date_evidence": "same_day_board_quote",
       "flow_str": "-27.73亿",
       "component_coverage": 1.0,
@@ -22072,8 +22072,8 @@
       "name": "通信",
       "flow": -2744985856,
       "change_pct": -0.76,
-      "board_quote_as_of": "2026-12-09T15:34:58+08:00",
-      "flow_retrieved_at": "2026-12-09T15:35:26.296368+08:00",
+      "board_quote_as_of": "2026-12-09T15:39:58+08:00",
+      "flow_retrieved_at": "2026-12-09T15:50:23.079742+08:00",
       "fund_date_evidence": "same_day_board_quote",
       "flow_str": "-27.45亿",
       "component_coverage": 1.0,
@@ -22667,8 +22667,8 @@
   ],
   "limit_up_snapshot": {
     "date": "2026-12-09",
-    "as_of": "2026-12-09T15:36:26+08:00",
-    "generated_at": "2026-12-09T15:36:48+08:00",
+    "as_of": "2026-12-09T15:51:17+08:00",
+    "generated_at": "2026-12-09T15:51:39+08:00",
     "source": "eastmoney_limit_pools",
     "status": "verified_complete",
     "raw_total": 53,
@@ -23604,15 +23604,15 @@
     "data_date": "2026-12-09",
     "report_date": "2026-12-09",
     "coverage": "returned_sample",
-    "fetched_at": "2026-12-09T15:37:18.839054+08:00"
+    "fetched_at": "2026-12-09T15:52:15.572347+08:00"
   },
   "personal_watchlist": {
     "schema_version": "1",
     "config_revision": "watchlist-20260820-01",
     "analysis_revision": "watchlist-20260820-01:2026-12-09:fa0562c29a2a",
     "date": "2026-12-09",
-    "as_of": "2026-12-09T15:35:18+08:00",
-    "generated_at": "2026-12-09T15:35:18+08:00",
+    "as_of": "2026-12-09T15:50:15+08:00",
+    "generated_at": "2026-12-09T15:50:15+08:00",
     "status": "ok",
     "fresh_count": 5,
     "stale_count": 0,
@@ -23812,7 +23812,7 @@
     "model": "",
     "prompt_version": "decision-brief-v4",
     "schema_version": "1",
-    "generated_at": "2026-12-09T15:35:18+08:00",
+    "generated_at": "2026-12-09T15:50:15+08:00",
     "evidence_registry": [
       {
         "evidence_ref": "sector:2026-12-09:264252d25ec7",
@@ -24450,7 +24450,7 @@
     "schema_version": 1,
     "rule_version": "extreme-icepoint-v1",
     "date": "2026-12-09",
-    "as_of": "2026-12-09T15:37:18+08:00",
+    "as_of": "2026-12-09T15:52:15+08:00",
     "phase": "closed",
     "affects_production": false,
     "status": "insufficient",
@@ -24472,7 +24472,7 @@
           "database": "market_history",
           "amount_by_date": {}
         },
-        "as_of": "2026-12-09T15:37:18+08:00",
+        "as_of": "2026-12-09T15:52:15+08:00",
         "scope": "all_a_cny",
         "reason": "comparable_full_market_amount_or_indices_missing"
       },
@@ -24498,12 +24498,12 @@
           "中证500": "tencent"
         },
         "as_of": {
-          "上证指数": "2026-12-09T15:36:26+08:00",
-          "深证成指": "2026-12-09T15:36:26+08:00",
-          "创业板指": "2026-12-09T15:36:26+08:00",
-          "科创50": "2026-12-09T15:36:26+08:00",
-          "沪深300": "2026-12-09T15:36:26+08:00",
-          "中证500": "2026-12-09T15:36:26+08:00"
+          "上证指数": "2026-12-09T15:51:17+08:00",
+          "深证成指": "2026-12-09T15:51:17+08:00",
+          "创业板指": "2026-12-09T15:51:17+08:00",
+          "科创50": "2026-12-09T15:51:17+08:00",
+          "沪深300": "2026-12-09T15:51:17+08:00",
+          "中证500": "2026-12-09T15:51:17+08:00"
         },
         "scope": "six_fixed_indices",
         "reason": ""
@@ -24519,7 +24519,7 @@
         },
         "threshold": "下跌>0且下跌家数≥上涨家数×9",
         "source": "market_history",
-        "as_of": "2026-12-09T15:37:18+08:00",
+        "as_of": "2026-12-09T15:52:15+08:00",
         "scope": "all_a",
         "reason": "all_a_breadth_or_coverage_missing"
       },
@@ -26131,19 +26131,19 @@
   },
   "events": [],
   "forecast": {
-    "core_judgment": "日线中枢未识别，指数分化偏弱，资金结构性流入",
-    "volume_note": "较近5日均量低8.7%，量能平稳偏弱",
+    "core_judgment": "指数分化偏弱，科创50领涨，日线中枢未识别，暂不确认趋势",
+    "volume_note": "较近5日均量降8.7%，量能平稳，突破确认不足",
     "short_term": [
-      "上证跌0.12%而深成指、创业板分别跌0.94%、1.35%，短线仍偏分化；观察弱势指数能否收窄跌幅",
-      "科创50涨1.09%，计算机设备、光学元件等获资金流入；观察科技方向能否持续走强",
-      "15个板块中10个资金正流入，广度67%；若广度回落，行情可能转弱",
-      "量能较均值低8.7%，若后续上涨缺乏放量与资金同步，需警惕突破有效性不足"
+      "上证跌幅较小但深成指、创业板指走弱，短线仍看结构性分化是否延续",
+      "科创50上涨1.09%，若强势与资金流入延续，科技方向或继续相对占优",
+      "前十大资金流入板块中多数上涨，观察资金集中方向能否扩大板块广度",
+      "关键结构价位待核验，暂不推断缠论买卖点，重点观察量能与指数相对强弱"
     ],
-    "mid_term": "关键结构价位待核验，暂不能确认趋势或缠论买卖点。若资金持续流向科技及板块广度维持，市场或延续结构性修复；若量能继续不足且创业板、深成指弱势扩大，则可能转为指数分化加剧。",
+    "mid_term": "日线中枢及走势类型尚未识别，暂不能确认趋势方向。若量能放大且资金持续流向科技板块、科创50相对强势，市场或延续结构性行情；若深成指和创业板指弱势扩大，则需警惕指数分化加深。",
     "risks": [
-      "日线中枢和离开回拉结构未识别，趋势方向及买卖点判断依据不足",
-      "量能较近5日均量低8.7%，上涨若无量能和资金配合，存在强度不足风险",
-      "创业板指跌1.35%、深成指跌0.94%，若成长指数继续走弱，科技资金流入可能出现板块内部分化"
+      "量能较近5日均量下降8.7%，后续若弱势扩大而无增量资金承接，反弹持续性不足",
+      "深成指、创业板指及沪深300、中证500同步下跌，成长与权重存在共同走弱风险",
+      "资金虽集中流入部分板块，但通信终端及配件、供应链服务等板块表现偏弱，热点扩散不足"
     ]
   },
   "sell_signals": [
@@ -26511,7 +26511,7 @@
       "schema_version": "1",
       "recommendation_id": "rec:b63e6b2c84b8c451",
       "report_date": "2026-12-09",
-      "generated_at": "2026-12-09T15:35:18+08:00",
+      "generated_at": "2026-12-09T15:50:15+08:00",
       "code": "000428",
       "name": "华天酒店",
       "reference_close": 3.75,
@@ -26589,7 +26589,7 @@
       "schema_version": "1",
       "recommendation_id": "rec:9ab3f80f8b80d72d",
       "report_date": "2026-12-09",
-      "generated_at": "2026-12-09T15:35:18+08:00",
+      "generated_at": "2026-12-09T15:50:15+08:00",
       "code": "000796",
       "name": "凯撒旅业",
       "reference_close": 3.14,
@@ -26666,7 +26666,7 @@
       "schema_version": "1",
       "recommendation_id": "rec:65e9282621ac1d6e",
       "report_date": "2026-12-09",
-      "generated_at": "2026-12-09T15:35:18+08:00",
+      "generated_at": "2026-12-09T15:50:15+08:00",
       "code": "000839",
       "name": "国安股份",
       "reference_close": 2.2963375796178345,
@@ -26744,7 +26744,7 @@
       "schema_version": "1",
       "recommendation_id": "rec:9bb46c7c4f111c58",
       "report_date": "2026-12-09",
-      "generated_at": "2026-12-09T15:35:18+08:00",
+      "generated_at": "2026-12-09T15:50:15+08:00",
       "code": "000875",
       "name": "电投绿能",
       "reference_close": 3.7421174477472188,
@@ -27223,7 +27223,7 @@
       "schema_version": "1",
       "recommendation_id": "rec:5fb9b48ce8cf3a28",
       "report_date": "2026-12-09",
-      "generated_at": "2026-12-09T15:35:18+08:00",
+      "generated_at": "2026-12-09T15:50:15+08:00",
       "code": "000890",
       "name": "法尔胜",
       "reference_close": 5.8804278074866305,
@@ -27301,7 +27301,7 @@
       "schema_version": "1",
       "recommendation_id": "rec:4b0c06c30d467bdb",
       "report_date": "2026-12-09",
-      "generated_at": "2026-12-09T15:35:18+08:00",
+      "generated_at": "2026-12-09T15:50:15+08:00",
       "code": "002004",
       "name": "华邦健康",
       "reference_close": 4.203197278911564,
@@ -27784,7 +27784,7 @@
       "schema_version": "1",
       "recommendation_id": "rec:2be8689639b3a73f",
       "report_date": "2026-12-09",
-      "generated_at": "2026-12-09T15:35:18+08:00",
+      "generated_at": "2026-12-09T15:50:15+08:00",
       "code": "002059",
       "name": "云南旅游",
       "reference_close": 3.72,
@@ -27862,7 +27862,7 @@
       "schema_version": "1",
       "recommendation_id": "rec:2d4f4e5156dca905",
       "report_date": "2026-12-09",
-      "generated_at": "2026-12-09T15:35:18+08:00",
+      "generated_at": "2026-12-09T15:50:15+08:00",
       "code": "002208",
       "name": "合肥城建",
       "reference_close": 7.3877436347673395,
@@ -27990,7 +27990,7 @@
       "schema_version": "1",
       "recommendation_id": "rec:aeae37bd93e8e4c7",
       "report_date": "2026-12-09",
-      "generated_at": "2026-12-09T15:35:18+08:00",
+      "generated_at": "2026-12-09T15:50:15+08:00",
       "code": "002212",
       "name": "天融信",
       "reference_close": 6.217336956521737,
@@ -28068,7 +28068,7 @@
       "schema_version": "1",
       "recommendation_id": "rec:428496ed8e9b9e7e",
       "report_date": "2026-12-09",
-      "generated_at": "2026-12-09T15:35:18+08:00",
+      "generated_at": "2026-12-09T15:50:15+08:00",
       "code": "002358",
       "name": "森源电气",
       "reference_close": 4.752948490230906,
@@ -28146,7 +28146,7 @@
       "schema_version": "1",
       "recommendation_id": "rec:86eba7ce5e42e033",
       "report_date": "2026-12-09",
-      "generated_at": "2026-12-09T15:35:18+08:00",
+      "generated_at": "2026-12-09T15:50:15+08:00",
       "code": "002439",
       "name": "启明星辰",
       "reference_close": 14.844856948228887,
@@ -28223,7 +28223,7 @@
       "schema_version": "1",
       "recommendation_id": "rec:7300ac45084717db",
       "report_date": "2026-12-09",
-      "generated_at": "2026-12-09T15:35:18+08:00",
+      "generated_at": "2026-12-09T15:50:15+08:00",
       "code": "002456",
       "name": "欧菲光",
       "reference_close": 6.36,
@@ -28301,7 +28301,7 @@
       "schema_version": "1",
       "recommendation_id": "rec:947145be2d1e3106",
       "report_date": "2026-12-09",
-      "generated_at": "2026-12-09T15:35:18+08:00",
+      "generated_at": "2026-12-09T15:50:15+08:00",
       "code": "002819",
       "name": "东方中科",
       "reference_close": 20.42,
@@ -28378,7 +28378,7 @@
       "schema_version": "1",
       "recommendation_id": "rec:da7ba29ac0abc9cf",
       "report_date": "2026-12-09",
-      "generated_at": "2026-12-09T15:35:18+08:00",
+      "generated_at": "2026-12-09T15:50:15+08:00",
       "code": "002848",
       "name": "高斯贝尔",
       "reference_close": 12.969435736677122,
@@ -28455,7 +28455,7 @@
       "schema_version": "1",
       "recommendation_id": "rec:3db1cbbc72e95991",
       "report_date": "2026-12-09",
-      "generated_at": "2026-12-09T15:35:18+08:00",
+      "generated_at": "2026-12-09T15:50:15+08:00",
       "code": "003005",
       "name": "竞业达",
       "reference_close": 13.98,
@@ -28533,7 +28533,7 @@
       "schema_version": "1",
       "recommendation_id": "rec:0082536540a1bf2b",
       "report_date": "2026-12-09",
-      "generated_at": "2026-12-09T15:35:18+08:00",
+      "generated_at": "2026-12-09T15:50:15+08:00",
       "code": "003029",
       "name": "吉大正元",
       "reference_close": 23.21199360341151,
@@ -28611,7 +28611,7 @@
       "schema_version": "1",
       "recommendation_id": "rec:3eea914b4e18afbf",
       "report_date": "2026-12-09",
-      "generated_at": "2026-12-09T15:35:18+08:00",
+      "generated_at": "2026-12-09T15:50:15+08:00",
       "code": "300077",
       "name": "国民技术",
       "reference_close": 19.04,
@@ -28689,7 +28689,7 @@
       "schema_version": "1",
       "recommendation_id": "rec:6c33069de797b8c6",
       "report_date": "2026-12-09",
-      "generated_at": "2026-12-09T15:35:18+08:00",
+      "generated_at": "2026-12-09T15:50:15+08:00",
       "code": "300215",
       "name": "电科院",
       "reference_close": 6.0556744641194165,
@@ -28767,7 +28767,7 @@
       "schema_version": "1",
       "recommendation_id": "rec:839690b6c6f994ce",
       "report_date": "2026-12-09",
-      "generated_at": "2026-12-09T15:35:18+08:00",
+      "generated_at": "2026-12-09T15:50:15+08:00",
       "code": "300454",
       "name": "深信服",
       "reference_close": 137.18107769224665,
@@ -28845,7 +28845,7 @@
       "schema_version": "1",
       "recommendation_id": "rec:8b3ee77b6b9153c6",
       "report_date": "2026-12-09",
-      "generated_at": "2026-12-09T15:35:18+08:00",
+      "generated_at": "2026-12-09T15:50:15+08:00",
       "code": "300520",
       "name": "科大国创",
       "reference_close": 26.04636981132076,
@@ -28923,7 +28923,7 @@
       "schema_version": "1",
       "recommendation_id": "rec:13d2216d7357694c",
       "report_date": "2026-12-09",
-      "generated_at": "2026-12-09T15:35:18+08:00",
+      "generated_at": "2026-12-09T15:50:15+08:00",
       "code": "300604",
       "name": "长川科技",
       "reference_close": 235.13795127678307,
@@ -29001,7 +29001,7 @@
       "schema_version": "1",
       "recommendation_id": "rec:cfccf152d01b25c9",
       "report_date": "2026-12-09",
-      "generated_at": "2026-12-09T15:35:18+08:00",
+      "generated_at": "2026-12-09T15:50:15+08:00",
       "code": "300666",
       "name": "江丰电子",
       "reference_close": 229.69,
@@ -29078,7 +29078,7 @@
       "schema_version": "1",
       "recommendation_id": "rec:e8ab5cd07d6e2a28",
       "report_date": "2026-12-09",
-      "generated_at": "2026-12-09T15:35:18+08:00",
+      "generated_at": "2026-12-09T15:50:15+08:00",
       "code": "600116",
       "name": "三峡水利",
       "reference_close": 5.59113846153846,
@@ -29557,7 +29557,7 @@
       "schema_version": "1",
       "recommendation_id": "rec:27db1a12979ef582",
       "report_date": "2026-12-09",
-      "generated_at": "2026-12-09T15:35:18+08:00",
+      "generated_at": "2026-12-09T15:50:15+08:00",
       "code": "600171",
       "name": "上海贝岭",
       "reference_close": 22.44,
@@ -29634,7 +29634,7 @@
       "schema_version": "1",
       "recommendation_id": "rec:80681695328e5223",
       "report_date": "2026-12-09",
-      "generated_at": "2026-12-09T15:35:18+08:00",
+      "generated_at": "2026-12-09T15:50:15+08:00",
       "code": "600173",
       "name": "卧龙新能",
       "reference_close": 5.324684542586748,
@@ -29712,7 +29712,7 @@
       "schema_version": "1",
       "recommendation_id": "rec:c9701b13033d1175",
       "report_date": "2026-12-09",
-      "generated_at": "2026-12-09T15:35:18+08:00",
+      "generated_at": "2026-12-09T15:50:15+08:00",
       "code": "600255",
       "name": "鑫科材料",
       "reference_close": 3.12,
@@ -29790,7 +29790,7 @@
       "schema_version": "1",
       "recommendation_id": "rec:16b4003b4678a8be",
       "report_date": "2026-12-09",
-      "generated_at": "2026-12-09T15:35:18+08:00",
+      "generated_at": "2026-12-09T15:50:15+08:00",
       "code": "600406",
       "name": "国电南瑞",
       "reference_close": 25.37824552005184,
@@ -29868,7 +29868,7 @@
       "schema_version": "1",
       "recommendation_id": "rec:49346e7a5f821ef9",
       "report_date": "2026-12-09",
-      "generated_at": "2026-12-09T15:35:18+08:00",
+      "generated_at": "2026-12-09T15:50:15+08:00",
       "code": "600418",
       "name": "江淮汽车",
       "reference_close": 19.38,
@@ -29945,7 +29945,7 @@
       "schema_version": "1",
       "recommendation_id": "rec:2f88b1607ca93908",
       "report_date": "2026-12-09",
-      "generated_at": "2026-12-09T15:35:18+08:00",
+      "generated_at": "2026-12-09T15:50:15+08:00",
       "code": "600460",
       "name": "士兰微",
       "reference_close": 24.36,
@@ -30022,7 +30022,7 @@
       "schema_version": "1",
       "recommendation_id": "rec:ff70ca8633172a4c",
       "report_date": "2026-12-09",
-      "generated_at": "2026-12-09T15:35:18+08:00",
+      "generated_at": "2026-12-09T15:50:15+08:00",
       "code": "600570",
       "name": "恒生电子",
       "reference_close": 23.708889442231076,
@@ -30100,7 +30100,7 @@
       "schema_version": "1",
       "recommendation_id": "rec:55ffd13ca8438646",
       "report_date": "2026-12-09",
-      "generated_at": "2026-12-09T15:35:18+08:00",
+      "generated_at": "2026-12-09T15:50:15+08:00",
       "code": "600640",
       "name": "国脉文化",
       "reference_close": 10.283755206019135,
@@ -30583,7 +30583,7 @@
       "schema_version": "1",
       "recommendation_id": "rec:d71770a3fe3fcae0",
       "report_date": "2026-12-09",
-      "generated_at": "2026-12-09T15:35:18+08:00",
+      "generated_at": "2026-12-09T15:50:15+08:00",
       "code": "600717",
       "name": "天津港",
       "reference_close": 4.542209302325582,
@@ -30661,7 +30661,7 @@
       "schema_version": "1",
       "recommendation_id": "rec:535450993d549dfe",
       "report_date": "2026-12-09",
-      "generated_at": "2026-12-09T15:35:18+08:00",
+      "generated_at": "2026-12-09T15:50:15+08:00",
       "code": "600749",
       "name": "西藏旅游",
       "reference_close": 11.485318404478658,
@@ -30739,7 +30739,7 @@
       "schema_version": "1",
       "recommendation_id": "rec:e14b65d6efcc724b",
       "report_date": "2026-12-09",
-      "generated_at": "2026-12-09T15:35:18+08:00",
+      "generated_at": "2026-12-09T15:50:15+08:00",
       "code": "600777",
       "name": "新潮能源",
       "reference_close": 3.9357798165137594,
@@ -30817,7 +30817,7 @@
       "schema_version": "1",
       "recommendation_id": "rec:469580be4bba8abd",
       "report_date": "2026-12-09",
-      "generated_at": "2026-12-09T15:35:18+08:00",
+      "generated_at": "2026-12-09T15:50:15+08:00",
       "code": "600782",
       "name": "新钢股份",
       "reference_close": 2.4137588652482274,
@@ -31298,7 +31298,7 @@
       "schema_version": "1",
       "recommendation_id": "rec:52ceca7670168d22",
       "report_date": "2026-12-09",
-      "generated_at": "2026-12-09T15:35:18+08:00",
+      "generated_at": "2026-12-09T15:50:15+08:00",
       "code": "600990",
       "name": "四创电子",
       "reference_close": 15.20191029900332,
@@ -31375,7 +31375,7 @@
       "schema_version": "1",
       "recommendation_id": "rec:4a4b70b09055f980",
       "report_date": "2026-12-09",
-      "generated_at": "2026-12-09T15:35:18+08:00",
+      "generated_at": "2026-12-09T15:50:15+08:00",
       "code": "601360",
       "name": "三六零",
       "reference_close": 8.392474012567932,
@@ -31452,7 +31452,7 @@
       "schema_version": "1",
       "recommendation_id": "rec:7fa44d9dc00a08b9",
       "report_date": "2026-12-09",
-      "generated_at": "2026-12-09T15:35:18+08:00",
+      "generated_at": "2026-12-09T15:50:15+08:00",
       "code": "601991",
       "name": "大唐发电",
       "reference_close": 4.623579170243553,
@@ -31931,7 +31931,7 @@
       "schema_version": "1",
       "recommendation_id": "rec:86686092e8cb8778",
       "report_date": "2026-12-09",
-      "generated_at": "2026-12-09T15:35:18+08:00",
+      "generated_at": "2026-12-09T15:50:15+08:00",
       "code": "603019",
       "name": "中科曙光",
       "reference_close": 86.98402619589982,
@@ -32009,7 +32009,7 @@
       "schema_version": "1",
       "recommendation_id": "rec:bbd7628584b82d38",
       "report_date": "2026-12-09",
-      "generated_at": "2026-12-09T15:35:18+08:00",
+      "generated_at": "2026-12-09T15:50:15+08:00",
       "code": "603040",
       "name": "新坐标",
       "reference_close": 49.04765118445337,
@@ -32087,7 +32087,7 @@
       "schema_version": "1",
       "recommendation_id": "rec:68d04779c91666e4",
       "report_date": "2026-12-09",
-      "generated_at": "2026-12-09T15:35:18+08:00",
+      "generated_at": "2026-12-09T15:50:15+08:00",
       "code": "603162",
       "name": "海通发展",
       "reference_close": 10.417610008628126,
@@ -32165,7 +32165,7 @@
       "schema_version": "1",
       "recommendation_id": "rec:ccc5c40d033e96f6",
       "report_date": "2026-12-09",
-      "generated_at": "2026-12-09T15:35:18+08:00",
+      "generated_at": "2026-12-09T15:50:15+08:00",
       "code": "603191",
       "name": "望变电气",
       "reference_close": 10.304729344729346,
@@ -32243,7 +32243,7 @@
       "schema_version": "1",
       "recommendation_id": "rec:52b89f76461342ff",
       "report_date": "2026-12-09",
-      "generated_at": "2026-12-09T15:35:18+08:00",
+      "generated_at": "2026-12-09T15:50:15+08:00",
       "code": "603203",
       "name": "快克智能",
       "reference_close": 37.67028037383179,
@@ -32321,7 +32321,7 @@
       "schema_version": "1",
       "recommendation_id": "rec:44a9f80ee67077fd",
       "report_date": "2026-12-09",
-      "generated_at": "2026-12-09T15:35:18+08:00",
+      "generated_at": "2026-12-09T15:50:15+08:00",
       "code": "603610",
       "name": "麒盛科技",
       "reference_close": 9.76930693069307,
@@ -32398,7 +32398,7 @@
       "schema_version": "1",
       "recommendation_id": "rec:61beb7d357009ddf",
       "report_date": "2026-12-09",
-      "generated_at": "2026-12-09T15:35:18+08:00",
+      "generated_at": "2026-12-09T15:50:15+08:00",
       "code": "603929",
       "name": "亚翔集成",
       "reference_close": 92.60829589677637,
@@ -32476,7 +32476,7 @@
       "schema_version": "1",
       "recommendation_id": "rec:e05a86f4103c0e5e",
       "report_date": "2026-12-09",
-      "generated_at": "2026-12-09T15:35:18+08:00",
+      "generated_at": "2026-12-09T15:50:15+08:00",
       "code": "605179",
       "name": "一鸣食品",
       "reference_close": 21.14293532126957,
@@ -32553,7 +32553,7 @@
       "schema_version": "1",
       "recommendation_id": "rec:9666d32c85bdd8a6",
       "report_date": "2026-12-09",
-      "generated_at": "2026-12-09T15:35:18+08:00",
+      "generated_at": "2026-12-09T15:50:15+08:00",
       "code": "688037",
       "name": "芯源微",
       "reference_close": 315.34057523405085,
@@ -32631,7 +32631,7 @@
       "schema_version": "1",
       "recommendation_id": "rec:40917068a7e868a1",
       "report_date": "2026-12-09",
-      "generated_at": "2026-12-09T15:35:18+08:00",
+      "generated_at": "2026-12-09T15:50:15+08:00",
       "code": "688041",
       "name": "海光信息",
       "reference_close": 216.17,
@@ -32709,7 +32709,7 @@
       "schema_version": "1",
       "recommendation_id": "rec:c94895c3e1e50b78",
       "report_date": "2026-12-09",
-      "generated_at": "2026-12-09T15:35:18+08:00",
+      "generated_at": "2026-12-09T15:50:15+08:00",
       "code": "688082",
       "name": "盛美上海",
       "reference_close": 267.77,
@@ -32787,7 +32787,7 @@
       "schema_version": "1",
       "recommendation_id": "rec:c71780e9f4cb0e07",
       "report_date": "2026-12-09",
-      "generated_at": "2026-12-09T15:35:18+08:00",
+      "generated_at": "2026-12-09T15:50:15+08:00",
       "code": "688120",
       "name": "华海清科",
       "reference_close": 236.01,
@@ -32864,7 +32864,7 @@
       "schema_version": "1",
       "recommendation_id": "rec:3bd0a85a87bdfe99",
       "report_date": "2026-12-09",
-      "generated_at": "2026-12-09T15:35:18+08:00",
+      "generated_at": "2026-12-09T15:50:15+08:00",
       "code": "688172",
       "name": "燕东微",
       "reference_close": 46.88,
@@ -32942,7 +32942,7 @@
       "schema_version": "1",
       "recommendation_id": "rec:895e235181d670f3",
       "report_date": "2026-12-09",
-      "generated_at": "2026-12-09T15:35:18+08:00",
+      "generated_at": "2026-12-09T15:50:15+08:00",
       "code": "688200",
       "name": "华峰测控",
       "reference_close": 271.6,
@@ -33020,7 +33020,7 @@
       "schema_version": "1",
       "recommendation_id": "rec:a042b972362a6fa9",
       "report_date": "2026-12-09",
-      "generated_at": "2026-12-09T15:35:18+08:00",
+      "generated_at": "2026-12-09T15:50:15+08:00",
       "code": "688347",
       "name": "华虹宏力",
       "reference_close": 219.1,
@@ -33098,7 +33098,7 @@
       "schema_version": "1",
       "recommendation_id": "rec:523b091267f69b8f",
       "report_date": "2026-12-09",
-      "generated_at": "2026-12-09T15:35:18+08:00",
+      "generated_at": "2026-12-09T15:50:15+08:00",
       "code": "688361",
       "name": "中科飞测",
       "reference_close": 323.32,
@@ -33176,7 +33176,7 @@
       "schema_version": "1",
       "recommendation_id": "rec:36f391330854b707",
       "report_date": "2026-12-09",
-      "generated_at": "2026-12-09T15:35:18+08:00",
+      "generated_at": "2026-12-09T15:50:15+08:00",
       "code": "688371",
       "name": "菲沃泰",
       "reference_close": 21.93,
@@ -33254,7 +33254,7 @@
       "schema_version": "1",
       "recommendation_id": "rec:6329452339c1529b",
       "report_date": "2026-12-09",
-      "generated_at": "2026-12-09T15:35:18+08:00",
+      "generated_at": "2026-12-09T15:50:15+08:00",
       "code": "688385",
       "name": "复旦微电",
       "reference_close": 51.39,
@@ -33332,7 +33332,7 @@
       "schema_version": "1",
       "recommendation_id": "rec:e0d41bce7d19a645",
       "report_date": "2026-12-09",
-      "generated_at": "2026-12-09T15:35:18+08:00",
+      "generated_at": "2026-12-09T15:50:15+08:00",
       "code": "688396",
       "name": "华润微",
       "reference_close": 50.96996466431095,
@@ -33410,7 +33410,7 @@
       "schema_version": "1",
       "recommendation_id": "rec:458f6442c1013d26",
       "report_date": "2026-12-09",
-      "generated_at": "2026-12-09T15:35:18+08:00",
+      "generated_at": "2026-12-09T15:50:15+08:00",
       "code": "688449",
       "name": "联芸科技",
       "reference_close": 41.78,
@@ -33487,7 +33487,7 @@
       "schema_version": "1",
       "recommendation_id": "rec:b4f86ad6323af41c",
       "report_date": "2026-12-09",
-      "generated_at": "2026-12-09T15:35:18+08:00",
+      "generated_at": "2026-12-09T15:50:15+08:00",
       "code": "688525",
       "name": "佰维存储",
       "reference_close": 140.8935559610121,
@@ -33564,7 +33564,7 @@
       "schema_version": "1",
       "recommendation_id": "rec:c78ba8d9bc80599b",
       "report_date": "2026-12-09",
-      "generated_at": "2026-12-09T15:35:18+08:00",
+      "generated_at": "2026-12-09T15:50:15+08:00",
       "code": "688535",
       "name": "华海诚科",
       "reference_close": 107.12,
@@ -33642,7 +33642,7 @@
       "schema_version": "1",
       "recommendation_id": "rec:785709e3200212ca",
       "report_date": "2026-12-09",
-      "generated_at": "2026-12-09T15:35:18+08:00",
+      "generated_at": "2026-12-09T15:50:15+08:00",
       "code": "688613",
       "name": "奥精医疗",
       "reference_close": 6.62,
@@ -33719,7 +33719,7 @@
       "schema_version": "1",
       "recommendation_id": "rec:37bcfd251faf96ad",
       "report_date": "2026-12-09",
-      "generated_at": "2026-12-09T15:35:18+08:00",
+      "generated_at": "2026-12-09T15:50:15+08:00",
       "code": "688651",
       "name": "盛邦安全",
       "reference_close": 21.68077213596308,
@@ -33796,7 +33796,7 @@
       "schema_version": "1",
       "recommendation_id": "rec:a9d896145ec0e5e5",
       "report_date": "2026-12-09",
-      "generated_at": "2026-12-09T15:35:18+08:00",
+      "generated_at": "2026-12-09T15:50:15+08:00",
       "code": "688698",
       "name": "伟创电气",
       "reference_close": 43.92,
@@ -33874,7 +33874,7 @@
       "schema_version": "1",
       "recommendation_id": "rec:c195e09365e449bc",
       "report_date": "2026-12-09",
-      "generated_at": "2026-12-09T15:35:18+08:00",
+      "generated_at": "2026-12-09T15:50:15+08:00",
       "code": "688702",
       "name": "盛科通信",
       "reference_close": 245.31,
@@ -33952,7 +33952,7 @@
       "schema_version": "1",
       "recommendation_id": "rec:f1d6752452ac2aae",
       "report_date": "2026-12-09",
-      "generated_at": "2026-12-09T15:35:18+08:00",
+      "generated_at": "2026-12-09T15:50:15+08:00",
       "code": "688710",
       "name": "益诺思",
       "reference_close": 76.19,
@@ -34030,7 +34030,7 @@
       "schema_version": "1",
       "recommendation_id": "rec:891832bad4e6f453",
       "report_date": "2026-12-09",
-      "generated_at": "2026-12-09T15:35:18+08:00",
+      "generated_at": "2026-12-09T15:50:15+08:00",
       "code": "688729",
       "name": "屹唐股份",
       "reference_close": 26.88,
@@ -34108,7 +34108,7 @@
       "schema_version": "1",
       "recommendation_id": "rec:b2deeaace7ceabb2",
       "report_date": "2026-12-09",
-      "generated_at": "2026-12-09T15:35:18+08:00",
+      "generated_at": "2026-12-09T15:50:15+08:00",
       "code": "688796",
       "name": "百奥赛图",
       "reference_close": 72.01,
@@ -34186,7 +34186,7 @@
       "schema_version": "1",
       "recommendation_id": "rec:bf85768353bf4e7f",
       "report_date": "2026-12-09",
-      "generated_at": "2026-12-09T15:35:18+08:00",
+      "generated_at": "2026-12-09T15:50:15+08:00",
       "code": "688981",
       "name": "中芯国际",
       "reference_close": 130.5,
@@ -37092,7 +37092,7 @@
         "preserved_independent_final_rows": [],
         "quote_identity_keys": [],
         "cached_snapshot_unverified_count": 0,
-        "acquired_at": "2026-12-09T15:35:18.304405+08:00",
+        "acquired_at": "2026-12-09T15:50:15.420151+08:00",
         "quote_fetch": {
           "complete": true,
           "requested": 5582,
@@ -37108,9 +37108,9 @@
           "quote_sources": {
             "sina": 5579
           },
-          "started_at": "2026-12-09T15:35:16.559387+08:00",
-          "as_of": "2026-12-09T15:35:16+08:00",
-          "fetched_at": "2026-12-09T15:35:16+08:00",
+          "started_at": "2026-12-09T15:50:14.009548+08:00",
+          "as_of": "2026-12-09T15:50:14+08:00",
+          "fetched_at": "2026-12-09T15:50:14+08:00",
           "attempts": [
             {
               "source": "sina",
@@ -37376,7 +37376,7 @@
         "preserved_independent_final_rows": [],
         "quote_identity_keys": [],
         "cached_snapshot_unverified_count": 0,
-        "acquired_at": "2026-12-09T15:35:18.304405+08:00",
+        "acquired_at": "2026-12-09T15:50:15.420151+08:00",
         "quote_fetch": {
           "complete": true,
           "requested": 5582,
@@ -37392,9 +37392,9 @@
           "quote_sources": {
             "sina": 5579
           },
-          "started_at": "2026-12-09T15:35:16.559387+08:00",
-          "as_of": "2026-12-09T15:35:16+08:00",
-          "fetched_at": "2026-12-09T15:35:16+08:00",
+          "started_at": "2026-12-09T15:50:14.009548+08:00",
+          "as_of": "2026-12-09T15:50:14+08:00",
+          "fetched_at": "2026-12-09T15:50:14+08:00",
           "attempts": [
             {
               "source": "sina",
@@ -37651,7 +37651,7 @@
         "preserved_independent_final_rows": [],
         "quote_identity_keys": [],
         "cached_snapshot_unverified_count": 0,
-        "acquired_at": "2026-12-09T15:35:18.304405+08:00",
+        "acquired_at": "2026-12-09T15:50:15.420151+08:00",
         "quote_fetch": {
           "complete": true,
           "requested": 5582,
@@ -37667,9 +37667,9 @@
           "quote_sources": {
             "sina": 5579
           },
-          "started_at": "2026-12-09T15:35:16.559387+08:00",
-          "as_of": "2026-12-09T15:35:16+08:00",
-          "fetched_at": "2026-12-09T15:35:16+08:00",
+          "started_at": "2026-12-09T15:50:14.009548+08:00",
+          "as_of": "2026-12-09T15:50:14+08:00",
+          "fetched_at": "2026-12-09T15:50:14+08:00",
           "attempts": [
             {
               "source": "sina",
@@ -37926,7 +37926,7 @@
         "preserved_independent_final_rows": [],
         "quote_identity_keys": [],
         "cached_snapshot_unverified_count": 0,
-        "acquired_at": "2026-12-09T15:35:18.304405+08:00",
+        "acquired_at": "2026-12-09T15:50:15.420151+08:00",
         "quote_fetch": {
           "complete": true,
           "requested": 5582,
@@ -37942,9 +37942,9 @@
           "quote_sources": {
             "sina": 5579
           },
-          "started_at": "2026-12-09T15:35:16.559387+08:00",
-          "as_of": "2026-12-09T15:35:16+08:00",
-          "fetched_at": "2026-12-09T15:35:16+08:00",
+          "started_at": "2026-12-09T15:50:14.009548+08:00",
+          "as_of": "2026-12-09T15:50:14+08:00",
+          "fetched_at": "2026-12-09T15:50:14+08:00",
           "attempts": [
             {
               "source": "sina",
@@ -38202,7 +38202,7 @@
         "preserved_independent_final_rows": [],
         "quote_identity_keys": [],
         "cached_snapshot_unverified_count": 0,
-        "acquired_at": "2026-12-09T15:35:18.304405+08:00",
+        "acquired_at": "2026-12-09T15:50:15.420151+08:00",
         "quote_fetch": {
           "complete": true,
           "requested": 5582,
@@ -38218,9 +38218,9 @@
           "quote_sources": {
             "sina": 5579
           },
-          "started_at": "2026-12-09T15:35:16.559387+08:00",
-          "as_of": "2026-12-09T15:35:16+08:00",
-          "fetched_at": "2026-12-09T15:35:16+08:00",
+          "started_at": "2026-12-09T15:50:14.009548+08:00",
+          "as_of": "2026-12-09T15:50:14+08:00",
+          "fetched_at": "2026-12-09T15:50:14+08:00",
           "attempts": [
             {
               "source": "sina",
@@ -38488,7 +38488,7 @@
         "preserved_independent_final_rows": [],
         "quote_identity_keys": [],
         "cached_snapshot_unverified_count": 0,
-        "acquired_at": "2026-12-09T15:35:18.304405+08:00",
+        "acquired_at": "2026-12-09T15:50:15.420151+08:00",
         "quote_fetch": {
           "complete": true,
           "requested": 5582,
@@ -38504,9 +38504,9 @@
           "quote_sources": {
             "sina": 5579
           },
-          "started_at": "2026-12-09T15:35:16.559387+08:00",
-          "as_of": "2026-12-09T15:35:16+08:00",
-          "fetched_at": "2026-12-09T15:35:16+08:00",
+          "started_at": "2026-12-09T15:50:14.009548+08:00",
+          "as_of": "2026-12-09T15:50:14+08:00",
+          "fetched_at": "2026-12-09T15:50:14+08:00",
           "attempts": [
             {
               "source": "sina",
@@ -48594,8 +48594,8 @@
     },
     "data_quality": {
       "report_date": "2026-12-09",
-      "generated_at": "2026-12-09T15:35:18+08:00",
-      "as_of": "2026-12-09T15:35:18+08:00",
+      "generated_at": "2026-12-09T15:50:15+08:00",
+      "as_of": "2026-12-09T15:50:15+08:00",
       "bar_state": "closed",
       "is_trading_day": true,
       "is_official": true,
@@ -48673,9 +48673,21 @@
         "invalid_identity_count": 52,
         "discovered_valid_identity_count": 505,
         "discovered_invalid_identity_count": 52,
-        "repaired_count": 0,
-        "repaired": [],
-        "pending_count": 557,
+        "repaired_count": 1,
+        "repaired": [
+          {
+            "code": "603276",
+            "exchange": "SH",
+            "nonfinal_dates": [
+              "2026-08-06"
+            ],
+            "reasons": [
+              "eastmoney:repair_source_unavailable"
+            ],
+            "source": "tencent"
+          }
+        ],
+        "pending_count": 556,
         "pending": [
           {
             "code": "600050",
@@ -49692,104 +49704,11 @@
               "2026-08-06"
             ],
             "reasons": [
+              "repair_cooldown",
               "eastmoney:repair_source_unavailable",
               "tencent:repair_healthy_overlap_conflict"
             ],
-            "price_conflicts": [
-              {
-                "category": "unexplained",
-                "price_category": "unexplained",
-                "write_authorized": false,
-                "conflict_dates": [
-                  "2026-08-07",
-                  "2026-08-10",
-                  "2026-08-11",
-                  "2026-08-12",
-                  "2026-08-13",
-                  "2026-08-14",
-                  "2026-08-17",
-                  "2026-08-18",
-                  "2026-08-19",
-                  "2026-08-20",
-                  "2026-08-21",
-                  "2026-08-24",
-                  "2026-08-25",
-                  "2026-08-26",
-                  "2026-08-27",
-                  "2026-08-28",
-                  "2026-08-31",
-                  "2026-09-01",
-                  "2026-09-02",
-                  "2026-09-03",
-                  "2026-09-04",
-                  "2026-09-07",
-                  "2026-09-08",
-                  "2026-09-09",
-                  "2026-09-10",
-                  "2026-09-11",
-                  "2026-09-14",
-                  "2026-09-15",
-                  "2026-09-16",
-                  "2026-09-17",
-                  "2026-09-18",
-                  "2026-09-21",
-                  "2026-09-22",
-                  "2026-09-23",
-                  "2026-09-24",
-                  "2026-09-28",
-                  "2026-09-29",
-                  "2026-09-30",
-                  "2026-10-08",
-                  "2026-10-09",
-                  "2026-10-12",
-                  "2026-10-13",
-                  "2026-10-14",
-                  "2026-10-15",
-                  "2026-10-16",
-                  "2026-10-19",
-                  "2026-10-20",
-                  "2026-10-21",
-                  "2026-10-22",
-                  "2026-10-23",
-                  "2026-10-26",
-                  "2026-10-27",
-                  "2026-10-28",
-                  "2026-10-29",
-                  "2026-10-30",
-                  "2026-11-02",
-                  "2026-11-03",
-                  "2026-11-04",
-                  "2026-11-05",
-                  "2026-11-06",
-                  "2026-11-09",
-                  "2026-11-10",
-                  "2026-11-11",
-                  "2026-11-12",
-                  "2026-11-13",
-                  "2026-11-16",
-                  "2026-11-17",
-                  "2026-11-18",
-                  "2026-11-19",
-                  "2026-11-20",
-                  "2026-11-23",
-                  "2026-11-24",
-                  "2026-11-25",
-                  "2026-11-26",
-                  "2026-11-27",
-                  "2026-11-30",
-                  "2026-12-01",
-                  "2026-12-02",
-                  "2026-12-03",
-                  "2026-12-04",
-                  "2026-12-07",
-                  "2026-12-08",
-                  "2026-12-09"
-                ],
-                "reasons": [],
-                "quantity_unverified": true,
-                "source": "tencent"
-              }
-            ]
+            "next_attempt_at": 1796823334.148706
           },
           {
             "code": "603150",
@@ -49798,119 +49717,11 @@
               "2026-08-06"
             ],
             "reasons": [
+              "repair_cooldown",
               "eastmoney:repair_source_unavailable",
               "tencent:repair_healthy_overlap_conflict"
             ],
-            "price_conflicts": [
-              {
-                "category": "unexplained",
-                "price_category": "unexplained",
-                "write_authorized": false,
-                "conflict_dates": [
-                  "2026-06-16",
-                  "2026-06-17",
-                  "2026-06-18",
-                  "2026-06-22",
-                  "2026-06-23",
-                  "2026-06-24",
-                  "2026-06-25",
-                  "2026-06-26",
-                  "2026-06-29",
-                  "2026-06-30",
-                  "2026-07-01",
-                  "2026-07-02",
-                  "2026-07-03",
-                  "2026-07-06",
-                  "2026-07-07",
-                  "2026-08-07",
-                  "2026-08-10",
-                  "2026-08-11",
-                  "2026-08-12",
-                  "2026-08-13",
-                  "2026-08-14",
-                  "2026-08-17",
-                  "2026-08-18",
-                  "2026-08-19",
-                  "2026-08-20",
-                  "2026-08-21",
-                  "2026-08-24",
-                  "2026-08-25",
-                  "2026-08-26",
-                  "2026-08-27",
-                  "2026-08-28",
-                  "2026-08-31",
-                  "2026-09-01",
-                  "2026-09-02",
-                  "2026-09-03",
-                  "2026-09-04",
-                  "2026-09-07",
-                  "2026-09-08",
-                  "2026-09-09",
-                  "2026-09-10",
-                  "2026-09-11",
-                  "2026-09-14",
-                  "2026-09-15",
-                  "2026-09-16",
-                  "2026-09-17",
-                  "2026-09-18",
-                  "2026-09-21",
-                  "2026-09-22",
-                  "2026-09-23",
-                  "2026-09-24",
-                  "2026-09-28",
-                  "2026-09-29",
-                  "2026-09-30",
-                  "2026-10-08",
-                  "2026-10-09",
-                  "2026-10-12",
-                  "2026-10-13",
-                  "2026-10-14",
-                  "2026-10-15",
-                  "2026-10-16",
-                  "2026-10-19",
-                  "2026-10-20",
-                  "2026-10-21",
-                  "2026-10-22",
-                  "2026-10-23",
-                  "2026-10-26",
-                  "2026-10-27",
-                  "2026-10-28",
-                  "2026-10-29",
-                  "2026-10-30",
-                  "2026-11-02",
-                  "2026-11-03",
-                  "2026-11-04",
-                  "2026-11-05",
-                  "2026-11-06",
-                  "2026-11-09",
-                  "2026-11-10",
-                  "2026-11-11",
-                  "2026-11-12",
-                  "2026-11-13",
-                  "2026-11-16",
-                  "2026-11-17",
-                  "2026-11-18",
-                  "2026-11-19",
-                  "2026-11-20",
-                  "2026-11-23",
-                  "2026-11-24",
-                  "2026-11-25",
-                  "2026-11-26",
-                  "2026-11-27",
-                  "2026-11-30",
-                  "2026-12-01",
-                  "2026-12-02",
-                  "2026-12-03",
-                  "2026-12-04",
-                  "2026-12-07",
-                  "2026-12-08",
-                  "2026-12-09"
-                ],
-                "reasons": [],
-                "quantity_unverified": true,
-                "source": "tencent"
-              }
-            ]
+            "next_attempt_at": 1796823334.414057
           },
           {
             "code": "603172",
@@ -49919,104 +49730,11 @@
               "2026-08-06"
             ],
             "reasons": [
+              "repair_cooldown",
               "eastmoney:repair_source_unavailable",
               "tencent:repair_healthy_overlap_conflict"
             ],
-            "price_conflicts": [
-              {
-                "category": "unexplained",
-                "price_category": "unexplained",
-                "write_authorized": false,
-                "conflict_dates": [
-                  "2026-08-07",
-                  "2026-08-10",
-                  "2026-08-11",
-                  "2026-08-12",
-                  "2026-08-13",
-                  "2026-08-14",
-                  "2026-08-17",
-                  "2026-08-18",
-                  "2026-08-19",
-                  "2026-08-20",
-                  "2026-08-21",
-                  "2026-08-24",
-                  "2026-08-25",
-                  "2026-08-26",
-                  "2026-08-27",
-                  "2026-08-28",
-                  "2026-08-31",
-                  "2026-09-01",
-                  "2026-09-02",
-                  "2026-09-03",
-                  "2026-09-04",
-                  "2026-09-07",
-                  "2026-09-08",
-                  "2026-09-09",
-                  "2026-09-10",
-                  "2026-09-11",
-                  "2026-09-14",
-                  "2026-09-15",
-                  "2026-09-16",
-                  "2026-09-17",
-                  "2026-09-18",
-                  "2026-09-21",
-                  "2026-09-22",
-                  "2026-09-23",
-                  "2026-09-24",
-                  "2026-09-28",
-                  "2026-09-29",
-                  "2026-09-30",
-                  "2026-10-08",
-                  "2026-10-09",
-                  "2026-10-12",
-                  "2026-10-13",
-                  "2026-10-14",
-                  "2026-10-15",
-                  "2026-10-16",
-                  "2026-10-19",
-                  "2026-10-20",
-                  "2026-10-21",
-                  "2026-10-22",
-                  "2026-10-23",
-                  "2026-10-26",
-                  "2026-10-27",
-                  "2026-10-28",
-                  "2026-10-29",
-                  "2026-10-30",
-                  "2026-11-02",
-                  "2026-11-03",
-                  "2026-11-04",
-                  "2026-11-05",
-                  "2026-11-06",
-                  "2026-11-09",
-                  "2026-11-10",
-                  "2026-11-11",
-                  "2026-11-12",
-                  "2026-11-13",
-                  "2026-11-16",
-                  "2026-11-17",
-                  "2026-11-18",
-                  "2026-11-19",
-                  "2026-11-20",
-                  "2026-11-23",
-                  "2026-11-24",
-                  "2026-11-25",
-                  "2026-11-26",
-                  "2026-11-27",
-                  "2026-11-30",
-                  "2026-12-01",
-                  "2026-12-02",
-                  "2026-12-03",
-                  "2026-12-04",
-                  "2026-12-07",
-                  "2026-12-08",
-                  "2026-12-09"
-                ],
-                "reasons": [],
-                "quantity_unverified": true,
-                "source": "tencent"
-              }
-            ]
+            "next_attempt_at": 1796823334.675884
           },
           {
             "code": "603188",
@@ -50025,104 +49743,11 @@
               "2026-08-06"
             ],
             "reasons": [
+              "repair_cooldown",
               "eastmoney:repair_source_unavailable",
               "tencent:repair_healthy_overlap_conflict"
             ],
-            "price_conflicts": [
-              {
-                "category": "unexplained",
-                "price_category": "unexplained",
-                "write_authorized": false,
-                "conflict_dates": [
-                  "2026-08-07",
-                  "2026-08-10",
-                  "2026-08-11",
-                  "2026-08-12",
-                  "2026-08-13",
-                  "2026-08-14",
-                  "2026-08-17",
-                  "2026-08-18",
-                  "2026-08-19",
-                  "2026-08-20",
-                  "2026-08-21",
-                  "2026-08-24",
-                  "2026-08-25",
-                  "2026-08-26",
-                  "2026-08-27",
-                  "2026-08-28",
-                  "2026-08-31",
-                  "2026-09-01",
-                  "2026-09-02",
-                  "2026-09-03",
-                  "2026-09-04",
-                  "2026-09-07",
-                  "2026-09-08",
-                  "2026-09-09",
-                  "2026-09-10",
-                  "2026-09-11",
-                  "2026-09-14",
-                  "2026-09-15",
-                  "2026-09-16",
-                  "2026-09-17",
-                  "2026-09-18",
-                  "2026-09-21",
-                  "2026-09-22",
-                  "2026-09-23",
-                  "2026-09-24",
-                  "2026-09-28",
-                  "2026-09-29",
-                  "2026-09-30",
-                  "2026-10-08",
-                  "2026-10-09",
-                  "2026-10-12",
-                  "2026-10-13",
-                  "2026-10-14",
-                  "2026-10-15",
-                  "2026-10-16",
-                  "2026-10-19",
-                  "2026-10-20",
-                  "2026-10-21",
-                  "2026-10-22",
-                  "2026-10-23",
-                  "2026-10-26",
-                  "2026-10-27",
-                  "2026-10-28",
-                  "2026-10-29",
-                  "2026-10-30",
-                  "2026-11-02",
-                  "2026-11-03",
-                  "2026-11-04",
-                  "2026-11-05",
-                  "2026-11-06",
-                  "2026-11-09",
-                  "2026-11-10",
-                  "2026-11-11",
-                  "2026-11-12",
-                  "2026-11-13",
-                  "2026-11-16",
-                  "2026-11-17",
-                  "2026-11-18",
-                  "2026-11-19",
-                  "2026-11-20",
-                  "2026-11-23",
-                  "2026-11-24",
-                  "2026-11-25",
-                  "2026-11-26",
-                  "2026-11-27",
-                  "2026-11-30",
-                  "2026-12-01",
-                  "2026-12-02",
-                  "2026-12-03",
-                  "2026-12-04",
-                  "2026-12-07",
-                  "2026-12-08",
-                  "2026-12-09"
-                ],
-                "reasons": [],
-                "quantity_unverified": true,
-                "source": "tencent"
-              }
-            ]
+            "next_attempt_at": 1796823334.980386
           },
           {
             "code": "603206",
@@ -50131,104 +49756,11 @@
               "2026-08-06"
             ],
             "reasons": [
+              "repair_cooldown",
               "eastmoney:repair_source_unavailable",
               "tencent:repair_healthy_overlap_conflict"
             ],
-            "price_conflicts": [
-              {
-                "category": "unexplained",
-                "price_category": "unexplained",
-                "write_authorized": false,
-                "conflict_dates": [
-                  "2026-08-07",
-                  "2026-08-10",
-                  "2026-08-11",
-                  "2026-08-12",
-                  "2026-08-13",
-                  "2026-08-14",
-                  "2026-08-17",
-                  "2026-08-18",
-                  "2026-08-19",
-                  "2026-08-20",
-                  "2026-08-21",
-                  "2026-08-24",
-                  "2026-08-25",
-                  "2026-08-26",
-                  "2026-08-27",
-                  "2026-08-28",
-                  "2026-08-31",
-                  "2026-09-01",
-                  "2026-09-02",
-                  "2026-09-03",
-                  "2026-09-04",
-                  "2026-09-07",
-                  "2026-09-08",
-                  "2026-09-09",
-                  "2026-09-10",
-                  "2026-09-11",
-                  "2026-09-14",
-                  "2026-09-15",
-                  "2026-09-16",
-                  "2026-09-17",
-                  "2026-09-18",
-                  "2026-09-21",
-                  "2026-09-22",
-                  "2026-09-23",
-                  "2026-09-24",
-                  "2026-09-28",
-                  "2026-09-29",
-                  "2026-09-30",
-                  "2026-10-08",
-                  "2026-10-09",
-                  "2026-10-12",
-                  "2026-10-13",
-                  "2026-10-14",
-                  "2026-10-15",
-                  "2026-10-16",
-                  "2026-10-19",
-                  "2026-10-20",
-                  "2026-10-21",
-                  "2026-10-22",
-                  "2026-10-23",
-                  "2026-10-26",
-                  "2026-10-27",
-                  "2026-10-28",
-                  "2026-10-29",
-                  "2026-10-30",
-                  "2026-11-02",
-                  "2026-11-03",
-                  "2026-11-04",
-                  "2026-11-05",
-                  "2026-11-06",
-                  "2026-11-09",
-                  "2026-11-10",
-                  "2026-11-11",
-                  "2026-11-12",
-                  "2026-11-13",
-                  "2026-11-16",
-                  "2026-11-17",
-                  "2026-11-18",
-                  "2026-11-19",
-                  "2026-11-20",
-                  "2026-11-23",
-                  "2026-11-24",
-                  "2026-11-25",
-                  "2026-11-26",
-                  "2026-11-27",
-                  "2026-11-30",
-                  "2026-12-01",
-                  "2026-12-02",
-                  "2026-12-03",
-                  "2026-12-04",
-                  "2026-12-07",
-                  "2026-12-08",
-                  "2026-12-09"
-                ],
-                "reasons": [],
-                "quantity_unverified": true,
-                "source": "tencent"
-              }
-            ]
+            "next_attempt_at": 1796823335.235146
           },
           {
             "code": "603213",
@@ -50247,6 +49779,120 @@
               "2026-08-06"
             ],
             "reasons": [
+              "repair_cooldown",
+              "eastmoney:repair_source_unavailable",
+              "tencent:repair_healthy_overlap_conflict"
+            ],
+            "next_attempt_at": 1796823335.521374
+          },
+          {
+            "code": "603220",
+            "exchange": "SH",
+            "nonfinal_dates": [
+              "2026-08-06"
+            ],
+            "reasons": [
+              "repair_cooldown",
+              "eastmoney:repair_source_unavailable",
+              "tencent:repair_healthy_overlap_conflict"
+            ],
+            "next_attempt_at": 1796823335.7975109
+          },
+          {
+            "code": "603225",
+            "exchange": "SH",
+            "nonfinal_dates": [
+              "2026-08-06"
+            ],
+            "reasons": [
+              "repair_cooldown",
+              "eastmoney:repair_source_unavailable",
+              "tencent:repair_healthy_overlap_conflict"
+            ],
+            "next_attempt_at": 1796823336.0708292
+          },
+          {
+            "code": "603227",
+            "exchange": "SH",
+            "nonfinal_dates": [
+              "2026-08-06"
+            ],
+            "reasons": [
+              "eastmoney:repair_source_unavailable",
+              "tencent:repair_healthy_overlap_conflict"
+            ],
+            "price_conflicts": [
+              {
+                "category": "unexplained",
+                "price_category": "unexplained",
+                "write_authorized": false,
+                "conflict_dates": [
+                  "2026-08-07",
+                  "2026-08-10",
+                  "2026-08-11",
+                  "2026-08-12",
+                  "2026-08-13",
+                  "2026-08-14",
+                  "2026-08-17",
+                  "2026-08-18",
+                  "2026-08-19",
+                  "2026-08-20",
+                  "2026-08-21",
+                  "2026-08-24",
+                  "2026-08-25",
+                  "2026-08-26",
+                  "2026-08-27",
+                  "2026-08-28",
+                  "2026-08-31",
+                  "2026-09-01",
+                  "2026-09-02",
+                  "2026-09-03",
+                  "2026-09-04",
+                  "2026-09-07",
+                  "2026-09-08",
+                  "2026-09-09",
+                  "2026-09-10",
+                  "2026-09-11",
+                  "2026-09-14",
+                  "2026-09-15",
+                  "2026-09-16",
+                  "2026-09-17",
+                  "2026-09-18",
+                  "2026-09-21",
+                  "2026-09-22",
+                  "2026-09-23",
+                  "2026-09-24",
+                  "2026-09-28",
+                  "2026-09-29",
+                  "2026-09-30",
+                  "2026-10-08",
+                  "2026-10-09",
+                  "2026-10-12",
+                  "2026-10-13",
+                  "2026-10-14",
+                  "2026-10-15",
+                  "2026-10-16",
+                  "2026-10-19",
+                  "2026-10-20",
+                  "2026-10-21",
+                  "2026-10-22",
+                  "2026-10-23",
+                  "2026-10-26",
+                  "2026-10-27"
+                ],
+                "reasons": [],
+                "quantity_unverified": true,
+                "source": "tencent"
+              }
+            ]
+          },
+          {
+            "code": "603235",
+            "exchange": "SH",
+            "nonfinal_dates": [
+              "2026-08-06"
+            ],
+            "reasons": [
               "eastmoney:repair_source_unavailable",
               "tencent:repair_healthy_overlap_conflict"
             ],
@@ -50357,7 +50003,7 @@
             ]
           },
           {
-            "code": "603220",
+            "code": "603236",
             "exchange": "SH",
             "nonfinal_dates": [
               "2026-08-06"
@@ -50395,6 +50041,19 @@
                   "2026-07-15",
                   "2026-07-16",
                   "2026-07-17",
+                  "2026-07-20",
+                  "2026-07-21",
+                  "2026-07-22",
+                  "2026-07-23",
+                  "2026-07-24",
+                  "2026-07-27",
+                  "2026-07-28",
+                  "2026-07-29",
+                  "2026-07-30",
+                  "2026-07-31",
+                  "2026-08-03",
+                  "2026-08-04",
+                  "2026-08-05",
                   "2026-08-07",
                   "2026-08-10",
                   "2026-08-11",
@@ -50486,7 +50145,124 @@
             ]
           },
           {
-            "code": "603225",
+            "code": "603255",
+            "exchange": "SH",
+            "nonfinal_dates": [
+              "2026-08-06"
+            ],
+            "reasons": [
+              "eastmoney:repair_source_unavailable",
+              "tencent:repair_healthy_overlap_conflict"
+            ],
+            "price_conflicts": [
+              {
+                "category": "unexplained",
+                "price_category": "unexplained",
+                "write_authorized": false,
+                "conflict_dates": [
+                  "2026-06-16",
+                  "2026-06-17",
+                  "2026-06-18",
+                  "2026-06-22",
+                  "2026-06-23",
+                  "2026-06-24",
+                  "2026-06-25",
+                  "2026-06-26",
+                  "2026-06-29",
+                  "2026-06-30",
+                  "2026-07-01",
+                  "2026-08-07",
+                  "2026-08-10",
+                  "2026-08-11",
+                  "2026-08-12",
+                  "2026-08-13",
+                  "2026-08-14",
+                  "2026-08-17",
+                  "2026-08-18",
+                  "2026-08-19",
+                  "2026-08-20",
+                  "2026-08-21",
+                  "2026-08-24",
+                  "2026-08-25",
+                  "2026-08-26",
+                  "2026-08-27",
+                  "2026-08-28",
+                  "2026-08-31",
+                  "2026-09-01",
+                  "2026-09-02",
+                  "2026-09-03",
+                  "2026-09-04",
+                  "2026-09-07",
+                  "2026-09-08",
+                  "2026-09-09",
+                  "2026-09-10",
+                  "2026-09-11",
+                  "2026-09-14",
+                  "2026-09-15",
+                  "2026-09-16",
+                  "2026-09-17",
+                  "2026-09-18",
+                  "2026-09-21",
+                  "2026-09-22",
+                  "2026-09-23",
+                  "2026-09-24",
+                  "2026-09-28",
+                  "2026-09-29",
+                  "2026-09-30",
+                  "2026-10-08",
+                  "2026-10-09",
+                  "2026-10-12",
+                  "2026-10-13",
+                  "2026-10-14",
+                  "2026-10-15",
+                  "2026-10-16",
+                  "2026-10-19",
+                  "2026-10-20",
+                  "2026-10-21",
+                  "2026-10-22",
+                  "2026-10-23",
+                  "2026-10-26",
+                  "2026-10-27",
+                  "2026-10-28",
+                  "2026-10-29",
+                  "2026-10-30",
+                  "2026-11-02",
+                  "2026-11-03",
+                  "2026-11-04",
+                  "2026-11-05",
+                  "2026-11-06",
+                  "2026-11-09",
+                  "2026-11-10",
+                  "2026-11-11",
+                  "2026-11-12",
+                  "2026-11-13",
+                  "2026-11-16",
+                  "2026-11-17",
+                  "2026-11-18",
+                  "2026-11-19",
+                  "2026-11-20",
+                  "2026-11-23",
+                  "2026-11-24",
+                  "2026-11-25",
+                  "2026-11-26",
+                  "2026-11-27",
+                  "2026-11-30",
+                  "2026-12-01",
+                  "2026-12-02",
+                  "2026-12-03",
+                  "2026-12-04",
+                  "2026-12-07",
+                  "2026-12-08",
+                  "2026-12-09"
+                ],
+                "reasons": [],
+                "quantity_unverified": true,
+                "source": "tencent"
+              }
+            ]
+          },
+          {
+            "code": "603260",
             "exchange": "SH",
             "nonfinal_dates": [
               "2026-08-06"
@@ -50592,73 +50368,121 @@
             ]
           },
           {
-            "code": "603227",
-            "exchange": "SH",
-            "nonfinal_dates": [
-              "2026-08-06"
-            ],
-            "reasons": [
-              "repair_budget_exhausted"
-            ]
-          },
-          {
-            "code": "603235",
-            "exchange": "SH",
-            "nonfinal_dates": [
-              "2026-08-06"
-            ],
-            "reasons": [
-              "repair_budget_exhausted"
-            ]
-          },
-          {
-            "code": "603236",
-            "exchange": "SH",
-            "nonfinal_dates": [
-              "2026-08-06"
-            ],
-            "reasons": [
-              "repair_budget_exhausted"
-            ]
-          },
-          {
-            "code": "603255",
-            "exchange": "SH",
-            "nonfinal_dates": [
-              "2026-08-06"
-            ],
-            "reasons": [
-              "repair_budget_exhausted"
-            ]
-          },
-          {
-            "code": "603260",
-            "exchange": "SH",
-            "nonfinal_dates": [
-              "2026-08-06"
-            ],
-            "reasons": [
-              "repair_budget_exhausted"
-            ]
-          },
-          {
-            "code": "603276",
-            "exchange": "SH",
-            "nonfinal_dates": [
-              "2026-08-06"
-            ],
-            "reasons": [
-              "repair_budget_exhausted"
-            ]
-          },
-          {
             "code": "603281",
             "exchange": "SH",
             "nonfinal_dates": [
               "2026-08-06"
             ],
             "reasons": [
-              "repair_budget_exhausted"
+              "eastmoney:repair_source_unavailable",
+              "tencent:repair_healthy_overlap_conflict"
+            ],
+            "price_conflicts": [
+              {
+                "category": "unexplained",
+                "price_category": "unexplained",
+                "write_authorized": false,
+                "conflict_dates": [
+                  "2026-06-16",
+                  "2026-06-17",
+                  "2026-06-18",
+                  "2026-06-22",
+                  "2026-06-23",
+                  "2026-06-24",
+                  "2026-06-25",
+                  "2026-06-26",
+                  "2026-06-29",
+                  "2026-06-30",
+                  "2026-07-01",
+                  "2026-07-02",
+                  "2026-08-07",
+                  "2026-08-10",
+                  "2026-08-11",
+                  "2026-08-12",
+                  "2026-08-13",
+                  "2026-08-14",
+                  "2026-08-17",
+                  "2026-08-18",
+                  "2026-08-19",
+                  "2026-08-20",
+                  "2026-08-21",
+                  "2026-08-24",
+                  "2026-08-25",
+                  "2026-08-26",
+                  "2026-08-27",
+                  "2026-08-28",
+                  "2026-08-31",
+                  "2026-09-01",
+                  "2026-09-02",
+                  "2026-09-03",
+                  "2026-09-04",
+                  "2026-09-07",
+                  "2026-09-08",
+                  "2026-09-09",
+                  "2026-09-10",
+                  "2026-09-11",
+                  "2026-09-14",
+                  "2026-09-15",
+                  "2026-09-16",
+                  "2026-09-17",
+                  "2026-09-18",
+                  "2026-09-21",
+                  "2026-09-22",
+                  "2026-09-23",
+                  "2026-09-24",
+                  "2026-09-28",
+                  "2026-09-29",
+                  "2026-09-30",
+                  "2026-10-08",
+                  "2026-10-09",
+                  "2026-10-12",
+                  "2026-10-13",
+                  "2026-10-14",
+                  "2026-10-15",
+                  "2026-10-16",
+                  "2026-10-19",
+                  "2026-10-20",
+                  "2026-10-21",
+                  "2026-10-22",
+                  "2026-10-23",
+                  "2026-10-26",
+                  "2026-10-27",
+                  "2026-10-28",
+                  "2026-10-29",
+                  "2026-10-30",
+                  "2026-11-02",
+                  "2026-11-03",
+                  "2026-11-04",
+                  "2026-11-05",
+                  "2026-11-06",
+                  "2026-11-09",
+                  "2026-11-10",
+                  "2026-11-11",
+                  "2026-11-12",
+                  "2026-11-13",
+                  "2026-11-16",
+                  "2026-11-17",
+                  "2026-11-18",
+                  "2026-11-19",
+                  "2026-11-20",
+                  "2026-11-23",
+                  "2026-11-24",
+                  "2026-11-25",
+                  "2026-11-26",
+                  "2026-11-27",
+                  "2026-11-30",
+                  "2026-12-01",
+                  "2026-12-02",
+                  "2026-12-03",
+                  "2026-12-04",
+                  "2026-12-07",
+                  "2026-12-08",
+                  "2026-12-09"
+                ],
+                "reasons": [],
+                "quantity_unverified": true,
+                "source": "tencent"
+              }
             ]
           },
           {
@@ -50668,7 +50492,103 @@
               "2026-08-06"
             ],
             "reasons": [
-              "repair_budget_exhausted"
+              "eastmoney:repair_source_unavailable",
+              "tencent:repair_healthy_overlap_conflict"
+            ],
+            "price_conflicts": [
+              {
+                "category": "unexplained",
+                "price_category": "unexplained",
+                "write_authorized": false,
+                "conflict_dates": [
+                  "2026-08-07",
+                  "2026-08-10",
+                  "2026-08-11",
+                  "2026-08-12",
+                  "2026-08-13",
+                  "2026-08-14",
+                  "2026-08-17",
+                  "2026-08-18",
+                  "2026-08-19",
+                  "2026-08-20",
+                  "2026-08-21",
+                  "2026-08-24",
+                  "2026-08-25",
+                  "2026-08-26",
+                  "2026-08-27",
+                  "2026-08-28",
+                  "2026-08-31",
+                  "2026-09-01",
+                  "2026-09-02",
+                  "2026-09-03",
+                  "2026-09-04",
+                  "2026-09-07",
+                  "2026-09-08",
+                  "2026-09-09",
+                  "2026-09-10",
+                  "2026-09-11",
+                  "2026-09-14",
+                  "2026-09-15",
+                  "2026-09-16",
+                  "2026-09-17",
+                  "2026-09-18",
+                  "2026-09-21",
+                  "2026-09-22",
+                  "2026-09-23",
+                  "2026-09-24",
+                  "2026-09-28",
+                  "2026-09-29",
+                  "2026-09-30",
+                  "2026-10-08",
+                  "2026-10-09",
+                  "2026-10-12",
+                  "2026-10-13",
+                  "2026-10-14",
+                  "2026-10-15",
+                  "2026-10-16",
+                  "2026-10-19",
+                  "2026-10-20",
+                  "2026-10-21",
+                  "2026-10-22",
+                  "2026-10-23",
+                  "2026-10-26",
+                  "2026-10-27",
+                  "2026-10-28",
+                  "2026-10-29",
+                  "2026-10-30",
+                  "2026-11-02",
+                  "2026-11-03",
+                  "2026-11-04",
+                  "2026-11-05",
+                  "2026-11-06",
+                  "2026-11-09",
+                  "2026-11-10",
+                  "2026-11-11",
+                  "2026-11-12",
+                  "2026-11-13",
+                  "2026-11-16",
+                  "2026-11-17",
+                  "2026-11-18",
+                  "2026-11-19",
+                  "2026-11-20",
+                  "2026-11-23",
+                  "2026-11-24",
+                  "2026-11-25",
+                  "2026-11-26",
+                  "2026-11-27",
+                  "2026-11-30",
+                  "2026-12-01",
+                  "2026-12-02",
+                  "2026-12-03",
+                  "2026-12-04",
+                  "2026-12-07",
+                  "2026-12-08",
+                  "2026-12-09"
+                ],
+                "reasons": [],
+                "quantity_unverified": true,
+                "source": "tencent"
+              }
             ]
           },
           {
@@ -55128,21 +55048,22 @@
             ]
           }
         ],
-        "known_pending_count": 557,
+        "known_pending_count": 556,
         "queue_error": "",
-        "cooldown_count": 16,
+        "cooldown_count": 24,
         "unknown_attempt_count": 0,
         "stock_attempts": 8,
         "http_requests": 16,
         "phase_seconds": {
-          "discovery": 3.268288625000002,
-          "queue": 0.4122362500000136,
-          "read": 0.049637209999996657,
-          "request": 1.7308943740000018,
-          "validation": 0.07397308400000213,
-          "recheck": 0.003073125000000232
+          "discovery": 3.196548625000002,
+          "queue": 0.3772402509999928,
+          "read": 0.04718329199999971,
+          "request": 1.5242734160000104,
+          "validation": 0.064464375999993,
+          "write": 0.02369524999999939,
+          "recheck": 0.004194124999997939
         },
-        "elapsed_seconds": 5.55504925
+        "elapsed_seconds": 5.254702374999999
       },
       "missing_30min_count": 0,
       "stock_pool_incomplete": true,
@@ -57323,7 +57244,7 @@
         "板块成分身份已取齐，1只A股同日报价不可用；板块叠加检索关闭",
         "行业元数据覆盖不完整（缺失19只）"
       ],
-      "run_started_at": "2026-12-09T15:35:15+08:00",
+      "run_started_at": "2026-12-09T15:50:12+08:00",
       "personal_watchlist_config": {
         "status": "remote_live",
         "source": "worker",
@@ -57552,7 +57473,7 @@
         "preserved_independent_final_rows": [],
         "quote_identity_keys": [],
         "cached_snapshot_unverified_count": 0,
-        "acquired_at": "2026-12-09T15:35:18.304405+08:00",
+        "acquired_at": "2026-12-09T15:50:15.420151+08:00",
         "quote_fetch": {
           "complete": true,
           "requested": 5582,
@@ -57568,9 +57489,9 @@
           "quote_sources": {
             "sina": 5579
           },
-          "started_at": "2026-12-09T15:35:16.559387+08:00",
-          "as_of": "2026-12-09T15:35:16+08:00",
-          "fetched_at": "2026-12-09T15:35:16+08:00",
+          "started_at": "2026-12-09T15:50:14.009548+08:00",
+          "as_of": "2026-12-09T15:50:14+08:00",
+          "fetched_at": "2026-12-09T15:50:14+08:00",
           "attempts": [
             {
               "source": "sina",
@@ -57632,9 +57553,9 @@
             "st_or_delisting": 457,
             "listed_days": 377,
             "insufficient_bars": 0,
-            "nonfinal_bars": 466,
+            "nonfinal_bars": 465,
             "stale_latest_bar": 89,
-            "low_liquidity": 1203,
+            "low_liquidity": 1204,
             "amount_evidence_incomplete": 0,
             "volume_evidence_incomplete": 40,
             "invalid_identity": 146,
@@ -57930,7 +57851,7 @@
           "preserved_independent_final_rows": [],
           "quote_identity_keys": [],
           "cached_snapshot_unverified_count": 0,
-          "acquired_at": "2026-12-09T15:35:18.304405+08:00",
+          "acquired_at": "2026-12-09T15:50:15.420151+08:00",
           "quote_fetch": {
             "complete": true,
             "requested": 5582,
@@ -57946,9 +57867,9 @@
             "quote_sources": {
               "sina": 5579
             },
-            "started_at": "2026-12-09T15:35:16.559387+08:00",
-            "as_of": "2026-12-09T15:35:16+08:00",
-            "fetched_at": "2026-12-09T15:35:16+08:00",
+            "started_at": "2026-12-09T15:50:14.009548+08:00",
+            "as_of": "2026-12-09T15:50:14+08:00",
+            "fetched_at": "2026-12-09T15:50:14+08:00",
             "attempts": [
               {
                 "source": "sina",
@@ -59178,7 +59099,7 @@
             "preserved_independent_final_rows": [],
             "quote_identity_keys": [],
             "cached_snapshot_unverified_count": 0,
-            "acquired_at": "2026-12-09T15:35:18.304405+08:00",
+            "acquired_at": "2026-12-09T15:50:15.420151+08:00",
             "quote_fetch": {
               "complete": true,
               "requested": 5582,
@@ -59194,9 +59115,9 @@
               "quote_sources": {
                 "sina": 5579
               },
-              "started_at": "2026-12-09T15:35:16.559387+08:00",
-              "as_of": "2026-12-09T15:35:16+08:00",
-              "fetched_at": "2026-12-09T15:35:16+08:00",
+              "started_at": "2026-12-09T15:50:14.009548+08:00",
+              "as_of": "2026-12-09T15:50:14+08:00",
+              "fetched_at": "2026-12-09T15:50:14+08:00",
               "attempts": [
                 {
                   "source": "sina",
@@ -60425,7 +60346,7 @@
             "preserved_independent_final_rows": [],
             "quote_identity_keys": [],
             "cached_snapshot_unverified_count": 0,
-            "acquired_at": "2026-12-09T15:35:18.304405+08:00",
+            "acquired_at": "2026-12-09T15:50:15.420151+08:00",
             "quote_fetch": {
               "complete": true,
               "requested": 5582,
@@ -60441,9 +60362,9 @@
               "quote_sources": {
                 "sina": 5579
               },
-              "started_at": "2026-12-09T15:35:16.559387+08:00",
-              "as_of": "2026-12-09T15:35:16+08:00",
-              "fetched_at": "2026-12-09T15:35:16+08:00",
+              "started_at": "2026-12-09T15:50:14.009548+08:00",
+              "as_of": "2026-12-09T15:50:14+08:00",
+              "fetched_at": "2026-12-09T15:50:14+08:00",
               "attempts": [
                 {
                   "source": "sina",
@@ -60763,7 +60684,7 @@
                 "reason": "minute_window_unverified",
                 "identity_key": "stock|SZ|002261",
                 "interval": "15m",
-                "as_of": "2026-12-09T15:35:18+08:00"
+                "as_of": "2026-12-09T15:50:15+08:00"
               },
               "price_basis_failure": "indeterminate_flat_day:2026-11-30",
               "attempt_evidence": [
@@ -61705,7 +61626,7 @@
         "preserved_independent_final_rows": [],
         "quote_identity_keys": [],
         "cached_snapshot_unverified_count": 0,
-        "acquired_at": "2026-12-09T15:35:18.304405+08:00",
+        "acquired_at": "2026-12-09T15:50:15.420151+08:00",
         "quote_fetch": {
           "complete": true,
           "requested": 5582,
@@ -61721,9 +61642,9 @@
           "quote_sources": {
             "sina": 5579
           },
-          "started_at": "2026-12-09T15:35:16.559387+08:00",
-          "as_of": "2026-12-09T15:35:16+08:00",
-          "fetched_at": "2026-12-09T15:35:16+08:00",
+          "started_at": "2026-12-09T15:50:14.009548+08:00",
+          "as_of": "2026-12-09T15:50:14+08:00",
+          "fetched_at": "2026-12-09T15:50:14+08:00",
           "attempts": [
             {
               "source": "sina",
@@ -64097,7 +64018,7 @@
       "startup_watchlist": 10
     },
     "candidate_funnel": {
-      "run_id": "20261209-4af2f84ab07c",
+      "run_id": "20261209-b62367c3c2e6",
       "report_date": "2026-12-09",
       "as_of": "2026-12-09",
       "candidate_count": 5936,
@@ -65027,8 +64948,8 @@
   },
   "data_quality": {
     "report_date": "2026-12-09",
-    "generated_at": "2026-12-09T15:35:18+08:00",
-    "as_of": "2026-12-09T15:35:18+08:00",
+    "generated_at": "2026-12-09T15:50:15+08:00",
+    "as_of": "2026-12-09T15:50:15+08:00",
     "bar_state": "closed",
     "is_trading_day": true,
     "is_official": true,
@@ -65106,9 +65027,21 @@
       "invalid_identity_count": 52,
       "discovered_valid_identity_count": 505,
       "discovered_invalid_identity_count": 52,
-      "repaired_count": 0,
-      "repaired": [],
-      "pending_count": 557,
+      "repaired_count": 1,
+      "repaired": [
+        {
+          "code": "603276",
+          "exchange": "SH",
+          "nonfinal_dates": [
+            "2026-08-06"
+          ],
+          "reasons": [
+            "eastmoney:repair_source_unavailable"
+          ],
+          "source": "tencent"
+        }
+      ],
+      "pending_count": 556,
       "pending": [
         {
           "code": "600050",
@@ -66125,104 +66058,11 @@
             "2026-08-06"
           ],
           "reasons": [
+            "repair_cooldown",
             "eastmoney:repair_source_unavailable",
             "tencent:repair_healthy_overlap_conflict"
           ],
-          "price_conflicts": [
-            {
-              "category": "unexplained",
-              "price_category": "unexplained",
-              "write_authorized": false,
-              "conflict_dates": [
-                "2026-08-07",
-                "2026-08-10",
-                "2026-08-11",
-                "2026-08-12",
-                "2026-08-13",
-                "2026-08-14",
-                "2026-08-17",
-                "2026-08-18",
-                "2026-08-19",
-                "2026-08-20",
-                "2026-08-21",
-                "2026-08-24",
-                "2026-08-25",
-                "2026-08-26",
-                "2026-08-27",
-                "2026-08-28",
-                "2026-08-31",
-                "2026-09-01",
-                "2026-09-02",
-                "2026-09-03",
-                "2026-09-04",
-                "2026-09-07",
-                "2026-09-08",
-                "2026-09-09",
-                "2026-09-10",
-                "2026-09-11",
-                "2026-09-14",
-                "2026-09-15",
-                "2026-09-16",
-                "2026-09-17",
-                "2026-09-18",
-                "2026-09-21",
-                "2026-09-22",
-                "2026-09-23",
-                "2026-09-24",
-                "2026-09-28",
-                "2026-09-29",
-                "2026-09-30",
-                "2026-10-08",
-                "2026-10-09",
-                "2026-10-12",
-                "2026-10-13",
-                "2026-10-14",
-                "2026-10-15",
-                "2026-10-16",
-                "2026-10-19",
-                "2026-10-20",
-                "2026-10-21",
-                "2026-10-22",
-                "2026-10-23",
-                "2026-10-26",
-                "2026-10-27",
-                "2026-10-28",
-                "2026-10-29",
-                "2026-10-30",
-                "2026-11-02",
-                "2026-11-03",
-                "2026-11-04",
-                "2026-11-05",
-                "2026-11-06",
-                "2026-11-09",
-                "2026-11-10",
-                "2026-11-11",
-                "2026-11-12",
-                "2026-11-13",
-                "2026-11-16",
-                "2026-11-17",
-                "2026-11-18",
-                "2026-11-19",
-                "2026-11-20",
-                "2026-11-23",
-                "2026-11-24",
-                "2026-11-25",
-                "2026-11-26",
-                "2026-11-27",
-                "2026-11-30",
-                "2026-12-01",
-                "2026-12-02",
-                "2026-12-03",
-                "2026-12-04",
-                "2026-12-07",
-                "2026-12-08",
-                "2026-12-09"
-              ],
-              "reasons": [],
-              "quantity_unverified": true,
-              "source": "tencent"
-            }
-          ]
+          "next_attempt_at": 1796823334.148706
         },
         {
           "code": "603150",
@@ -66231,119 +66071,11 @@
             "2026-08-06"
           ],
           "reasons": [
+            "repair_cooldown",
             "eastmoney:repair_source_unavailable",
             "tencent:repair_healthy_overlap_conflict"
           ],
-          "price_conflicts": [
-            {
-              "category": "unexplained",
-              "price_category": "unexplained",
-              "write_authorized": false,
-              "conflict_dates": [
-                "2026-06-16",
-                "2026-06-17",
-                "2026-06-18",
-                "2026-06-22",
-                "2026-06-23",
-                "2026-06-24",
-                "2026-06-25",
-                "2026-06-26",
-                "2026-06-29",
-                "2026-06-30",
-                "2026-07-01",
-                "2026-07-02",
-                "2026-07-03",
-                "2026-07-06",
-                "2026-07-07",
-                "2026-08-07",
-                "2026-08-10",
-                "2026-08-11",
-                "2026-08-12",
-                "2026-08-13",
-                "2026-08-14",
-                "2026-08-17",
-                "2026-08-18",
-                "2026-08-19",
-                "2026-08-20",
-                "2026-08-21",
-                "2026-08-24",
-                "2026-08-25",
-                "2026-08-26",
-                "2026-08-27",
-                "2026-08-28",
-                "2026-08-31",
-                "2026-09-01",
-                "2026-09-02",
-                "2026-09-03",
-                "2026-09-04",
-                "2026-09-07",
-                "2026-09-08",
-                "2026-09-09",
-                "2026-09-10",
-                "2026-09-11",
-                "2026-09-14",
-                "2026-09-15",
-                "2026-09-16",
-                "2026-09-17",
-                "2026-09-18",
-                "2026-09-21",
-                "2026-09-22",
-                "2026-09-23",
-                "2026-09-24",
-                "2026-09-28",
-                "2026-09-29",
-                "2026-09-30",
-                "2026-10-08",
-                "2026-10-09",
-                "2026-10-12",
-                "2026-10-13",
-                "2026-10-14",
-                "2026-10-15",
-                "2026-10-16",
-                "2026-10-19",
-                "2026-10-20",
-                "2026-10-21",
-                "2026-10-22",
-                "2026-10-23",
-                "2026-10-26",
-                "2026-10-27",
-                "2026-10-28",
-                "2026-10-29",
-                "2026-10-30",
-                "2026-11-02",
-                "2026-11-03",
-                "2026-11-04",
-                "2026-11-05",
-                "2026-11-06",
-                "2026-11-09",
-                "2026-11-10",
-                "2026-11-11",
-                "2026-11-12",
-                "2026-11-13",
-                "2026-11-16",
-                "2026-11-17",
-                "2026-11-18",
-                "2026-11-19",
-                "2026-11-20",
-                "2026-11-23",
-                "2026-11-24",
-                "2026-11-25",
-                "2026-11-26",
-                "2026-11-27",
-                "2026-11-30",
-                "2026-12-01",
-                "2026-12-02",
-                "2026-12-03",
-                "2026-12-04",
-                "2026-12-07",
-                "2026-12-08",
-                "2026-12-09"
-              ],
-              "reasons": [],
-              "quantity_unverified": true,
-              "source": "tencent"
-            }
-          ]
+          "next_attempt_at": 1796823334.414057
         },
         {
           "code": "603172",
@@ -66352,104 +66084,11 @@
             "2026-08-06"
           ],
           "reasons": [
+            "repair_cooldown",
             "eastmoney:repair_source_unavailable",
             "tencent:repair_healthy_overlap_conflict"
           ],
-          "price_conflicts": [
-            {
-              "category": "unexplained",
-              "price_category": "unexplained",
-              "write_authorized": false,
-              "conflict_dates": [
-                "2026-08-07",
-                "2026-08-10",
-                "2026-08-11",
-                "2026-08-12",
-                "2026-08-13",
-                "2026-08-14",
-                "2026-08-17",
-                "2026-08-18",
-                "2026-08-19",
-                "2026-08-20",
-                "2026-08-21",
-                "2026-08-24",
-                "2026-08-25",
-                "2026-08-26",
-                "2026-08-27",
-                "2026-08-28",
-                "2026-08-31",
-                "2026-09-01",
-                "2026-09-02",
-                "2026-09-03",
-                "2026-09-04",
-                "2026-09-07",
-                "2026-09-08",
-                "2026-09-09",
-                "2026-09-10",
-                "2026-09-11",
-                "2026-09-14",
-                "2026-09-15",
-                "2026-09-16",
-                "2026-09-17",
-                "2026-09-18",
-                "2026-09-21",
-                "2026-09-22",
-                "2026-09-23",
-                "2026-09-24",
-                "2026-09-28",
-                "2026-09-29",
-                "2026-09-30",
-                "2026-10-08",
-                "2026-10-09",
-                "2026-10-12",
-                "2026-10-13",
-                "2026-10-14",
-                "2026-10-15",
-                "2026-10-16",
-                "2026-10-19",
-                "2026-10-20",
-                "2026-10-21",
-                "2026-10-22",
-                "2026-10-23",
-                "2026-10-26",
-                "2026-10-27",
-                "2026-10-28",
-                "2026-10-29",
-                "2026-10-30",
-                "2026-11-02",
-                "2026-11-03",
-                "2026-11-04",
-                "2026-11-05",
-                "2026-11-06",
-                "2026-11-09",
-                "2026-11-10",
-                "2026-11-11",
-                "2026-11-12",
-                "2026-11-13",
-                "2026-11-16",
-                "2026-11-17",
-                "2026-11-18",
-                "2026-11-19",
-                "2026-11-20",
-                "2026-11-23",
-                "2026-11-24",
-                "2026-11-25",
-                "2026-11-26",
-                "2026-11-27",
-                "2026-11-30",
-                "2026-12-01",
-                "2026-12-02",
-                "2026-12-03",
-                "2026-12-04",
-                "2026-12-07",
-                "2026-12-08",
-                "2026-12-09"
-              ],
-              "reasons": [],
-              "quantity_unverified": true,
-              "source": "tencent"
-            }
-          ]
+          "next_attempt_at": 1796823334.675884
         },
         {
           "code": "603188",
@@ -66458,104 +66097,11 @@
             "2026-08-06"
           ],
           "reasons": [
+            "repair_cooldown",
             "eastmoney:repair_source_unavailable",
             "tencent:repair_healthy_overlap_conflict"
           ],
-          "price_conflicts": [
-            {
-              "category": "unexplained",
-              "price_category": "unexplained",
-              "write_authorized": false,
-              "conflict_dates": [
-                "2026-08-07",
-                "2026-08-10",
-                "2026-08-11",
-                "2026-08-12",
-                "2026-08-13",
-                "2026-08-14",
-                "2026-08-17",
-                "2026-08-18",
-                "2026-08-19",
-                "2026-08-20",
-                "2026-08-21",
-                "2026-08-24",
-                "2026-08-25",
-                "2026-08-26",
-                "2026-08-27",
-                "2026-08-28",
-                "2026-08-31",
-                "2026-09-01",
-                "2026-09-02",
-                "2026-09-03",
-                "2026-09-04",
-                "2026-09-07",
-                "2026-09-08",
-                "2026-09-09",
-                "2026-09-10",
-                "2026-09-11",
-                "2026-09-14",
-                "2026-09-15",
-                "2026-09-16",
-                "2026-09-17",
-                "2026-09-18",
-                "2026-09-21",
-                "2026-09-22",
-                "2026-09-23",
-                "2026-09-24",
-                "2026-09-28",
-                "2026-09-29",
-                "2026-09-30",
-                "2026-10-08",
-                "2026-10-09",
-                "2026-10-12",
-                "2026-10-13",
-                "2026-10-14",
-                "2026-10-15",
-                "2026-10-16",
-                "2026-10-19",
-                "2026-10-20",
-                "2026-10-21",
-                "2026-10-22",
-                "2026-10-23",
-                "2026-10-26",
-                "2026-10-27",
-                "2026-10-28",
-                "2026-10-29",
-                "2026-10-30",
-                "2026-11-02",
-                "2026-11-03",
-                "2026-11-04",
-                "2026-11-05",
-                "2026-11-06",
-                "2026-11-09",
-                "2026-11-10",
-                "2026-11-11",
-                "2026-11-12",
-                "2026-11-13",
-                "2026-11-16",
-                "2026-11-17",
-                "2026-11-18",
-                "2026-11-19",
-                "2026-11-20",
-                "2026-11-23",
-                "2026-11-24",
-                "2026-11-25",
-                "2026-11-26",
-                "2026-11-27",
-                "2026-11-30",
-                "2026-12-01",
-                "2026-12-02",
-                "2026-12-03",
-                "2026-12-04",
-                "2026-12-07",
-                "2026-12-08",
-                "2026-12-09"
-              ],
-              "reasons": [],
-              "quantity_unverified": true,
-              "source": "tencent"
-            }
-          ]
+          "next_attempt_at": 1796823334.980386
         },
         {
           "code": "603206",
@@ -66564,104 +66110,11 @@
             "2026-08-06"
           ],
           "reasons": [
+            "repair_cooldown",
             "eastmoney:repair_source_unavailable",
             "tencent:repair_healthy_overlap_conflict"
           ],
-          "price_conflicts": [
-            {
-              "category": "unexplained",
-              "price_category": "unexplained",
-              "write_authorized": false,
-              "conflict_dates": [
-                "2026-08-07",
-                "2026-08-10",
-                "2026-08-11",
-                "2026-08-12",
-                "2026-08-13",
-                "2026-08-14",
-                "2026-08-17",
-                "2026-08-18",
-                "2026-08-19",
-                "2026-08-20",
-                "2026-08-21",
-                "2026-08-24",
-                "2026-08-25",
-                "2026-08-26",
-                "2026-08-27",
-                "2026-08-28",
-                "2026-08-31",
-                "2026-09-01",
-                "2026-09-02",
-                "2026-09-03",
-                "2026-09-04",
-                "2026-09-07",
-                "2026-09-08",
-                "2026-09-09",
-                "2026-09-10",
-                "2026-09-11",
-                "2026-09-14",
-                "2026-09-15",
-                "2026-09-16",
-                "2026-09-17",
-                "2026-09-18",
-                "2026-09-21",
-                "2026-09-22",
-                "2026-09-23",
-                "2026-09-24",
-                "2026-09-28",
-                "2026-09-29",
-                "2026-09-30",
-                "2026-10-08",
-                "2026-10-09",
-                "2026-10-12",
-                "2026-10-13",
-                "2026-10-14",
-                "2026-10-15",
-                "2026-10-16",
-                "2026-10-19",
-                "2026-10-20",
-                "2026-10-21",
-                "2026-10-22",
-                "2026-10-23",
-                "2026-10-26",
-                "2026-10-27",
-                "2026-10-28",
-                "2026-10-29",
-                "2026-10-30",
-                "2026-11-02",
-                "2026-11-03",
-                "2026-11-04",
-                "2026-11-05",
-                "2026-11-06",
-                "2026-11-09",
-                "2026-11-10",
-                "2026-11-11",
-                "2026-11-12",
-                "2026-11-13",
-                "2026-11-16",
-                "2026-11-17",
-                "2026-11-18",
-                "2026-11-19",
-                "2026-11-20",
-                "2026-11-23",
-                "2026-11-24",
-                "2026-11-25",
-                "2026-11-26",
-                "2026-11-27",
-                "2026-11-30",
-                "2026-12-01",
-                "2026-12-02",
-                "2026-12-03",
-                "2026-12-04",
-                "2026-12-07",
-                "2026-12-08",
-                "2026-12-09"
-              ],
-              "reasons": [],
-              "quantity_unverified": true,
-              "source": "tencent"
-            }
-          ]
+          "next_attempt_at": 1796823335.235146
         },
         {
           "code": "603213",
@@ -66680,6 +66133,120 @@
             "2026-08-06"
           ],
           "reasons": [
+            "repair_cooldown",
+            "eastmoney:repair_source_unavailable",
+            "tencent:repair_healthy_overlap_conflict"
+          ],
+          "next_attempt_at": 1796823335.521374
+        },
+        {
+          "code": "603220",
+          "exchange": "SH",
+          "nonfinal_dates": [
+            "2026-08-06"
+          ],
+          "reasons": [
+            "repair_cooldown",
+            "eastmoney:repair_source_unavailable",
+            "tencent:repair_healthy_overlap_conflict"
+          ],
+          "next_attempt_at": 1796823335.7975109
+        },
+        {
+          "code": "603225",
+          "exchange": "SH",
+          "nonfinal_dates": [
+            "2026-08-06"
+          ],
+          "reasons": [
+            "repair_cooldown",
+            "eastmoney:repair_source_unavailable",
+            "tencent:repair_healthy_overlap_conflict"
+          ],
+          "next_attempt_at": 1796823336.0708292
+        },
+        {
+          "code": "603227",
+          "exchange": "SH",
+          "nonfinal_dates": [
+            "2026-08-06"
+          ],
+          "reasons": [
+            "eastmoney:repair_source_unavailable",
+            "tencent:repair_healthy_overlap_conflict"
+          ],
+          "price_conflicts": [
+            {
+              "category": "unexplained",
+              "price_category": "unexplained",
+              "write_authorized": false,
+              "conflict_dates": [
+                "2026-08-07",
+                "2026-08-10",
+                "2026-08-11",
+                "2026-08-12",
+                "2026-08-13",
+                "2026-08-14",
+                "2026-08-17",
+                "2026-08-18",
+                "2026-08-19",
+                "2026-08-20",
+                "2026-08-21",
+                "2026-08-24",
+                "2026-08-25",
+                "2026-08-26",
+                "2026-08-27",
+                "2026-08-28",
+                "2026-08-31",
+                "2026-09-01",
+                "2026-09-02",
+                "2026-09-03",
+                "2026-09-04",
+                "2026-09-07",
+                "2026-09-08",
+                "2026-09-09",
+                "2026-09-10",
+                "2026-09-11",
+                "2026-09-14",
+                "2026-09-15",
+                "2026-09-16",
+                "2026-09-17",
+                "2026-09-18",
+                "2026-09-21",
+                "2026-09-22",
+                "2026-09-23",
+                "2026-09-24",
+                "2026-09-28",
+                "2026-09-29",
+                "2026-09-30",
+                "2026-10-08",
+                "2026-10-09",
+                "2026-10-12",
+                "2026-10-13",
+                "2026-10-14",
+                "2026-10-15",
+                "2026-10-16",
+                "2026-10-19",
+                "2026-10-20",
+                "2026-10-21",
+                "2026-10-22",
+                "2026-10-23",
+                "2026-10-26",
+                "2026-10-27"
+              ],
+              "reasons": [],
+              "quantity_unverified": true,
+              "source": "tencent"
+            }
+          ]
+        },
+        {
+          "code": "603235",
+          "exchange": "SH",
+          "nonfinal_dates": [
+            "2026-08-06"
+          ],
+          "reasons": [
             "eastmoney:repair_source_unavailable",
             "tencent:repair_healthy_overlap_conflict"
           ],
@@ -66790,7 +66357,7 @@
           ]
         },
         {
-          "code": "603220",
+          "code": "603236",
           "exchange": "SH",
           "nonfinal_dates": [
             "2026-08-06"
@@ -66828,6 +66395,19 @@
                 "2026-07-15",
                 "2026-07-16",
                 "2026-07-17",
+                "2026-07-20",
+                "2026-07-21",
+                "2026-07-22",
+                "2026-07-23",
+                "2026-07-24",
+                "2026-07-27",
+                "2026-07-28",
+                "2026-07-29",
+                "2026-07-30",
+                "2026-07-31",
+                "2026-08-03",
+                "2026-08-04",
+                "2026-08-05",
                 "2026-08-07",
                 "2026-08-10",
                 "2026-08-11",
@@ -66919,7 +66499,124 @@
           ]
         },
         {
-          "code": "603225",
+          "code": "603255",
+          "exchange": "SH",
+          "nonfinal_dates": [
+            "2026-08-06"
+          ],
+          "reasons": [
+            "eastmoney:repair_source_unavailable",
+            "tencent:repair_healthy_overlap_conflict"
+          ],
+          "price_conflicts": [
+            {
+              "category": "unexplained",
+              "price_category": "unexplained",
+              "write_authorized": false,
+              "conflict_dates": [
+                "2026-06-16",
+                "2026-06-17",
+                "2026-06-18",
+                "2026-06-22",
+                "2026-06-23",
+                "2026-06-24",
+                "2026-06-25",
+                "2026-06-26",
+                "2026-06-29",
+                "2026-06-30",
+                "2026-07-01",
+                "2026-08-07",
+                "2026-08-10",
+                "2026-08-11",
+                "2026-08-12",
+                "2026-08-13",
+                "2026-08-14",
+                "2026-08-17",
+                "2026-08-18",
+                "2026-08-19",
+                "2026-08-20",
+                "2026-08-21",
+                "2026-08-24",
+                "2026-08-25",
+                "2026-08-26",
+                "2026-08-27",
+                "2026-08-28",
+                "2026-08-31",
+                "2026-09-01",
+                "2026-09-02",
+                "2026-09-03",
+                "2026-09-04",
+                "2026-09-07",
+                "2026-09-08",
+                "2026-09-09",
+                "2026-09-10",
+                "2026-09-11",
+                "2026-09-14",
+                "2026-09-15",
+                "2026-09-16",
+                "2026-09-17",
+                "2026-09-18",
+                "2026-09-21",
+                "2026-09-22",
+                "2026-09-23",
+                "2026-09-24",
+                "2026-09-28",
+                "2026-09-29",
+                "2026-09-30",
+                "2026-10-08",
+                "2026-10-09",
+                "2026-10-12",
+                "2026-10-13",
+                "2026-10-14",
+                "2026-10-15",
+                "2026-10-16",
+                "2026-10-19",
+                "2026-10-20",
+                "2026-10-21",
+                "2026-10-22",
+                "2026-10-23",
+                "2026-10-26",
+                "2026-10-27",
+                "2026-10-28",
+                "2026-10-29",
+                "2026-10-30",
+                "2026-11-02",
+                "2026-11-03",
+                "2026-11-04",
+                "2026-11-05",
+                "2026-11-06",
+                "2026-11-09",
+                "2026-11-10",
+                "2026-11-11",
+                "2026-11-12",
+                "2026-11-13",
+                "2026-11-16",
+                "2026-11-17",
+                "2026-11-18",
+                "2026-11-19",
+                "2026-11-20",
+                "2026-11-23",
+                "2026-11-24",
+                "2026-11-25",
+                "2026-11-26",
+                "2026-11-27",
+                "2026-11-30",
+                "2026-12-01",
+                "2026-12-02",
+                "2026-12-03",
+                "2026-12-04",
+                "2026-12-07",
+                "2026-12-08",
+                "2026-12-09"
+              ],
+              "reasons": [],
+              "quantity_unverified": true,
+              "source": "tencent"
+            }
+          ]
+        },
+        {
+          "code": "603260",
           "exchange": "SH",
           "nonfinal_dates": [
             "2026-08-06"
@@ -67025,73 +66722,121 @@
           ]
         },
         {
-          "code": "603227",
-          "exchange": "SH",
-          "nonfinal_dates": [
-            "2026-08-06"
-          ],
-          "reasons": [
-            "repair_budget_exhausted"
-          ]
-        },
-        {
-          "code": "603235",
-          "exchange": "SH",
-          "nonfinal_dates": [
-            "2026-08-06"
-          ],
-          "reasons": [
-            "repair_budget_exhausted"
-          ]
-        },
-        {
-          "code": "603236",
-          "exchange": "SH",
-          "nonfinal_dates": [
-            "2026-08-06"
-          ],
-          "reasons": [
-            "repair_budget_exhausted"
-          ]
-        },
-        {
-          "code": "603255",
-          "exchange": "SH",
-          "nonfinal_dates": [
-            "2026-08-06"
-          ],
-          "reasons": [
-            "repair_budget_exhausted"
-          ]
-        },
-        {
-          "code": "603260",
-          "exchange": "SH",
-          "nonfinal_dates": [
-            "2026-08-06"
-          ],
-          "reasons": [
-            "repair_budget_exhausted"
-          ]
-        },
-        {
-          "code": "603276",
-          "exchange": "SH",
-          "nonfinal_dates": [
-            "2026-08-06"
-          ],
-          "reasons": [
-            "repair_budget_exhausted"
-          ]
-        },
-        {
           "code": "603281",
           "exchange": "SH",
           "nonfinal_dates": [
             "2026-08-06"
           ],
           "reasons": [
-            "repair_budget_exhausted"
+            "eastmoney:repair_source_unavailable",
+            "tencent:repair_healthy_overlap_conflict"
+          ],
+          "price_conflicts": [
+            {
+              "category": "unexplained",
+              "price_category": "unexplained",
+              "write_authorized": false,
+              "conflict_dates": [
+                "2026-06-16",
+                "2026-06-17",
+                "2026-06-18",
+                "2026-06-22",
+                "2026-06-23",
+                "2026-06-24",
+                "2026-06-25",
+                "2026-06-26",
+                "2026-06-29",
+                "2026-06-30",
+                "2026-07-01",
+                "2026-07-02",
+                "2026-08-07",
+                "2026-08-10",
+                "2026-08-11",
+                "2026-08-12",
+                "2026-08-13",
+                "2026-08-14",
+                "2026-08-17",
+                "2026-08-18",
+                "2026-08-19",
+                "2026-08-20",
+                "2026-08-21",
+                "2026-08-24",
+                "2026-08-25",
+                "2026-08-26",
+                "2026-08-27",
+                "2026-08-28",
+                "2026-08-31",
+                "2026-09-01",
+                "2026-09-02",
+                "2026-09-03",
+                "2026-09-04",
+                "2026-09-07",
+                "2026-09-08",
+                "2026-09-09",
+                "2026-09-10",
+                "2026-09-11",
+                "2026-09-14",
+                "2026-09-15",
+                "2026-09-16",
+                "2026-09-17",
+                "2026-09-18",
+                "2026-09-21",
+                "2026-09-22",
+                "2026-09-23",
+                "2026-09-24",
+                "2026-09-28",
+                "2026-09-29",
+                "2026-09-30",
+                "2026-10-08",
+                "2026-10-09",
+                "2026-10-12",
+                "2026-10-13",
+                "2026-10-14",
+                "2026-10-15",
+                "2026-10-16",
+                "2026-10-19",
+                "2026-10-20",
+                "2026-10-21",
+                "2026-10-22",
+                "2026-10-23",
+                "2026-10-26",
+                "2026-10-27",
+                "2026-10-28",
+                "2026-10-29",
+                "2026-10-30",
+                "2026-11-02",
+                "2026-11-03",
+                "2026-11-04",
+                "2026-11-05",
+                "2026-11-06",
+                "2026-11-09",
+                "2026-11-10",
+                "2026-11-11",
+                "2026-11-12",
+                "2026-11-13",
+                "2026-11-16",
+                "2026-11-17",
+                "2026-11-18",
+                "2026-11-19",
+                "2026-11-20",
+                "2026-11-23",
+                "2026-11-24",
+                "2026-11-25",
+                "2026-11-26",
+                "2026-11-27",
+                "2026-11-30",
+                "2026-12-01",
+                "2026-12-02",
+                "2026-12-03",
+                "2026-12-04",
+                "2026-12-07",
+                "2026-12-08",
+                "2026-12-09"
+              ],
+              "reasons": [],
+              "quantity_unverified": true,
+              "source": "tencent"
+            }
           ]
         },
         {
@@ -67101,7 +66846,103 @@
             "2026-08-06"
           ],
           "reasons": [
-            "repair_budget_exhausted"
+            "eastmoney:repair_source_unavailable",
+            "tencent:repair_healthy_overlap_conflict"
+          ],
+          "price_conflicts": [
+            {
+              "category": "unexplained",
+              "price_category": "unexplained",
+              "write_authorized": false,
+              "conflict_dates": [
+                "2026-08-07",
+                "2026-08-10",
+                "2026-08-11",
+                "2026-08-12",
+                "2026-08-13",
+                "2026-08-14",
+                "2026-08-17",
+                "2026-08-18",
+                "2026-08-19",
+                "2026-08-20",
+                "2026-08-21",
+                "2026-08-24",
+                "2026-08-25",
+                "2026-08-26",
+                "2026-08-27",
+                "2026-08-28",
+                "2026-08-31",
+                "2026-09-01",
+                "2026-09-02",
+                "2026-09-03",
+                "2026-09-04",
+                "2026-09-07",
+                "2026-09-08",
+                "2026-09-09",
+                "2026-09-10",
+                "2026-09-11",
+                "2026-09-14",
+                "2026-09-15",
+                "2026-09-16",
+                "2026-09-17",
+                "2026-09-18",
+                "2026-09-21",
+                "2026-09-22",
+                "2026-09-23",
+                "2026-09-24",
+                "2026-09-28",
+                "2026-09-29",
+                "2026-09-30",
+                "2026-10-08",
+                "2026-10-09",
+                "2026-10-12",
+                "2026-10-13",
+                "2026-10-14",
+                "2026-10-15",
+                "2026-10-16",
+                "2026-10-19",
+                "2026-10-20",
+                "2026-10-21",
+                "2026-10-22",
+                "2026-10-23",
+                "2026-10-26",
+                "2026-10-27",
+                "2026-10-28",
+                "2026-10-29",
+                "2026-10-30",
+                "2026-11-02",
+                "2026-11-03",
+                "2026-11-04",
+                "2026-11-05",
+                "2026-11-06",
+                "2026-11-09",
+                "2026-11-10",
+                "2026-11-11",
+                "2026-11-12",
+                "2026-11-13",
+                "2026-11-16",
+                "2026-11-17",
+                "2026-11-18",
+                "2026-11-19",
+                "2026-11-20",
+                "2026-11-23",
+                "2026-11-24",
+                "2026-11-25",
+                "2026-11-26",
+                "2026-11-27",
+                "2026-11-30",
+                "2026-12-01",
+                "2026-12-02",
+                "2026-12-03",
+                "2026-12-04",
+                "2026-12-07",
+                "2026-12-08",
+                "2026-12-09"
+              ],
+              "reasons": [],
+              "quantity_unverified": true,
+              "source": "tencent"
+            }
           ]
         },
         {
@@ -71561,21 +71402,22 @@
           ]
         }
       ],
-      "known_pending_count": 557,
+      "known_pending_count": 556,
       "queue_error": "",
-      "cooldown_count": 16,
+      "cooldown_count": 24,
       "unknown_attempt_count": 0,
       "stock_attempts": 8,
       "http_requests": 16,
       "phase_seconds": {
-        "discovery": 3.268288625000002,
-        "queue": 0.4122362500000136,
-        "read": 0.049637209999996657,
-        "request": 1.7308943740000018,
-        "validation": 0.07397308400000213,
-        "recheck": 0.003073125000000232
+        "discovery": 3.196548625000002,
+        "queue": 0.3772402509999928,
+        "read": 0.04718329199999971,
+        "request": 1.5242734160000104,
+        "validation": 0.064464375999993,
+        "write": 0.02369524999999939,
+        "recheck": 0.004194124999997939
       },
-      "elapsed_seconds": 5.55504925
+      "elapsed_seconds": 5.254702374999999
     },
     "missing_30min_count": 0,
     "stock_pool_incomplete": true,
@@ -73756,7 +73598,7 @@
       "板块成分身份已取齐，1只A股同日报价不可用；板块叠加检索关闭",
       "行业元数据覆盖不完整（缺失19只）"
     ],
-    "run_started_at": "2026-12-09T15:35:15+08:00",
+    "run_started_at": "2026-12-09T15:50:12+08:00",
     "personal_watchlist_config": {
       "status": "remote_live",
       "source": "worker",
@@ -73985,7 +73827,7 @@
       "preserved_independent_final_rows": [],
       "quote_identity_keys": [],
       "cached_snapshot_unverified_count": 0,
-      "acquired_at": "2026-12-09T15:35:18.304405+08:00",
+      "acquired_at": "2026-12-09T15:50:15.420151+08:00",
       "quote_fetch": {
         "complete": true,
         "requested": 5582,
@@ -74001,9 +73843,9 @@
         "quote_sources": {
           "sina": 5579
         },
-        "started_at": "2026-12-09T15:35:16.559387+08:00",
-        "as_of": "2026-12-09T15:35:16+08:00",
-        "fetched_at": "2026-12-09T15:35:16+08:00",
+        "started_at": "2026-12-09T15:50:14.009548+08:00",
+        "as_of": "2026-12-09T15:50:14+08:00",
+        "fetched_at": "2026-12-09T15:50:14+08:00",
         "attempts": [
           {
             "source": "sina",
@@ -74065,9 +73907,9 @@
           "st_or_delisting": 457,
           "listed_days": 377,
           "insufficient_bars": 0,
-          "nonfinal_bars": 466,
+          "nonfinal_bars": 465,
           "stale_latest_bar": 89,
-          "low_liquidity": 1203,
+          "low_liquidity": 1204,
           "amount_evidence_incomplete": 0,
           "volume_evidence_incomplete": 40,
           "invalid_identity": 146,
@@ -74363,7 +74205,7 @@
         "preserved_independent_final_rows": [],
         "quote_identity_keys": [],
         "cached_snapshot_unverified_count": 0,
-        "acquired_at": "2026-12-09T15:35:18.304405+08:00",
+        "acquired_at": "2026-12-09T15:50:15.420151+08:00",
         "quote_fetch": {
           "complete": true,
           "requested": 5582,
@@ -74379,9 +74221,9 @@
           "quote_sources": {
             "sina": 5579
           },
-          "started_at": "2026-12-09T15:35:16.559387+08:00",
-          "as_of": "2026-12-09T15:35:16+08:00",
-          "fetched_at": "2026-12-09T15:35:16+08:00",
+          "started_at": "2026-12-09T15:50:14.009548+08:00",
+          "as_of": "2026-12-09T15:50:14+08:00",
+          "fetched_at": "2026-12-09T15:50:14+08:00",
           "attempts": [
             {
               "source": "sina",
@@ -75611,7 +75453,7 @@
           "preserved_independent_final_rows": [],
           "quote_identity_keys": [],
           "cached_snapshot_unverified_count": 0,
-          "acquired_at": "2026-12-09T15:35:18.304405+08:00",
+          "acquired_at": "2026-12-09T15:50:15.420151+08:00",
           "quote_fetch": {
             "complete": true,
             "requested": 5582,
@@ -75627,9 +75469,9 @@
             "quote_sources": {
               "sina": 5579
             },
-            "started_at": "2026-12-09T15:35:16.559387+08:00",
-            "as_of": "2026-12-09T15:35:16+08:00",
-            "fetched_at": "2026-12-09T15:35:16+08:00",
+            "started_at": "2026-12-09T15:50:14.009548+08:00",
+            "as_of": "2026-12-09T15:50:14+08:00",
+            "fetched_at": "2026-12-09T15:50:14+08:00",
             "attempts": [
               {
                 "source": "sina",
@@ -76858,7 +76700,7 @@
           "preserved_independent_final_rows": [],
           "quote_identity_keys": [],
           "cached_snapshot_unverified_count": 0,
-          "acquired_at": "2026-12-09T15:35:18.304405+08:00",
+          "acquired_at": "2026-12-09T15:50:15.420151+08:00",
           "quote_fetch": {
             "complete": true,
             "requested": 5582,
@@ -76874,9 +76716,9 @@
             "quote_sources": {
               "sina": 5579
             },
-            "started_at": "2026-12-09T15:35:16.559387+08:00",
-            "as_of": "2026-12-09T15:35:16+08:00",
-            "fetched_at": "2026-12-09T15:35:16+08:00",
+            "started_at": "2026-12-09T15:50:14.009548+08:00",
+            "as_of": "2026-12-09T15:50:14+08:00",
+            "fetched_at": "2026-12-09T15:50:14+08:00",
             "attempts": [
               {
                 "source": "sina",
@@ -77196,7 +77038,7 @@
               "reason": "minute_window_unverified",
               "identity_key": "stock|SZ|002261",
               "interval": "15m",
-              "as_of": "2026-12-09T15:35:18+08:00"
+              "as_of": "2026-12-09T15:50:15+08:00"
             },
             "price_basis_failure": "indeterminate_flat_day:2026-11-30",
             "attempt_evidence": [
@@ -78138,7 +77980,7 @@
       "preserved_independent_final_rows": [],
       "quote_identity_keys": [],
       "cached_snapshot_unverified_count": 0,
-      "acquired_at": "2026-12-09T15:35:18.304405+08:00",
+      "acquired_at": "2026-12-09T15:50:15.420151+08:00",
       "quote_fetch": {
         "complete": true,
         "requested": 5582,
@@ -78154,9 +77996,9 @@
         "quote_sources": {
           "sina": 5579
         },
-        "started_at": "2026-12-09T15:35:16.559387+08:00",
-        "as_of": "2026-12-09T15:35:16+08:00",
-        "fetched_at": "2026-12-09T15:35:16+08:00",
+        "started_at": "2026-12-09T15:50:14.009548+08:00",
+        "as_of": "2026-12-09T15:50:14+08:00",
+        "fetched_at": "2026-12-09T15:50:14+08:00",
         "attempts": [
           {
             "source": "sina",
@@ -205263,7 +205105,7 @@
             "status": "verified",
             "identity_key": "stock|SZ|000839",
             "interval": "15m",
-            "as_of": "2026-12-09T15:35:18+08:00",
+            "as_of": "2026-12-09T15:50:15+08:00",
             "window_start": "2026-11-20 10:45:00",
             "window_end": "2026-12-09 15:00:00",
             "input_adjustment": "unverified",
@@ -205680,7 +205522,7 @@
                 "receipt_as_of": "2026-12-09T15:05:47+08:00"
               }
             },
-            "sha256": "3149f966d16334ef4033ac42e1365dc0ddb35a4cd8b7c4f887d94442e1ad6622"
+            "sha256": "05fbc31d5ec27212089f92e2364a5871ba0cab807120462641eabbcfd5d41abe"
           },
           "latest_cache_date": "2026-12-09",
           "cache_stale": false,
@@ -207279,7 +207121,7 @@
             "status": "verified",
             "identity_key": "stock|SH|688396",
             "interval": "15m",
-            "as_of": "2026-12-09T15:35:18+08:00",
+            "as_of": "2026-12-09T15:50:15+08:00",
             "window_start": "2026-11-20 10:45:00",
             "window_end": "2026-12-09 15:00:00",
             "input_adjustment": "unverified",
@@ -207696,7 +207538,7 @@
                 "receipt_as_of": "2026-12-09T15:05:47+08:00"
               }
             },
-            "sha256": "c9ab70cf362fd98b665f5e69c6fa890fa15eeff87c7b6b168b9323001d045d9a"
+            "sha256": "659310afd0987687959dad1b4314b6e610f92f634bf0283bbb7c6f0a34d6a50d"
           },
           "latest_cache_date": "2026-12-09",
           "cache_stale": false,
@@ -209299,7 +209141,7 @@
             "status": "verified",
             "identity_key": "stock|SH|600406",
             "interval": "15m",
-            "as_of": "2026-12-09T15:35:18+08:00",
+            "as_of": "2026-12-09T15:50:15+08:00",
             "window_start": "2026-11-20 10:45:00",
             "window_end": "2026-12-09 15:00:00",
             "input_adjustment": "unverified",
@@ -209716,7 +209558,7 @@
                 "receipt_as_of": "2026-12-09T15:05:47+08:00"
               }
             },
-            "sha256": "879f0faba62e5f572c018cbafbc666b0e4be1a41a11ddf0544a3b80f3fc196c7"
+            "sha256": "b97a87c29a89bb316615356f313133b3154aa19e3620b83b2aa4df37fa83b623"
           },
           "latest_cache_date": "2026-12-09",
           "cache_stale": false,
@@ -211314,7 +211156,7 @@
             "status": "verified",
             "identity_key": "stock|SH|600460",
             "interval": "15m",
-            "as_of": "2026-12-09T15:35:18+08:00",
+            "as_of": "2026-12-09T15:50:15+08:00",
             "window_start": "2026-11-20 10:45:00",
             "window_end": "2026-12-09 15:00:00",
             "input_adjustment": "unverified",
@@ -211731,7 +211573,7 @@
                 "receipt_as_of": "2026-12-09T15:05:47+08:00"
               }
             },
-            "sha256": "b94af19efe30fa31d45de180e613f6234125fd6e522cfb21259b7628fbd23dc0"
+            "sha256": "75dcb64713f476ba8bf73446e71c8e8ed23e484d4399a94afc52e597b7ce5e71"
           },
           "latest_cache_date": "2026-12-09",
           "cache_stale": false,
@@ -213329,7 +213171,7 @@
             "status": "verified",
             "identity_key": "stock|SH|688120",
             "interval": "15m",
-            "as_of": "2026-12-09T15:35:18+08:00",
+            "as_of": "2026-12-09T15:50:15+08:00",
             "window_start": "2026-11-20 10:45:00",
             "window_end": "2026-12-09 15:00:00",
             "input_adjustment": "unverified",
@@ -213746,7 +213588,7 @@
                 "receipt_as_of": "2026-12-09T15:05:47+08:00"
               }
             },
-            "sha256": "bfdcc322e52acd4bf123cdbc2fa0375a7aa28477ff7d3d303e2565bdbaccad16"
+            "sha256": "fed4301275dc91d88892178676076a901f097a3c415409516670ba69c2f44267"
           },
           "latest_cache_date": "2026-12-09",
           "cache_stale": false,
@@ -215349,7 +215191,7 @@
             "status": "verified",
             "identity_key": "stock|SH|688347",
             "interval": "15m",
-            "as_of": "2026-12-09T15:35:18+08:00",
+            "as_of": "2026-12-09T15:50:15+08:00",
             "window_start": "2026-11-20 10:45:00",
             "window_end": "2026-12-09 15:00:00",
             "input_adjustment": "unverified",
@@ -215766,7 +215608,7 @@
                 "receipt_as_of": "2026-12-09T15:05:47+08:00"
               }
             },
-            "sha256": "d00b4650a1907f432977e29b2a42172a9c90f540a7836f5841fa2666a8c6cdc7"
+            "sha256": "1cc3e2cb932cc6c49b0484e9983b82fb925c0000eb0282415d58d422570b60bd"
           },
           "latest_cache_date": "2026-12-09",
           "cache_stale": false,
@@ -217369,7 +217211,7 @@
             "status": "verified",
             "identity_key": "stock|SH|688981",
             "interval": "15m",
-            "as_of": "2026-12-09T15:35:18+08:00",
+            "as_of": "2026-12-09T15:50:15+08:00",
             "window_start": "2026-11-20 10:45:00",
             "window_end": "2026-12-09 15:00:00",
             "input_adjustment": "unverified",
@@ -217786,7 +217628,7 @@
                 "receipt_as_of": "2026-12-09T15:05:47+08:00"
               }
             },
-            "sha256": "3863d0d1d28c9ee4e668de14f691e7bea3deb6743a1219f6c85247b85a037478"
+            "sha256": "8616c38f699d02ee000b808bb7e19d32cfb3f085611bd63169c9cd016f866759"
           },
           "latest_cache_date": "2026-12-09",
           "cache_stale": false,
@@ -219389,7 +219231,7 @@
             "status": "verified",
             "identity_key": "stock|SH|688037",
             "interval": "15m",
-            "as_of": "2026-12-09T15:35:18+08:00",
+            "as_of": "2026-12-09T15:50:15+08:00",
             "window_start": "2026-11-20 10:45:00",
             "window_end": "2026-12-09 15:00:00",
             "input_adjustment": "unverified",
@@ -219806,7 +219648,7 @@
                 "receipt_as_of": "2026-12-09T15:05:47+08:00"
               }
             },
-            "sha256": "045b3859c7b84aa6dd1f2c159aa77e697999868a6ab3d114f433eaf208e51d05"
+            "sha256": "863853f47f518eca9d3485c3e3c4c8af00f20b223758747a97bc30fcb5b4e274"
           },
           "latest_cache_date": "2026-12-09",
           "cache_stale": false,
@@ -221410,7 +221252,7 @@
             "status": "verified",
             "identity_key": "stock|SZ|300666",
             "interval": "15m",
-            "as_of": "2026-12-09T15:35:18+08:00",
+            "as_of": "2026-12-09T15:50:15+08:00",
             "window_start": "2026-11-20 10:45:00",
             "window_end": "2026-12-09 15:00:00",
             "input_adjustment": "unverified",
@@ -221827,7 +221669,7 @@
                 "receipt_as_of": "2026-12-09T15:05:47+08:00"
               }
             },
-            "sha256": "f91ca602c54f824361b7122ef953ea87e455da030332b8becf82e452ff2f3fbb"
+            "sha256": "8d92f0b67fc71db8f24ccbf58c8fce062db10f405c680c1c943592917401d150"
           },
           "latest_cache_date": "2026-12-09",
           "cache_stale": false,
@@ -223429,7 +223271,7 @@
             "status": "verified",
             "identity_key": "stock|SH|601360",
             "interval": "15m",
-            "as_of": "2026-12-09T15:35:18+08:00",
+            "as_of": "2026-12-09T15:50:15+08:00",
             "window_start": "2026-11-20 10:45:00",
             "window_end": "2026-12-09 15:00:00",
             "input_adjustment": "unverified",
@@ -223846,7 +223688,7 @@
                 "receipt_as_of": "2026-12-09T15:05:47+08:00"
               }
             },
-            "sha256": "edfb532d3f3fa763ec224dc1567c28d5d16416513d9fe307e7fe8144e5f8c717"
+            "sha256": "04a80f64e7dfb71561aa4b420e07e127eb6b10cbafc9b5e07693a0644cb3f027"
           },
           "latest_cache_date": "2026-12-09",
           "cache_stale": false,
@@ -225444,7 +225286,7 @@
             "status": "verified",
             "identity_key": "stock|SH|688525",
             "interval": "15m",
-            "as_of": "2026-12-09T15:35:18+08:00",
+            "as_of": "2026-12-09T15:50:15+08:00",
             "window_start": "2026-11-20 10:45:00",
             "window_end": "2026-12-09 15:00:00",
             "input_adjustment": "unverified",
@@ -225861,7 +225703,7 @@
                 "receipt_as_of": "2026-12-09T15:05:47+08:00"
               }
             },
-            "sha256": "98e1100f22e20459e3c4198304ee4f94ff527c98020dc1ea1e5a4779960a7083"
+            "sha256": "e96e6ec9903809106395d9b68faf706bb211d9cdc8a2e03fc8666959e377b5d8"
           },
           "latest_cache_date": "2026-12-09",
           "cache_stale": false,
@@ -227464,7 +227306,7 @@
             "status": "verified",
             "identity_key": "stock|SH|688172",
             "interval": "15m",
-            "as_of": "2026-12-09T15:35:18+08:00",
+            "as_of": "2026-12-09T15:50:15+08:00",
             "window_start": "2026-11-20 10:45:00",
             "window_end": "2026-12-09 15:00:00",
             "input_adjustment": "unverified",
@@ -227881,7 +227723,7 @@
                 "receipt_as_of": "2026-12-09T15:05:47+08:00"
               }
             },
-            "sha256": "4d33fa1949d1f8fad85140a29502ae05ffb23f30e515262cb2b4dafd231de6eb"
+            "sha256": "18889b87368f41ef83608622c8ed224e3ef4f31d1f9cc2633eb553368fa96702"
           },
           "latest_cache_date": "2026-12-09",
           "cache_stale": false,
@@ -229486,7 +229328,7 @@
             "status": "verified",
             "identity_key": "stock|SZ|300077",
             "interval": "15m",
-            "as_of": "2026-12-09T15:35:18+08:00",
+            "as_of": "2026-12-09T15:50:15+08:00",
             "window_start": "2026-11-20 10:45:00",
             "window_end": "2026-12-09 15:00:00",
             "input_adjustment": "unverified",
@@ -229903,7 +229745,7 @@
                 "receipt_as_of": "2026-12-09T15:05:47+08:00"
               }
             },
-            "sha256": "768bdc2dc24df2888cf57b42e56a7b2c5f4b8875b9b17f0e9941fbad8b3526ad"
+            "sha256": "2b19e34c65e20701ff4f8eed6e393d883797e627a5ca6a1534fea79e61d32602"
           },
           "latest_cache_date": "2026-12-09",
           "cache_stale": false,
@@ -231508,7 +231350,7 @@
             "status": "verified",
             "identity_key": "stock|SH|688361",
             "interval": "15m",
-            "as_of": "2026-12-09T15:35:18+08:00",
+            "as_of": "2026-12-09T15:50:15+08:00",
             "window_start": "2026-11-20 10:45:00",
             "window_end": "2026-12-09 15:00:00",
             "input_adjustment": "unverified",
@@ -231925,7 +231767,7 @@
                 "receipt_as_of": "2026-12-09T15:05:47+08:00"
               }
             },
-            "sha256": "2f0bf0aab89d9df06af35cf3433c34cb474ebd27cf27d2feb256eaf7f3750823"
+            "sha256": "a6da20d20c99b7c5dcec1c2a947f74d124d4762b933caad4870e5647d7a5b3a4"
           },
           "latest_cache_date": "2026-12-09",
           "cache_stale": false,
@@ -233531,7 +233373,7 @@
             "status": "verified",
             "identity_key": "stock|SH|688702",
             "interval": "15m",
-            "as_of": "2026-12-09T15:35:18+08:00",
+            "as_of": "2026-12-09T15:50:15+08:00",
             "window_start": "2026-11-20 10:45:00",
             "window_end": "2026-12-09 15:00:00",
             "input_adjustment": "unverified",
@@ -233948,7 +233790,7 @@
                 "receipt_as_of": "2026-12-09T15:05:47+08:00"
               }
             },
-            "sha256": "fe9198d8756458c188b790fdc55e831c14a173039a2965caa2b485459c1c600e"
+            "sha256": "eb32f665ae2ab37cab532c4b0ea24e1905a41815463fbc8261a718b440451ee3"
           },
           "latest_cache_date": "2026-12-09",
           "cache_stale": false,
@@ -235553,7 +235395,7 @@
             "status": "verified",
             "identity_key": "stock|SH|688651",
             "interval": "15m",
-            "as_of": "2026-12-09T15:35:18+08:00",
+            "as_of": "2026-12-09T15:50:15+08:00",
             "window_start": "2026-11-20 10:45:00",
             "window_end": "2026-12-09 15:00:00",
             "input_adjustment": "unverified",
@@ -235970,7 +235812,7 @@
                 "receipt_as_of": "2026-12-09T15:05:47+08:00"
               }
             },
-            "sha256": "5f63a114c0c8fd832bda24f3808887a8fc25f1ac3afec5fa111c285250a1a462"
+            "sha256": "d12bae2c1f5fe5e7df61715092de366699ed4b6a9788101be493c05f8fd4f2d1"
           },
           "latest_cache_date": "2026-12-09",
           "cache_stale": false,
@@ -237575,7 +237417,7 @@
             "status": "verified",
             "identity_key": "stock|SZ|002212",
             "interval": "15m",
-            "as_of": "2026-12-09T15:35:18+08:00",
+            "as_of": "2026-12-09T15:50:15+08:00",
             "window_start": "2026-11-20 10:45:00",
             "window_end": "2026-12-09 15:00:00",
             "input_adjustment": "unverified",
@@ -237992,7 +237834,7 @@
                 "receipt_as_of": "2026-12-09T15:05:47+08:00"
               }
             },
-            "sha256": "321be4d571740912e045d6ad1f0dd0cb8537d66eaf5e5b676ffea93b4ab799e6"
+            "sha256": "2f4d27213135cb49eaedcf1db31fea15651f97fe2d598a304dc1b11ff8787c58"
           },
           "latest_cache_date": "2026-12-09",
           "cache_stale": false,
@@ -239597,7 +239439,7 @@
             "status": "verified",
             "identity_key": "stock|SH|688041",
             "interval": "15m",
-            "as_of": "2026-12-09T15:35:18+08:00",
+            "as_of": "2026-12-09T15:50:15+08:00",
             "window_start": "2026-11-20 10:45:00",
             "window_end": "2026-12-09 15:00:00",
             "input_adjustment": "unverified",
@@ -240014,7 +239856,7 @@
                 "receipt_as_of": "2026-12-09T15:05:47+08:00"
               }
             },
-            "sha256": "87d01241ede3f51890d19f229f20c7355744ef1286141e143d2286ab0ba00743"
+            "sha256": "7fbc6f4a26de0fc4cb86fa4349c81ed98de40b85c7f0e5f95e48ae0b0e531b5a"
           },
           "latest_cache_date": "2026-12-09",
           "cache_stale": false,
@@ -241619,7 +241461,7 @@
             "status": "verified",
             "identity_key": "stock|SH|688729",
             "interval": "15m",
-            "as_of": "2026-12-09T15:35:18+08:00",
+            "as_of": "2026-12-09T15:50:15+08:00",
             "window_start": "2026-11-20 10:45:00",
             "window_end": "2026-12-09 15:00:00",
             "input_adjustment": "unverified",
@@ -242036,7 +241878,7 @@
                 "receipt_as_of": "2026-12-09T15:05:47+08:00"
               }
             },
-            "sha256": "734c759fe81b7d07773fa5842c098f8b082491aea7a9c2ebcb20806e93cdebc2"
+            "sha256": "000f7887b34a4d29af73c02ada323bac799562783031c5f137c7ef843f48e0db"
           },
           "latest_cache_date": "2026-12-09",
           "cache_stale": false,
@@ -243641,7 +243483,7 @@
             "status": "verified",
             "identity_key": "stock|SH|688200",
             "interval": "15m",
-            "as_of": "2026-12-09T15:35:18+08:00",
+            "as_of": "2026-12-09T15:50:15+08:00",
             "window_start": "2026-11-20 10:45:00",
             "window_end": "2026-12-09 15:00:00",
             "input_adjustment": "unverified",
@@ -244058,7 +243900,7 @@
                 "receipt_as_of": "2026-12-09T15:05:47+08:00"
               }
             },
-            "sha256": "5a8a58d82255fe2d00c220569d0f3544e87b22631c24089df036d1fc12712b93"
+            "sha256": "6e595fae4b9cb3c7a145eab94e4e1dcfb6e7e0f0b72a208f3b685d87a48485d8"
           },
           "latest_cache_date": "2026-12-09",
           "cache_stale": false,
@@ -245663,7 +245505,7 @@
             "status": "verified",
             "identity_key": "stock|SZ|003029",
             "interval": "15m",
-            "as_of": "2026-12-09T15:35:18+08:00",
+            "as_of": "2026-12-09T15:50:15+08:00",
             "window_start": "2026-11-20 10:45:00",
             "window_end": "2026-12-09 15:00:00",
             "input_adjustment": "unverified",
@@ -246080,7 +245922,7 @@
                 "receipt_as_of": "2026-12-09T15:05:47+08:00"
               }
             },
-            "sha256": "7f1d8097bdb4cb10ded6f94453a39009e061307707b418590b76558216b53a03"
+            "sha256": "9f57f083ac3152d4fbfe1619792e88bf744996a2bb76e924010a6eca00a98e16"
           },
           "latest_cache_date": "2026-12-09",
           "cache_stale": false,
@@ -247682,7 +247524,7 @@
             "status": "verified",
             "identity_key": "stock|SZ|300454",
             "interval": "15m",
-            "as_of": "2026-12-09T15:35:18+08:00",
+            "as_of": "2026-12-09T15:50:15+08:00",
             "window_start": "2026-11-20 10:45:00",
             "window_end": "2026-12-09 15:00:00",
             "input_adjustment": "unverified",
@@ -248099,7 +247941,7 @@
                 "receipt_as_of": "2026-12-09T15:05:47+08:00"
               }
             },
-            "sha256": "454acd9a27949a80921cba0081f36306f537662c04ceb0827f730d32f0fceea2"
+            "sha256": "26d93328e4c655952c14039e4248875b29695dd4801bf0a7e35d8aabf5e99c02"
           },
           "latest_cache_date": "2026-12-09",
           "cache_stale": false,
@@ -249704,7 +249546,7 @@
             "status": "verified",
             "identity_key": "stock|SZ|300520",
             "interval": "15m",
-            "as_of": "2026-12-09T15:35:18+08:00",
+            "as_of": "2026-12-09T15:50:15+08:00",
             "window_start": "2026-11-20 10:45:00",
             "window_end": "2026-12-09 15:00:00",
             "input_adjustment": "unverified",
@@ -250121,7 +249963,7 @@
                 "receipt_as_of": "2026-12-09T15:05:47+08:00"
               }
             },
-            "sha256": "f72d34e23be633776b40795bfd602907a3f2eb7fde4abaca8b4d05a5772d8a18"
+            "sha256": "246b45a149423085849563af0bb2d49fab9784bd79375457ce0073e7ecbd9bf1"
           },
           "latest_cache_date": "2026-12-09",
           "cache_stale": false,
@@ -251727,7 +251569,7 @@
             "status": "verified",
             "identity_key": "stock|SH|688385",
             "interval": "15m",
-            "as_of": "2026-12-09T15:35:18+08:00",
+            "as_of": "2026-12-09T15:50:15+08:00",
             "window_start": "2026-11-20 10:45:00",
             "window_end": "2026-12-09 15:00:00",
             "input_adjustment": "unverified",
@@ -252144,7 +251986,7 @@
                 "receipt_as_of": "2026-12-09T15:05:47+08:00"
               }
             },
-            "sha256": "5a06a62a37cb8cad81f6382c5d68ddcc676d0dc120fc1b699f414c43ce770926"
+            "sha256": "f1bc85a7d08de35123c3fb40d2ab4a5dc0471b57d3e144add1d928d13d66da56"
           },
           "latest_cache_date": "2026-12-09",
           "cache_stale": false,
@@ -253749,7 +253591,7 @@
             "status": "verified",
             "identity_key": "stock|SH|688535",
             "interval": "15m",
-            "as_of": "2026-12-09T15:35:18+08:00",
+            "as_of": "2026-12-09T15:50:15+08:00",
             "window_start": "2026-11-20 10:45:00",
             "window_end": "2026-12-09 15:00:00",
             "input_adjustment": "unverified",
@@ -254166,7 +254008,7 @@
                 "receipt_as_of": "2026-12-09T15:05:47+08:00"
               }
             },
-            "sha256": "4f6de8ebe66e5d7a5bf59666be43820ca6f32858fc1067facb9339efa9fe5af0"
+            "sha256": "64c950edd5b5b2e53bde8fd1e67639b99d6b812253720fc0cbea4acbea9a6a5c"
           },
           "latest_cache_date": "2026-12-09",
           "cache_stale": false,
@@ -255771,7 +255613,7 @@
             "status": "verified",
             "identity_key": "stock|SZ|300604",
             "interval": "15m",
-            "as_of": "2026-12-09T15:35:18+08:00",
+            "as_of": "2026-12-09T15:50:15+08:00",
             "window_start": "2026-11-20 10:45:00",
             "window_end": "2026-12-09 15:00:00",
             "input_adjustment": "unverified",
@@ -256188,7 +256030,7 @@
                 "receipt_as_of": "2026-12-09T15:05:47+08:00"
               }
             },
-            "sha256": "cf2c5564ab370a67f86f6da4ffb0fb0c8638e6e68ff07c1d5641fd2cffee8f7d"
+            "sha256": "ccf5fadd42c35b9d1494184b599312bbf429a01c5b399b90580bb0057df92dad"
           },
           "latest_cache_date": "2026-12-09",
           "cache_stale": false,
@@ -257793,7 +257635,7 @@
             "status": "verified",
             "identity_key": "stock|SH|688082",
             "interval": "15m",
-            "as_of": "2026-12-09T15:35:18+08:00",
+            "as_of": "2026-12-09T15:50:15+08:00",
             "window_start": "2026-11-20 10:45:00",
             "window_end": "2026-12-09 15:00:00",
             "input_adjustment": "unverified",
@@ -258210,7 +258052,7 @@
                 "receipt_as_of": "2026-12-09T15:05:47+08:00"
               }
             },
-            "sha256": "9598cd12f9f1842dba01fe655ebd80a4225ae9ffdaeea397d7a3d76e8cad049d"
+            "sha256": "18a6abd24dcf84e3b3e52972752554178c4a5014c4b3c04851ba1c9827a821c7"
           },
           "latest_cache_date": "2026-12-09",
           "cache_stale": false,
@@ -259815,7 +259657,7 @@
             "status": "verified",
             "identity_key": "stock|SH|600570",
             "interval": "15m",
-            "as_of": "2026-12-09T15:35:18+08:00",
+            "as_of": "2026-12-09T15:50:15+08:00",
             "window_start": "2026-11-20 10:45:00",
             "window_end": "2026-12-09 15:00:00",
             "input_adjustment": "unverified",
@@ -260232,7 +260074,7 @@
                 "receipt_as_of": "2026-12-09T15:05:47+08:00"
               }
             },
-            "sha256": "7945a52e2dd0f77efb79892971bbcf90d9c2414bb34a25a341ae060bb50f4ee0"
+            "sha256": "2d78a20ec1f7a32d375312813dda5b0c6db52ba1514cbc35455f91fa81411de2"
           },
           "latest_cache_date": "2026-12-09",
           "cache_stale": false,
@@ -261832,7 +261674,7 @@
             "status": "verified",
             "identity_key": "stock|SZ|002439",
             "interval": "15m",
-            "as_of": "2026-12-09T15:35:18+08:00",
+            "as_of": "2026-12-09T15:50:15+08:00",
             "window_start": "2026-11-20 10:45:00",
             "window_end": "2026-12-09 15:00:00",
             "input_adjustment": "unverified",
@@ -262249,7 +262091,7 @@
                 "receipt_as_of": "2026-12-09T15:05:47+08:00"
               }
             },
-            "sha256": "dd0042b963501dd41ee573c1a7b15e567cde36438c2086cdbbca4b615397b990"
+            "sha256": "78723d4caa2b0a4f525b08096202bcc12dc0db389de7306d0489130c811fcc88"
           },
           "latest_cache_date": "2026-12-09",
           "cache_stale": false,
@@ -263853,7 +263695,7 @@
             "status": "verified",
             "identity_key": "stock|SH|600171",
             "interval": "15m",
-            "as_of": "2026-12-09T15:35:18+08:00",
+            "as_of": "2026-12-09T15:50:15+08:00",
             "window_start": "2026-11-20 10:45:00",
             "window_end": "2026-12-09 15:00:00",
             "input_adjustment": "unverified",
@@ -264270,7 +264112,7 @@
                 "receipt_as_of": "2026-12-09T15:05:47+08:00"
               }
             },
-            "sha256": "09220e9fe027c9d69249ee06a9639b40986e122f84af8fa243bb86ac48c08b79"
+            "sha256": "a71c803ebe2b8600e7acfc60c82c7c89c8a58bea39ac42184340fdd9af091510"
           },
           "latest_cache_date": "2026-12-09",
           "cache_stale": false,
@@ -265016,8 +264858,8 @@
     },
     "production_guard": {
       "unchanged": true,
-      "before_sha256": "942211a0d4e5049ac8f80586e5301b0268880ac0ff4d775805b29c4ff9c6f521",
-      "after_sha256": "942211a0d4e5049ac8f80586e5301b0268880ac0ff4d775805b29c4ff9c6f521"
+      "before_sha256": "b5bd39ecf797536d0be521eda9f1312df7e518c853e76483135fbf094eb646e0",
+      "after_sha256": "b5bd39ecf797536d0be521eda9f1312df7e518c853e76483135fbf094eb646e0"
     },
     "production_reference": {
       "pool": "picks_fusion",
