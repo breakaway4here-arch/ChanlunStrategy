@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>Label</key><string>com.breakaway4here.chanlun-close-maintenance</string>
+    <key>ProgramArguments</key>
+    <array><string>/bin/zsh</string><string>/Users/yangfan/yf_source/ChanlunStrategy/.worktrees/production-runtime/scripts/close_maintenance_run.sh</string></array>
+    <key>WorkingDirectory</key><string>/Users/yangfan/yf_source/ChanlunStrategy/.worktrees/production-runtime</string>
+    <key>EnvironmentVariables</key>
+    <dict>
+        <key>PATH</key><string>/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin</string>
+        <key>TZ</key><string>Asia/Shanghai</string>
+        <key>CHANLUN_MARKET_HISTORY_DB_PATH</key><string>/Users/yangfan/yf_source/ChanlunStrategy/.worktrees/production-runtime/.cache/chanlun/market_history.sqlite</string>
+        <key>CHANLUN_IWENCAI_RUNNER</key><string>/Users/yangfan/yf_source/ChanlunStrategy/scripts/run_iwencai_skill.sh</string>
+    </dict>
+    <key>StartCalendarInterval</key>
+    <array>
+        <dict><key>Weekday</key><integer>1</integer><key>Hour</key><integer>14</integer><key>Minute</key><integer>10</integer></dict>
+        <dict><key>Weekday</key><integer>2</integer><key>Hour</key><integer>14</integer><key>Minute</key><integer>10</integer></dict>
+        <dict><key>Weekday</key><integer>3</integer><key>Hour</key><integer>14</integer><key>Minute</key><integer>10</integer></dict>
+        <dict><key>Weekday</key><integer>4</integer><key>Hour</key><integer>14</integer><key>Minute</key><integer>10</integer></dict>
+        <dict><key>Weekday</key><integer>5</integer><key>Hour</key><integer>14</integer><key>Minute</key><integer>10</integer></dict>
+    </array>
+    <key>RunAtLoad</key><false/>
+    <key>ProcessType</key><string>Background</string>
+    <key>StandardOutPath</key><string>/Users/yangfan/yf_source/ChanlunStrategy/.worktrees/production-runtime/.cache/chanlun/close-maintenance/logs/launchd.stdout.log</string>
+    <key>StandardErrorPath</key><string>/Users/yangfan/yf_source/ChanlunStrategy/.worktrees/production-runtime/.cache/chanlun/close-maintenance/logs/launchd.stderr.log</string>
+</dict>
+</plist>

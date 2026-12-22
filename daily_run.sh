@@ -273,7 +273,8 @@ main() {
     fi
 
     DAILY_FAILURE_STAGE="close_history"
-    if ! /usr/bin/python3 "${SCRIPT_DIR}/scripts/recover_close_gaps.py" --date "$TODAY"; then
+    if ! /usr/bin/python3 "${SCRIPT_DIR}/scripts/recover_close_gaps.py" --date "$TODAY" \
+        --maintenance --max-seconds 240 --max-requests 36; then
         cache_close_quotes
         echo "历史收盘缺口尚未恢复，停止本轮正式生成，保留今日原始报价供后续修复"
         exit 1
@@ -291,6 +292,7 @@ main() {
         run_status=0
     else
         run_status=$?
+        cache_close_quotes
     fi
     if ! record_formal_publish_targets; then
         echo "正式任务运行后的产物来源日志写入失败，停止发布"
@@ -313,6 +315,7 @@ main() {
                 exit 1
             fi
         else
+            cache_close_quotes
             echo "run.py 返回成功，但今日产物未生成，跳过推送"
             exit 1
         fi

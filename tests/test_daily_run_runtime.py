@@ -99,6 +99,10 @@ with open(os.environ['TEST_EVENTS'], 'a') as log:
 if name == '-c':
     if os.environ.get('TEST_GENERATION_FAILURE') == '1':
         raise SystemExit(9)
+    if os.environ.get('TEST_REQUIRE_REPAIR') == '1':
+        marker=pathlib.Path(os.environ['TEST_REPO']) / '.test-history-repaired'
+        if not marker.exists() or marker.read_text() != os.environ['TEST_DAY']:
+            raise SystemExit(13)
     repo = pathlib.Path(os.environ['TEST_REPO'])
     day = os.environ['TEST_DAY']
     paths = ['docs/index.html','docs/data.json','docs/data/index.json','docs/data/' + day + '.json',
@@ -110,6 +114,10 @@ if name == '-c':
 if name == 'validate_today_report.py' and '--needs-sublevel-retry' in args:
     raise SystemExit(0 if os.environ.get('TEST_SUBLEVEL_RETRY') == '1' else 1)
 if name == 'recover_close_gaps.py':
+    if os.environ.get('TEST_REQUIRE_REPAIR') == '1':
+        if args[args.index('--date')+1] != os.environ['TEST_DAY'] or '--maintenance' not in args:
+            raise SystemExit(14)
+        (pathlib.Path(os.environ['TEST_REPO']) / '.test-history-repaired').write_text(os.environ['TEST_DAY'])
     raise SystemExit(int(os.environ.get('TEST_RECOVERY_EXIT', '0')))
 if name == 'harvest_close_quotes.py':
     raise SystemExit(int(os.environ.get('TEST_HARVEST_EXIT', '0')))
@@ -188,6 +196,17 @@ raise SystemExit(0)
         self.assertNotIn("harvest_close_quotes.py", calls)
         self.assertNotIn("notify_daily_failure.py", calls)
 
+    def test_repair_finishes_before_same_day_generation(self):
+        result = self.run_daily(TEST_REQUIRE_REPAIR="1")
+        self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+        calls = self.logs()
+        repair = next(row for row in calls if row.get("python") == "recover_close_gaps.py")
+        self.assertIn("--maintenance", repair["args"])
+        self.assertIn("--max-seconds", repair["args"])
+        self.assertEqual(repair["args"][repair["args"].index("--date")+1], self.day)
+        self.assertLess(calls.index(repair), next(i for i,row in enumerate(calls) if row.get("python") == "-c"))
+        self.assertTrue((self.repo / "docs/data" / (self.day + ".json")).exists())
+
     def test_history_gap_failure_preserves_quotes_and_blocks_formal_generation(self):
         result = self.run_daily(TEST_RECOVERY_EXIT="2")
         self.assertEqual(result.returncode, 1, result.stdout + result.stderr)
@@ -203,7 +222,7 @@ raise SystemExit(0)
         result = self.run_daily(TEST_GENERATION_FAILURE="1")
         self.assertEqual(result.returncode, 9, result.stdout + result.stderr)
         calls = [row.get("python") for row in self.logs()]
-        self.assertNotIn("harvest_close_quotes.py", calls)
+        self.assertEqual(calls.count("harvest_close_quotes.py"), 1)
         notice = next(row for row in self.logs() if row.get("python") == "notify_daily_failure.py")
         self.assertIn("generation", notice["args"])
         self.assertEqual(notice["args"][-1], "9")

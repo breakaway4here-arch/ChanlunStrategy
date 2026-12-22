@@ -11,7 +11,9 @@ from datetime import datetime, timedelta, timezone
 from unittest.mock import Mock
 
 from chanlun import quote_sources
-from scripts.harvest_close_quotes import HarvestDeadline, acquisition_deadline, harvest_close_quotes
+from scripts.harvest_close_quotes import (HarvestDeadline, acquisition_deadline, harvest_close_quotes,
+                                         same_day_inventory, fetch_cached_inventory_quotes)
+from tests.test_quote_sources import Session, sina
 from scripts.notify_daily_failure import notify_failure
 
 
@@ -131,6 +133,104 @@ class CloseQuoteHarvestTests(unittest.TestCase):
                     self.fail("provider swallowed the acquisition deadline")
         self.assertEqual(signal.getsignal(signal.SIGALRM), previous)
         self.assertEqual(signal.getitimer(signal.ITIMER_REAL)[0], 0)
+
+    def old_inventory(self, source="eastmoney"):
+        self.fetcher(db_path=self.db, cache_dir=self.root)
+        original=json.loads((self.root/"quotes-2026-12-21.json").read_text())
+        second=dict(original["rows"][0], exchange="SZ", code="000001", is_st=True)
+        original["rows"].append(second)
+        old_time="2026-12-21T14:47:25+08:00"
+        original.update(requested=2, universe_source=source, fetched_at=old_time)
+        original["diagnostics"].update(requested=2, unique=2, fetched=2, universe_source=source,
+                                       fetched_at=old_time, as_of=old_time, started_at=old_time)
+        for row in original["rows"]:
+            row["quote_asof"]=old_time
+        raw=json.dumps(original).encode()
+        (self.root/"quotes-2026-12-21.json").write_bytes(raw)
+        return raw
+
+    def test_identity_fallback_clears_old_prices_preserves_risk_and_records_source(self):
+        raw=self.old_inventory("sina_hs_a")
+        identities,proof=same_day_inventory(raw,"2026-12-21",NOW)
+        self.assertEqual(len(identities),2)
+        self.assertTrue(identities[1]["is_st"])
+        self.assertNotIn("current_price",identities[0])
+        self.assertNotIn("quote_asof",identities[0])
+        def fallback(rows, evidence, **kwargs):
+            return fetch_cached_inventory_quotes(rows,evidence,session=Session(
+                sina(date="2026-12-21")+sina("sz000001",date="2026-12-21")),**kwargs)
+        result=harvest_close_quotes(self.db,self.root,"2026-12-21",now=NOW,
+            fetcher=lambda **kw:([],{"complete":False}),fallback_fetcher=fallback)
+        self.assertEqual(result["status"],"cache_saved")
+        cached=json.loads(Path(result["cache_path"]).read_text())
+        self.assertEqual(cached["universe_source"],"sina_hs_a")
+        self.assertEqual(cached["diagnostics"]["universe_source"],"sina_hs_a")
+        self.assertEqual(cached["diagnostics"]["attempts"][0]["source"],"cached_universe")
+        self.assertEqual(cached["inventory_reuse"],proof)
+        self.assertEqual({r["quote_source"] for r in cached["rows"]},{"sina"})
+        self.assertEqual({r["quote_asof"] for r in cached["rows"]},{"2026-12-21T15:00:00+08:00"})
+
+    def test_low_coverage_fallback_keeps_denominator_and_canonical_cache_for_retry(self):
+        raw=self.old_inventory()
+        def fallback(rows, evidence, **kwargs):
+            return fetch_cached_inventory_quotes(rows,evidence,session=Session(sina(date="2026-12-21")),**kwargs)
+        result=harvest_close_quotes(self.db,self.root,"2026-12-21",now=NOW,
+            fetcher=lambda **kw:([],{"complete":False}),fallback_fetcher=fallback)
+        self.assertEqual(result["status"],"partial_cache_saved")
+        self.assertEqual(result["requested"],2)
+        self.assertEqual(result["valid_quotes"],1)
+        self.assertEqual((self.root/"quotes-2026-12-21.json").read_bytes(),raw)
+        partial=json.loads(Path(result["cache_path"]).read_text())
+        missing=next(r for r in partial["rows"] if r["code"]=="000001")
+        self.assertIsNone(missing["current_price"])
+        self.assertTrue(missing["is_st"])
+
+    def test_failed_fallback_cannot_promote_or_reuse_stale_prices(self):
+        raw=self.old_inventory()
+        def fallback(rows, evidence, **kwargs):
+            return fetch_cached_inventory_quotes(rows,evidence,session=Session(),**kwargs)
+        result=harvest_close_quotes(self.db,self.root,"2026-12-21",now=NOW,
+            fetcher=lambda **kw:([],{"complete":False}),fallback_fetcher=fallback)
+        self.assertEqual(result["status"],"cache_unavailable")
+        self.assertEqual((self.root/"quotes-2026-12-21.json").read_bytes(),raw)
+
+    def test_fallback_above_threshold_still_cannot_drop_a_previously_valid_close(self):
+        row=dict(asset_type="stock",exchange="SH",name="测试",open=10.,high=10.3,low=9.9,
+                 current_price=10.2,prev_close=10.,volume=100,amount=102000,volume_unit="hands",
+                 amount_unit="CNY",quote_source="eastmoney",quote_asof="2026-12-21T15:00:00+08:00")
+        originals=[dict(row,code=str(600000+i)) for i in range(11)]
+        quote_sources.fetch_quotes(lambda **kw:(originals,dict(complete=True,requested=11,unique=11)),
+            session=Mock(get=Mock(side_effect=AssertionError("network"))),now=NOW,cache_dir=self.root)
+        target=self.root/"quotes-2026-12-21.json"
+        raw=target.read_bytes()
+        text="".join(sina("sh"+str(600000+i),date="2026-12-21") for i in range(10))
+        def fallback(rows,evidence,**kwargs):
+            return fetch_cached_inventory_quotes(rows,evidence,session=Session(text),**kwargs)
+        result=harvest_close_quotes(self.db,self.root,"2026-12-21",now=NOW,
+            fetcher=lambda **kw:([],{"complete":False}),fallback_fetcher=fallback)
+        self.assertEqual(result["status"],"existing_cache_preserved")
+        self.assertEqual(result["valid_quotes"],10)
+        self.assertEqual(result["previous_valid_quotes"],11)
+        self.assertEqual(target.read_bytes(),raw)
+
+    def test_inventory_rejects_wrong_day_incomplete_duplicate_and_future(self):
+        raw=self.old_inventory()
+        for kind in ("wrong_day","incomplete","duplicate","future"):
+            bad=json.loads(raw)
+            if kind=="wrong_day": bad["fetched_at"]="2026-12-18T15:00:00+08:00"
+            if kind=="future": bad["fetched_at"]="2026-12-21T15:21:00+08:00"
+            if kind=="incomplete": bad["diagnostics"]["complete"]=False
+            if kind=="duplicate": bad["rows"][1]=dict(bad["rows"][0])
+            with self.subTest(kind=kind),self.assertRaises(ValueError):
+                same_day_inventory(json.dumps(bad).encode(),"2026-12-21",NOW)
+
+    def test_nested_deadline_preserves_shorter_outer_budget(self):
+        started=time.monotonic()
+        with self.assertRaises(HarvestDeadline):
+            with acquisition_deadline(.02):
+                with acquisition_deadline(1):
+                    time.sleep(.1)
+        self.assertLess(time.monotonic()-started,.09)
 
 
 class LocalFailureNotificationTests(unittest.TestCase):

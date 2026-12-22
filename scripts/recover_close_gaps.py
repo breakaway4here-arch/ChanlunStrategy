@@ -305,10 +305,21 @@ def main(argv=None):
     parser.add_argument("--cache-dir")
     parser.add_argument("--date", "--as-of", dest="as_of", default=datetime.now(CN).date().isoformat())
     parser.add_argument("--max-days", type=int, default=10)
+    parser.add_argument("--maintenance", "--remote-repair", action="store_true",
+                        help="maintain recent partial/nonfinal dates and isolated 120-session holes")
+    parser.add_argument("--readonly", action="store_true")
+    parser.add_argument("--max-seconds", type=float, default=240)
+    parser.add_argument("--max-requests", type=int, default=36)
+    parser.add_argument("--deadline", help="timezone-aware absolute maintenance deadline")
     args = parser.parse_args(argv)
-    result = recover_close_gaps(args.db,
-        args.cache_dir or Path(args.db).resolve().parent / "full_market_quotes",
-        args.as_of, args.max_days)
+    cache_dir = args.cache_dir or Path(args.db).resolve().parent / "full_market_quotes"
+    if args.maintenance or args.readonly:
+        from chanlun.close_gap_maintenance import maintain_close_gaps
+        result = maintain_close_gaps(args.db, cache_dir, args.as_of,
+            recent_days=args.max_days, readonly=args.readonly, maintenance=args.maintenance,
+            max_seconds=args.max_seconds, max_requests=args.max_requests, deadline=args.deadline)
+    else:
+        result = recover_close_gaps(args.db, cache_dir, args.as_of, args.max_days)
     print(json.dumps(result, ensure_ascii=False, sort_keys=True))
     return 0 if result["status"] == "ready" else 2
 

@@ -15,6 +15,7 @@ STAGES = {
     "remote_sync": "远端同步",
     "existing_report": "已有日报检查",
     "close_history": "历史行情恢复",
+    "maintenance": "14:10历史行情维护",
     "generation": "日报生成",
     "report_validation": "日报校验",
     "publication": "日报发布",
@@ -41,7 +42,8 @@ def notify_failure(trade_date, stage, exit_code, state_dir, *, runner=subprocess
                     return {"status": "already_notified", "trade_date": trade_date, "stage": stage}
             except (OSError, ValueError):
                 pass
-        message = "{} {}未完成，请查看 daily_run.log。".format(trade_date, STAGES[stage])
+        log_name = "close-maintenance/logs/run.log" if stage == "maintenance" else "daily_run.log"
+        message = "{} {}未完成，请查看 {}。".format(trade_date, STAGES[stage], log_name)
         result = runner(["/usr/bin/osascript", "-e", APPLESCRIPT, message],
                         capture_output=True, timeout=5, check=False)
         payload = {"status": "local_notification_sent" if result.returncode == 0 else "local_notification_failed",
