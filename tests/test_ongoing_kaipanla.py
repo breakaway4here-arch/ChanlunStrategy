@@ -76,6 +76,15 @@ raise SystemExit(0)
         for name in ('-c','finalize_recommendation_ledger.py','repair_strategy_scorecard_snapshot.py','nextday_research_hook.py'):
             self.assertNotIn(name,jobs)
 
+    def assert_only_local_failure_notification(self, stage):
+        jobs=self.jobs()
+        # Rejected publication may alert locally. The exact one-job list also
+        # prohibits generation, history repair, quote collection and all
+        # generic finalization/staging/publication hooks.
+        self.assertEqual([row['job'] for row in jobs], ['notify_daily_failure.py'])
+        self.assertEqual(jobs[0]['args'], [str(self.repo/'scripts/notify_daily_failure.py'),
+            '--date', self.today, '--stage', stage, '--exit-code', '1'])
+
     def assert_context(self,expected):
         planes=fixture.atomic._load_public_planes(self.repo/'docs',self.today)
         for plane in planes.values(): self.assertEqual(plane['kaipanla_context'],expected)
@@ -204,7 +213,7 @@ raise SystemExit(0)
             result=case.ongoing()
             self.assertNotEqual(result.returncode,0,result.stdout+result.stderr)
             self.assertEqual(case._git('rev-parse','origin/main').strip(),case.old_head)
-            self.assertEqual(case.jobs(),[])
+            case.assert_only_local_failure_notification('preflight')
             self.assertEqual(case.calls(),['source'])
         finally: case.doCleanups()
 
@@ -216,7 +225,7 @@ raise SystemExit(0)
         result=self.ongoing()
         self.assertNotEqual(result.returncode,0,result.stdout+result.stderr)
         self.assertEqual(self._git('rev-parse','origin/main').strip(),self.old_head)
-        self.assertEqual(self.jobs(),[])
+        self.assert_only_local_failure_notification('preflight')
         self.assertEqual(self.calls(),['source'])
 
     def test_remote_divergence_blocks_receipted_pending_before_generic_work(self):
@@ -234,7 +243,7 @@ raise SystemExit(0)
         self.assertNotEqual(result.returncode,0,result.stdout+result.stderr)
         self.assertEqual(self._git('rev-parse','origin/main'),remote)
         self.assertEqual(self._git('rev-parse','HEAD'),head)
-        self.assertEqual(self.jobs(),[])
+        self.assert_only_local_failure_notification('preflight')
         self.assertEqual(self.calls(),['source'])
 
     def test_concurrent_ongoing_waits_for_the_same_lock_and_both_exit_cleanly(self):
@@ -304,7 +313,7 @@ if "--check-ready" not in args:
         self.assertNotEqual(result.returncode,0,result.stdout+result.stderr)
         self.assertEqual(self._git('rev-parse','origin/main').strip(),self.old_head)
         self.assertEqual(self._git('rev-parse','HEAD').strip(),pending)
-        self.assertEqual(self.jobs(),[])
+        self.assert_only_local_failure_notification('remote_sync')
         self.assertEqual(self.calls(),['source'])
 
 

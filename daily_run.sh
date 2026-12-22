@@ -33,6 +33,28 @@ INDEX_PATH="docs/index.html"
 RETRY_MISSING_ONLY=0
 GIT_UPSTREAM="${CHANLUN_GIT_UPSTREAM:-origin/main}"
 FORMAL_PUBLISH_JOURNAL_PATH="${CHANLUN_FORMAL_PUBLISH_JOURNAL_PATH:-${SCRIPT_DIR}/.cache/chanlun/formal-publish-targets.json}"
+DAILY_FAILURE_STAGE="preflight"
+REMOTE_SYNC_FAILURE=""
+
+cache_close_quotes() {
+    # Preserve only today's original provider facts. This never calls run.main,
+    # writes formal bars, generates reports or publishes pending commits.
+    if /usr/bin/python3 "${SCRIPT_DIR}/scripts/harvest_close_quotes.py" --date "$TODAY"; then
+        echo "今日原始收盘报价已独立留存，正式发布仍保持停止状态"
+    else
+        echo "独立留存今日报价未完成，保留现有缓存并报告任务失败"
+    fi
+}
+
+TRAPEXIT() {
+    local daily_exit_code=$?
+    if [ "$daily_exit_code" -ne 0 ]; then
+        /usr/bin/python3 "${SCRIPT_DIR}/scripts/notify_daily_failure.py" \
+            --date "$TODAY" --stage "$DAILY_FAILURE_STAGE" \
+            --exit-code "$daily_exit_code" || true
+    fi
+    return "$daily_exit_code"
+}
 
 is_today_output_ready() {
     # This is only source readiness. Validation and the locked snapshot repair
@@ -72,6 +94,7 @@ sync_with_remote() {
     local runtime_status
 
     if ! fetch_with_proxy_fallback; then
+        REMOTE_SYNC_FAILURE="network"
         return 1
     fi
 
@@ -83,6 +106,7 @@ sync_with_remote() {
         runtime_status=$(git status --porcelain=v1 --untracked-files=all)
         if [ -n "$runtime_status" ]; then
             echo "运行目录含未提交内容，拒绝在正式重试期间快进"
+            REMOTE_SYNC_FAILURE="dirty_runtime"
             return 1
         fi
         echo "本地落后 ${GIT_UPSTREAM}，执行安全快进"
@@ -91,6 +115,7 @@ sync_with_remote() {
     fi
 
     echo "本地与 ${GIT_UPSTREAM} 已分叉，拒绝自动改写工作区"
+    REMOTE_SYNC_FAILURE="diverged_runtime"
     return 1
 }
 
@@ -200,7 +225,11 @@ main() {
             exit 1
         fi
     fi
+    DAILY_FAILURE_STAGE="remote_sync"
     if ! sync_with_remote; then
+        if [ "$REMOTE_SYNC_FAILURE" = "network" ]; then
+            cache_close_quotes
+        fi
         echo "远端同步未完成，停止生成，避免产生分叉提交"
         exit 1
     fi
@@ -212,6 +241,7 @@ main() {
         exit 1
     fi
 
+    DAILY_FAILURE_STAGE="existing_report"
     if is_today_output_ready; then
         if /usr/bin/python3 scripts/validate_today_report.py "$TODAY"; then
             if /usr/bin/python3 scripts/validate_today_report.py \
@@ -242,6 +272,13 @@ main() {
         fi
     fi
 
+    DAILY_FAILURE_STAGE="close_history"
+    if ! /usr/bin/python3 "${SCRIPT_DIR}/scripts/recover_close_gaps.py" --date "$TODAY"; then
+        cache_close_quotes
+        echo "历史收盘缺口尚未恢复，停止本轮正式生成，保留今日原始报价供后续修复"
+        exit 1
+    fi
+
     export CHANLUN_DAILY_RETRY_MISSING_ONLY=$RETRY_MISSING_ONLY
     if [ "$RETRY_MISSING_ONLY" -eq 1 ]; then
         echo "日报补跑模式：只刷新缺失、过期或未收盘的日线数据"
@@ -249,6 +286,7 @@ main() {
         echo "日报首跑模式：使用行情数据库优先，按需刷新日线数据"
     fi
 
+    DAILY_FAILURE_STAGE="generation"
     if /usr/bin/python3 -c 'import run; import chanlun.data_fetcher as df, chanlun.market_news as mn; df.SESSION.trust_env = False; mn.SESSION.trust_env = False; run.main(False)' 2>&1; then
         run_status=0
     else
@@ -260,6 +298,7 @@ main() {
     fi
 
     if [ $run_status -eq 0 ]; then
+        DAILY_FAILURE_STAGE="report_validation"
         if is_today_output_ready; then
             if ! /usr/bin/python3 scripts/validate_today_report.py "$TODAY"; then
                 echo "正式日报校验失败，保留本地产物但不提交，等待下一次收盘后增量补跑"
@@ -370,6 +409,7 @@ run_optional_kaipanla_refresh() {
 publish_ready_report() {
     local push_status
 
+    DAILY_FAILURE_STAGE="publication"
     if ! fetch_with_proxy_fallback; then
         echo "提交前远端回读失败，保留已校验产物，等待下一次补推"
         return 1

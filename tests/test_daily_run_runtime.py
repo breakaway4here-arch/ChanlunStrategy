@@ -97,6 +97,8 @@ name = pathlib.Path(args[0]).name if args else ''
 with open(os.environ['TEST_EVENTS'], 'a') as log:
     log.write(json.dumps({'python':name, 'args':args, 'TZ':os.environ.get('TZ')}) + '\n')
 if name == '-c':
+    if os.environ.get('TEST_GENERATION_FAILURE') == '1':
+        raise SystemExit(9)
     repo = pathlib.Path(os.environ['TEST_REPO'])
     day = os.environ['TEST_DAY']
     paths = ['docs/index.html','docs/data.json','docs/data/index.json','docs/data/' + day + '.json',
@@ -107,6 +109,10 @@ if name == '-c':
         path.write_text('{}')
 if name == 'validate_today_report.py' and '--needs-sublevel-retry' in args:
     raise SystemExit(0 if os.environ.get('TEST_SUBLEVEL_RETRY') == '1' else 1)
+if name == 'recover_close_gaps.py':
+    raise SystemExit(int(os.environ.get('TEST_RECOVERY_EXIT', '0')))
+if name == 'harvest_close_quotes.py':
+    raise SystemExit(int(os.environ.get('TEST_HARVEST_EXIT', '0')))
 raise SystemExit(0)
 """
 
@@ -159,6 +165,48 @@ raise SystemExit(0)
         self.assertNotEqual(result.returncode, 0)
         self.assertEqual(len([row for row in self.logs() if row.get("git") == "fetch"]), 6)
         self.assertFalse(any(row.get("python") == "-c" for row in self.logs()))
+        calls = [row.get("python") for row in self.logs()]
+        self.assertEqual(calls.count("harvest_close_quotes.py"), 1)
+        self.assertNotIn("recover_close_gaps.py", calls)
+        self.assertNotIn("finalize_recommendation_ledger.py", calls)
+        self.assertNotIn("stage_selection_performance.py", calls)
+        notice = next(row for row in self.logs() if row.get("python") == "notify_daily_failure.py")
+        self.assertIn("remote_sync", notice["args"])
+
+    def test_network_failure_and_failed_harvest_still_alerts_without_generation(self):
+        result = self.run_daily(TEST_FETCH_FAILURES="99", TEST_HARVEST_EXIT="2")
+        self.assertEqual(result.returncode, 1, result.stdout + result.stderr)
+        calls = [row.get("python") for row in self.logs()]
+        self.assertNotIn("-c", calls)
+        self.assertEqual(calls.count("notify_daily_failure.py"), 1)
+
+    def test_normal_generation_checks_history_without_extra_quote_collection(self):
+        result = self.run_daily()
+        self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+        calls = [row.get("python") for row in self.logs()]
+        self.assertLess(calls.index("recover_close_gaps.py"), calls.index("-c"))
+        self.assertNotIn("harvest_close_quotes.py", calls)
+        self.assertNotIn("notify_daily_failure.py", calls)
+
+    def test_history_gap_failure_preserves_quotes_and_blocks_formal_generation(self):
+        result = self.run_daily(TEST_RECOVERY_EXIT="2")
+        self.assertEqual(result.returncode, 1, result.stdout + result.stderr)
+        calls = [row.get("python") for row in self.logs()]
+        self.assertEqual(calls.count("recover_close_gaps.py"), 1)
+        self.assertEqual(calls.count("harvest_close_quotes.py"), 1)
+        self.assertNotIn("-c", calls)
+        notice = next(row for row in self.logs() if row.get("python") == "notify_daily_failure.py")
+        self.assertIn("close_history", notice["args"])
+        self.assertEqual(self.git("rev-list", "--count", "origin/main..HEAD"), "0")
+
+    def test_generation_failure_keeps_original_exit_code_and_local_alert(self):
+        result = self.run_daily(TEST_GENERATION_FAILURE="1")
+        self.assertEqual(result.returncode, 9, result.stdout + result.stderr)
+        calls = [row.get("python") for row in self.logs()]
+        self.assertNotIn("harvest_close_quotes.py", calls)
+        notice = next(row for row in self.logs() if row.get("python") == "notify_daily_failure.py")
+        self.assertIn("generation", notice["args"])
+        self.assertEqual(notice["args"][-1], "9")
 
     def test_permanent_push_failure_keeps_pending_commit(self):
         self.report()
@@ -179,6 +227,7 @@ raise SystemExit(0)
         self.assertNotIn("repair_strategy_scorecard_snapshot.py", calls)
         self.assertNotIn("nextday_research_hook.py", calls)
         self.assertEqual(calls.count("kaipanla_refresh.sh"), 1)
+        self.assertNotIn("recover_close_gaps.py", calls)
         self.assertIn("--public-planes-only", [a for r in self.logs() for a in r.get("args", [])])
 
     def test_untracked_optional_performance_is_not_mistaken_for_published(self):
@@ -215,6 +264,7 @@ raise SystemExit(0)
         self.assertEqual((self.repo / "baseline.txt").read_text(), "user work\n")
         self.assertEqual(self.git("rev-parse", "HEAD"), head)
         self.assertFalse(any(row.get("python") == "-c" for row in self.logs()))
+        self.assertFalse(any(row.get("python") == "harvest_close_quotes.py" for row in self.logs()))
 
     def test_diverged_tree_is_preserved_and_stops(self):
         self.remote_advance()
